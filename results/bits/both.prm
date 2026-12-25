@@ -8,5 +8,5 @@ Start Address      0x00000000
 End Address        0x00FFFFFF
 
 Addr1         Addr2         Date                    File(s)
-0x00000000    0x0004FB0F    Dec 24 23:45:51 2026    /tmp/tmp.lBYhEjt2Bk/golden.bit
-0x00400000    0x0044FB0F    Dec 24 23:45:48 2026    /tmp/tmp.lBYhEjt2Bk/user.bit
+0x00000000    0x0004FB0F    Dec 24 23:45:51 2026    golden.bit
+0x00400000    0x0044FB0F    Dec 24 23:45:48 2026    user.bit
