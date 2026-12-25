@@ -1,0 +1,55 @@
+Slack (MET) :             0.088ns  (arrival time - required time)
+  Source:                 u_core/addr_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/ram_reg_1/ADDRBWRADDR[6]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.330ns  (logic 0.164ns (49.666%)  route 0.166ns (50.334%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.059ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.020ns
+    Source Clock Delay      (SCD):    1.462ns
+    Clock Pessimism Removal (CPR):    0.498ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                                                                r  clk_IBUF_inst/I
+    E3                   IBUF (Prop_ibuf_I_O)         0.257     0.257 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.888    clk_IBUF
+    BUFGCTRL_X0Y16                                                    r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.914 r  clk_IBUF_BUFG_inst/O
+                         net (fo=241, routed)         0.549     1.462    u_core/clk_IBUF_BUFG
+    SLICE_X8Y74          FDRE                                         r  u_core/addr_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X8Y74          FDRE (Prop_fdre_C_Q)         0.164     1.626 r  u_core/addr_reg[4]/Q
+                         net (fo=5, routed)           0.166     1.793    u_core/addr_reg[4]
+    RAMB36_X0Y14         RAMB36E1                                     r  u_core/ram_reg_1/ADDRBWRADDR[6]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                                                                r  clk_IBUF_inst/I
+    E3                   IBUF (Prop_ibuf_I_O)         0.445     0.445 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.129    clk_IBUF
+    BUFGCTRL_X0Y16                                                    r  clk_IBUF_BUFG_inst/I
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.158 r  clk_IBUF_BUFG_inst/O
+                         net (fo=241, routed)         0.862     2.020    u_core/clk_IBUF_BUFG
+    RAMB36_X0Y14         RAMB36E1                                     r  u_core/ram_reg_1/CLKBWRCLK
+                         clock pessimism             -0.498     1.522    
+    RAMB36_X0Y14         RAMB36E1 (Hold_ramb36e1_CLKBWRCLK_ADDRBWRADDR[6])
+                                                      0.183     1.705    u_core/ram_reg_1
+  -------------------------------------------------------------------
+                         required time                         -1.705    
+                         arrival time                           1.793    
+  -------------------------------------------------------------------
+                         slack                                  0.088    
+
+
+
+

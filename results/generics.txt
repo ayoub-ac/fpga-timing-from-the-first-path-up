@@ -1,0 +1,74 @@
+@@ -generic N=8
+	Parameter N bound to: 8 - type: integer 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '8' to '7' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 7
+@@ -generic N=0
+ERROR: [Synth 8-11325] expression 0 out of range [rtl/gens.vhd:6]
+	Parameter N bound to: 0 - type: integer 
+ERROR: [Synth 8-285] failed synthesizing module 'gens' [rtl/gens.vhd:15]
+ERROR: [Vivado_Tcl 4-5] Elaboration failed - please see the console for details
+@@ registers 0
+@@ -generic FAST=true
+	Parameter FAST bound to: 1 - type: bool 
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 4
+@@ -generic FAST=1'b1
+	Parameter FAST bound to: 1 - type: bool 
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 4
+@@ -generic KIND=wide
+	Parameter KIND bound to: wide - type: string 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 3
+@@ -generic MASK=4'b1010
+	Parameter MASK bound to: 4'b1010 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 3
+@@ -generic MASK=1010
+ERROR: [Synth 8-690] width mismatch in assignment; target has 4 bits, source has 32 bits [rtl/gens.vhd:9]
+ERROR: [Synth 8-285] failed synthesizing module 'gens' [rtl/gens.vhd:15]
+ERROR: [Vivado_Tcl 4-5] Elaboration failed - please see the console for details
+@@ registers 0
+@@ -generic ONE=1'b1
+	Parameter ONE bound to: 1'b1 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 1
+@@ registers 3
+@@ -generic ONE='1'
+ERROR: [Synth 8-111] bad syntax for constant: ''1''
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+ERROR: [Common 17-39] 'synth_design' failed due to earlier errors.
+@@ registers 3
+@@ -generic GAIN=1.5
+	Parameter GAIN bound to: 1.500000e+00 - type: double 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 3
+@@ -generic WIDTH=8
+WARNING: [Synth 8-3819] Generic 'WIDTH' not present in instantiated entity will be ignored
+WARNING: [Synth 8-3301] Unused top level parameter/generic WIDTH
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '4' to '3' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 3
+@@ -generic N=32
+	Parameter N bound to: 32 - type: integer 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '32' to '31' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 31
+@@ -generic N=32 -assert
+Command: synth_design -top gens -part xc7a35tcsg324-1 -rtl -generic N=32 -assert
+	Parameter N bound to: 32 - type: integer 
+ERROR: [Synth 8-63] RTL assertion: "N is larger than 16" [rtl/gens.vhd:19]
+ERROR: [Synth 8-285] failed synthesizing module 'gens' [rtl/gens.vhd:15]
+ERROR: [Vivado_Tcl 4-5] Elaboration failed - please see the console for details
+@@ registers 0
+@@ -generic N=8 -assert
+Command: synth_design -top gens -part xc7a35tcsg324-1 -rtl -generic N=8 -assert
+	Parameter N bound to: 8 - type: integer 
+WARNING: [Synth 8-3936] Found unconnected internal register 'r_reg' and it is trimmed from '8' to '7' bits. [rtl/gens.vhd:21]
+WARNING: [Synth 8-3917] design gens has port q[1] driven by constant 0
+@@ registers 7

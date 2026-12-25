@@ -1,0 +1,78 @@
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.642 | TNS=-234.227 |
+INFO: [Place 30-746] Post Placement Timing Summary WNS=-0.285. For the most accurate timing information please run report_timing.
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.285 | TNS=-177.825 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.285 | TNS=-177.825 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.285 | TNS=-177.825 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.274 | TNS=-177.540 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.263 | TNS=-177.266 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.260 | TNS=-177.003 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.254 | TNS=-176.743 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.254 | TNS=-176.592 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.254 | TNS=-176.482 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.254 | TNS=-176.228 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.253 | TNS=-175.974 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.253 | TNS=-175.832 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.253 | TNS=-175.579 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.253 | TNS=-175.468 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.252 | TNS=-175.215 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.252 | TNS=-175.215 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.252 | TNS=-175.215 |
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.252 | TNS=-175.215 |
+INFO: [Physopt 32-603] Post Physical Optimization Timing Summary | WNS=-0.252 | TNS=-175.215 |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.220 | TNS=-126.761| WHS=0.104  | THS=0.000  |
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+WARNING: [Route 35-447] Congestion is preventing the router from routing all nets. The router will prioritize the successful completion of routing all nets over timing optimizations.
+ Number of Nodes with overlaps = 8574
+ Number of Nodes with overlaps = 3246
+ Number of Nodes with overlaps = 1290
+ Number of Nodes with overlaps = 482
+ Number of Nodes with overlaps = 194
+ Number of Nodes with overlaps = 103
+ Number of Nodes with overlaps = 56
+ Number of Nodes with overlaps = 24
+ Number of Nodes with overlaps = 8
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.509 | TNS=-77.231| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 247
+ Number of Nodes with overlaps = 278
+ Number of Nodes with overlaps = 318
+ Number of Nodes with overlaps = 303
+ Number of Nodes with overlaps = 253
+ Number of Nodes with overlaps = 205
+ Number of Nodes with overlaps = 170
+ Number of Nodes with overlaps = 109
+ Number of Nodes with overlaps = 85
+ Number of Nodes with overlaps = 70
+ Number of Nodes with overlaps = 47
+ Number of Nodes with overlaps = 47
+ Number of Nodes with overlaps = 26
+ Number of Nodes with overlaps = 16
+ Number of Nodes with overlaps = 11
+ Number of Nodes with overlaps = 15
+ Number of Nodes with overlaps = 10
+ Number of Nodes with overlaps = 8
+ Number of Nodes with overlaps = 9
+ Number of Nodes with overlaps = 7
+ Number of Nodes with overlaps = 6
+ Number of Nodes with overlaps = 4
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.355 | TNS=-57.257| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 492
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.355 | TNS=-57.257| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.355 | TNS=-53.753| WHS=0.147  | THS=0.000  |
+  Global Vertical Routing Utilization    = 25.0771 %
+  Global Horizontal Routing Utilization  = 23.591 %
+INFO: [Route 35-57] Estimated Timing Summary | WNS=-0.355 | TNS=-53.753| WHS=0.147  | THS=0.000  |
+@@ N 4096 FAR true WNS -0.354 NET 2.719 MIDDLE 1.944 PATHS 24554

@@ -1,0 +1,6 @@
+1795460 both.mcs
+326549 compressed.bit
+326549 flash.bit
+326549 golden.bit
+2192146 plain.bit
+326549 user.bit

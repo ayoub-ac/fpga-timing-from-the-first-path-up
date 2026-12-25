@@ -1,0 +1,2 @@
+case,setup_req,setup_slack,longest,hold_req,hold_slack,hold_data,hold_fail,luts,nodes
+both,8.000,0.925,7.100,0.000,0.395,0.551,0,192,3525

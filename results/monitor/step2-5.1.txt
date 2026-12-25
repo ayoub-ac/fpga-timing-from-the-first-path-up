@@ -1,0 +1,1 @@
+WNS -2.119 TNS -191.5 FAIL 805 OWN -2.119 FROM last_reg[7][3]/C TO sum_old.energy_reg[37]/D WHS 0.106 LUT 620 FF 2752 SRL 18 DSP 1 WIDE toolarge 1153

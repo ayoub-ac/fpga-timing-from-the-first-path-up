@@ -1,0 +1,5 @@
+corner,type,data,source_clock,destination_clock,slack
+Slow,max,4.551,5.135,4.791,5.079
+Slow,min,3.109,4.838,5.086,3.095
+Fast,max,2.041,2.020,1.462,7.758
+Fast,min,1.391,1.508,1.974,1.394

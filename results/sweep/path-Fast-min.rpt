@@ -1,0 +1,64 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : la_top
+| Device       : 7a35ti-csg324
+| Speed File   : -1L  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.394ns  (arrival time - required time)
+  Source:                 u_core/ram_reg_1/CLKBWRCLK
+                            (rising edge-triggered cell RAMB36E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            tx_data_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.391ns  (logic 0.629ns (45.215%)  route 0.762ns (54.785%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        -0.012ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.974ns
+    Source Clock Delay      (SCD):    1.508ns
+    Clock Pessimism Removal (CPR):    0.478ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.257     0.257 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.888    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.914 r  clk_IBUF_BUFG_inst/O
+                         net (fo=241, routed)         0.594     1.508    u_core/clk_IBUF_BUFG
+    RAMB36_X0Y14         RAMB36E1                                     r  u_core/ram_reg_1/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB36_X0Y14         RAMB36E1 (Prop_ramb36e1_CLKBWRCLK_DOBDO[2])
+                                                      0.585     2.093 r  u_core/ram_reg_1/DOBDO[2]
+                         net (fo=1, routed)           0.474     2.566    u_core/rd_data[6]
+    SLICE_X9Y75          LUT5 (Prop_lut5_I0_O)        0.044     2.610 r  u_core/tx_data[6]_i_1/O
+                         net (fo=1, routed)           0.289     2.899    u_core_n_0
+    SLICE_X9Y75          FDRE                                         r  tx_data_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.445     0.445 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.129    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.158 r  clk_IBUF_BUFG_inst/O
+                         net (fo=241, routed)         0.816     1.974    clk_IBUF_BUFG
+    SLICE_X9Y75          FDRE                                         r  tx_data_reg[6]/C
+                         clock pessimism             -0.478     1.495    
+    SLICE_X9Y75          FDRE (Hold_fdre_C_D)         0.010     1.505    tx_data_reg[6]
+  -------------------------------------------------------------------
+                         required time                         -1.505    
+                         arrival time                           2.899    
+  -------------------------------------------------------------------
+                         slack                                  1.394    
+
+
+
+

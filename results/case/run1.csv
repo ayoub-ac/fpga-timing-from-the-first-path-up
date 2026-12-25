@@ -1,0 +1,8 @@
+version,period,mode,grade,wns,fmax,tns,fail,lut,ff,levels,logic,wire,from,to
+1,6.0,default,1,-4.729,93.2,-3795.9,1259,2064,885,18,3.509,7.245,u_core/f1_e_reg[1]_replica_3/C,u_core/pc_f_reg[29]/D
+2,6.0,default,1,-3.782,102.2,-1689.7,919,2071,876,19,3.733,6.074,u_core/res_m_reg[1]/C,u_core/pc_f_reg[29]/D
+3,6.0,default,1,-2.179,122.3,-1091.5,906,2048,934,11,2.208,5.874,u_core/f1_e_reg[0]_replica_1/C,u_core/g_csr.u_csr/instret_reg[31]/D
+4,6.0,default,1,-2.629,115.9,-1450.6,987,2074,961,10,2.387,5.953,u_core/f1_e_reg[0]_replica/C,u_core/g_csr.u_csr/scratch_reg[19]/CE
+5,6.0,default,1,-1.920,126.3,-493.8,643,2073,1034,8,1.929,5.936,u_core/f2_e_reg[0]/C,u_core/res_m_reg[0]/D
+6,6.0,default,1,-1.414,134.9,-482.0,835,1962,1094,5,3.074,4.285,u_mem/ram_reg_3/CLKBWRCLK,u_core/pc_f_reg[31]/D
+7,6.0,default,1,-0.892,145.1,-134.7,468,1906,1099,10,4.320,2.520,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D

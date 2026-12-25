@@ -1,0 +1,6 @@
+CHECK no_output_delay 2
+WNS 0.394 r_reg[30]/C y[30] 
+WHS 0.068 a[8] a_in_reg[8]/D 
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 163
+SUMMARY 163

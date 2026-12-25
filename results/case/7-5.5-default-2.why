@@ -1,0 +1,11 @@
+cause,from,to,paths,worst,sum
+depth,u_core/f2_e,u_core/g_csr.u_csr/instret,64,-0.429,-22.1
+depth,u_core/f2_e,u_core/target_m,30,-0.397,-5.0
+depth,u_core/f2_e,u_core/trap_m,1,-0.306,-0.3
+depth,u_core/f2_e,u_core/g_csr.u_csr/mpie,1,-0.279,-0.3
+depth,u_core/f2_e,u_core/tval_m,22,-0.258,-2.9
+wire,u_core/insn_e,u_core/g_csr.u_csr/instret,5,-0.190,-0.3
+depth,u_mem/ram_0,u_core/pc_f,29,-0.168,-1.6
+wire,u_core/res_m,u_core/res_m,1,-0.065,-0.1
+wire,u_core/data_w,u_core/res_m,2,-0.041,-0.1
+wire,u_mem/ram_2,u_core/pc_d,2,-0.024,-0.0

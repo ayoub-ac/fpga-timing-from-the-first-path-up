@@ -1,0 +1,4 @@
+% get_parts -filter {LUT_ELEMENTS > 25000 && LUT_ELEMENTS < 50000 && BLOCK_RAMS >= 100 && AVAILABLE_IOBS >= 200 && SPEED == -1}
+xc7a75tfgg484-1 xc7a75tfgg676-1 xc7a75tcsg324-1 xcau7p-sbvc484-1-e xcau7p-sbvc484-1-i xcau10p-ffvb676-1-e xcau10p-ffvb676-1-i xcau10p-sbvb484-1-e xcau10p-sbvb484-1-i xaau10p-ffvb676-1-i xaau10p-sbvb484-1-i xaau7p-sbvc484-1-i
+% get_property BANK_TYPE [get_iobanks 14]
+BT_HIGH_RANGE

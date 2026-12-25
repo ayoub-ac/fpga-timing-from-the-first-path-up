@@ -1,0 +1,62 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : cons
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.415ns  (arrival time - required time)
+  Source:                 x_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@6.250ns period=12.500ns})
+  Destination:            r_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@6.250ns period=12.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@37.500ns - clk rise@37.500ns)
+  Data Path Delay:        0.485ns  (logic 0.141ns (29.070%)  route 0.344ns (70.930%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.990ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.516ns
+  Timing Exception:       MultiCycle Path   Setup -end   4    Hold  -start 3
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)       37.500    37.500 r  
+    D15                                               0.000    37.500 r  clk (IN)
+                         net (fo=0)                   0.000    37.500    clk
+    D15                  IBUF (Prop_ibuf_I_O)         0.221    37.721 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.634    38.355    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026    38.381 r  clk_IBUF_BUFG_inst/O
+                         net (fo=67, routed)          0.593    38.974    clk_IBUF_BUFG
+    SLICE_X1Y15          FDRE                                         r  x_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X1Y15          FDRE (Prop_fdre_C_Q)         0.141    39.115 r  x_reg[0]/Q
+                         net (fo=49, routed)          0.344    39.459    x[0]
+    SLICE_X1Y15          FDRE                                         r  r_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       37.500    37.500 r  
+    D15                                               0.000    37.500 r  clk (IN)
+                         net (fo=0)                   0.000    37.500    clk
+    D15                  IBUF (Prop_ibuf_I_O)         0.410    37.910 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.689    38.599    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029    38.628 r  clk_IBUF_BUFG_inst/O
+                         net (fo=67, routed)          0.862    39.490    clk_IBUF_BUFG
+    SLICE_X1Y15          FDRE                                         r  r_reg[0]/C
+                         clock pessimism             -0.516    38.974    
+    SLICE_X1Y15          FDRE (Hold_fdre_C_D)         0.070    39.044    r_reg[0]
+  -------------------------------------------------------------------
+                         required time                        -39.044    
+                         arrival time                          39.459    
+  -------------------------------------------------------------------
+                         slack                                  0.415    
+
+
+
+

@@ -1,0 +1,6 @@
+cause,from,to,paths,worst,sum
+clocks,limit_cfg,store_old.kept,1152,-4.889,-5231.8
+clocks,limit_cfg,armed,1,-3.833,-3.8
+depth,last,sum_old.energy,35,-2.603,-64.9
+wire,sel_r,value,17,-1.996,-16.8
+block,ram,last,45,-0.465,-9.3

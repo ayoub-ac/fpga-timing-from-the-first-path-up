@@ -1,0 +1,7 @@
+get_property MIN_DELAY [get_package_pins E3]
+get_property MIN_DELAY [get_package_pins A18]
+get_property MIN_DELAY [get_package_pins G13]
+get_nodes -of [get_nets clk_IBUF]
+get_tiles -of [get_nodes -of [get_nets clk_IBUF]]
+llength [get_nodes -of [get_nets clk_IBUF_BUFG]]
+get_nodes -of [get_nets clk_IBUF_BUFG]

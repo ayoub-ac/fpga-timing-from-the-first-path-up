@@ -1,0 +1,10 @@
+netdelay PERIOD 5.8 PLACED -1.627 WNS -1.442 FMAX 138.1 WHS 0.147 LUT 1954 FF 1153 LEVELS 7 FROM u_core/insn_e_reg[21]_replica/C TO u_core/g_csr.u_csr/instret_reg[8]/D
+netdelay PERIOD 5.9 PLACED -1.172 WNS -0.993 FMAX 145.1 WHS 0.116 LUT 1918 FF 1119 LEVELS 9 FROM u_core/f2_e_reg[0]_replica/C TO u_core/g_csr.u_csr/instret_reg[35]/CE
+netdelay PERIOD 6.0 PLACED -1.123 WNS -1.095 FMAX 140.9 WHS 0.139 LUT 1913 FF 1107 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+netdelay PERIOD 6.1 PLACED -1.119 WNS -1.083 FMAX 139.2 WHS 0.068 LUT 1910 FF 1099 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+netdelay PERIOD 6.2 PLACED -1.150 WNS -1.131 FMAX 136.4 WHS 0.116 LUT 1948 FF 1152 LEVELS 10 FROM u_core/f1_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[23]/CE
+quick PERIOD 5.8 PLACED -1.600 WNS -1.665 FMAX 134.0 WHS 0.097 LUT 1905 FF 1094 LEVELS 8 FROM u_core/data_w_reg[16]/C TO u_core/g_csr.u_csr/instret_reg[10]/CE
+quick PERIOD 5.9 PLACED -1.795 WNS -1.730 FMAX 131.1 WHS 0.108 LUT 1905 FF 1094 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+quick PERIOD 6.0 PLACED -1.129 WNS -1.494 FMAX 133.4 WHS 0.085 LUT 1905 FF 1094 LEVELS 7 FROM u_core/insn_e_reg[21]/C TO u_core/res_m_reg[27]/D
+quick PERIOD 6.1 PLACED -1.248 WNS -1.326 FMAX 134.7 WHS 0.097 LUT 1905 FF 1094 LEVELS 9 FROM u_core/data_w_reg[7]/C TO u_core/trap_m_reg/D
+quick PERIOD 6.2 PLACED -1.192 WNS -1.333 FMAX 132.7 WHS 0.096 LUT 1905 FF 1094 LEVELS 8 FROM u_core/f2_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[20]/CE

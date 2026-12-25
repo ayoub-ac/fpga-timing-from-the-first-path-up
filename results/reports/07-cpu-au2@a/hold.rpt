@@ -1,0 +1,59 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design            : core_top
+| Device            : xcau10p-ffvb676
+| Speed File        : -2  PRODUCTION 1.30 03-14-2023
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.044ns  (arrival time - required time)
+  Source:                 u_core/g_md.u_md/r_reg[28]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.425ns period=2.850ns})
+  Destination:            u_core/g_md.u_md/r_reg[29]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.425ns period=2.850ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.097ns  (logic 0.060ns (62.058%)  route 0.037ns (37.942%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.006ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.019ns
+    Source Clock Delay      (SCD):    0.013ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1205, unset)         0.013     0.013    u_core/g_md.u_md/clk
+    SLICE_X30Y66         FDRE                                         r  u_core/g_md.u_md/r_reg[28]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y66         FDRE (Prop_BFF_SLICEM_C_Q)
+                                                      0.038     0.051 r  u_core/g_md.u_md/r_reg[28]/Q
+                         net (fo=5, routed)           0.029     0.080    u_core/g_md.u_md/r_reg_n_0_[28]
+    SLICE_X30Y66         LUT3 (Prop_B5LUT_SLICEM_I0_O)
+                                                      0.022     0.102 r  u_core/g_md.u_md/r[29]_i_1/O
+                         net (fo=1, routed)           0.008     0.110    u_core/g_md.u_md/r[29]_i_1_n_0
+    SLICE_X30Y66         FDRE                                         r  u_core/g_md.u_md/r_reg[29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=1205, unset)         0.019     0.019    u_core/g_md.u_md/clk
+    SLICE_X30Y66         FDRE                                         r  u_core/g_md.u_md/r_reg[29]/C
+                         clock pessimism              0.000     0.019    
+    SLICE_X30Y66         FDRE (Hold_BFF2_SLICEM_C_D)
+                                                      0.047     0.066    u_core/g_md.u_md/r_reg[29]
+  -------------------------------------------------------------------
+                         required time                         -0.066    
+                         arrival time                           0.110    
+  -------------------------------------------------------------------
+                         slack                                  0.044    
+
+
+
+

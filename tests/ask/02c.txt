@@ -1,0 +1,2 @@
+report_timing -from [get_cells {u_core/div_reg[0]}] -to [get_cells {u_core/div_reg[15]}] -file $book/results/reports/02-div/timing.rpt
+get_property REF_NAME [get_cells -of [get_sites SLICE_X5Y85]]

@@ -1,0 +1,54 @@
+Slack (VIOLATED) :        -2.520ns  (arrival time - required time)
+  Source:                 x_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            r_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by half  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             half
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (half rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.648ns  (logic 0.367ns (56.672%)  route 0.281ns (43.328%))
+  Logic Levels:           0  
+  Clock Path Skew:        2.975ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    7.957ns
+    Source Clock Delay      (SCD):    4.802ns
+    Clock Pessimism Removal (CPR):    0.180ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         1.418     1.418 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862     3.280    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091     3.371 r  clk_IBUF_BUFG_inst/O
+                         net (fo=2, routed)           1.431     4.802    clk_IBUF_BUFG
+    SLICE_X32Y91         FDRE                                         r  x_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X32Y91         FDRE (Prop_fdre_C_Q)         0.367     5.169 r  x_reg/Q
+                         net (fo=1, routed)           0.281     5.450    x
+    SLICE_X33Y90         FDRE                                         r  r_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock half rise edge)       0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         1.489     1.489 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.455    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     3.551 r  clk_IBUF_BUFG_inst/O
+                         net (fo=2, routed)           1.567     5.119    clk_IBUF_BUFG
+    SLICE_X36Y46         FDRE (Prop_fdre_C_Q)         0.456     5.575 r  half_reg/Q
+                         net (fo=2, routed)           0.736     6.310    half
+    BUFGCTRL_X0Y0        BUFG (Prop_bufg_I_O)         0.096     6.406 r  half_BUFG_inst/O
+                         net (fo=64, routed)          1.551     7.957    half_BUFG
+    SLICE_X33Y90         FDRE                                         r  r_reg[0]/C
+                         clock pessimism             -0.180     7.777    
+    SLICE_X33Y90         FDRE (Hold_fdre_C_D)         0.192     7.969    r_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -7.969    
+                         arrival time                           5.450    
+  -------------------------------------------------------------------
+                         slack                                 -2.520    
+
+
+
+

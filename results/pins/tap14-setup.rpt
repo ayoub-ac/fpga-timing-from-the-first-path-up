@@ -1,0 +1,55 @@
+Slack (MET) :             0.523ns  (required time - arrival time)
+  Source:                 d
+                            (input port clocked by dclk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            first_reg/D
+                            (rising edge-triggered cell FDRE clocked by dclk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             dclk
+  Path Type:              Setup (Max at Fast Process Corner)
+  Requirement:            4.000ns  (dclk rise@4.000ns - dclk rise@0.000ns)
+  Data Path Delay:        2.054ns  (logic 2.054ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           2  (IBUF=1 IDELAYE2=1)
+  Input Delay:            2.400ns
+  Clock Path Skew:        1.015ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.015ns = ( 5.015 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dclk rise edge)       0.000     0.000 r  
+                         input delay                  2.400     2.400    
+    A6                                                0.000     2.400 r  d (IN)
+                         net (fo=0)                   0.000     2.400    d
+    A6                   IBUF (Prop_ibuf_I_O)         0.461     2.861 r  b3/O
+                         net (fo=1, routed)           0.000     2.861    pin_d
+    IDELAY_X1Y94         IDELAYE2 (Prop_idelaye2_IDATAIN_DATAOUT)
+                                                      1.593     4.454 r  taps/DATAOUT
+                         net (fo=1, routed)           0.000     4.454    late
+    ILOGIC_X1Y94         FDRE                                         r  first_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dclk rise edge)       4.000     4.000 r  
+    E3                                                0.000     4.000 r  dclk (IN)
+                         net (fo=0)                   0.000     4.000    dclk
+    E3                   IBUF (Prop_ibuf_I_O)         0.257     4.257 r  b0/O
+                         net (fo=2, routed)           0.179     4.436    pin_clk
+    BUFIO_X1Y6           BUFIO (Prop_bufio_I_O)       0.483     4.919 r  b1/O
+                         net (fo=1, routed)           0.096     5.015    clk_io
+    ILOGIC_X1Y94         FDRE                                         r  first_reg/C
+                         clock pessimism              0.000     5.015    
+                         clock uncertainty           -0.035     4.979    
+    ILOGIC_X1Y94         FDRE (Setup_fdre_C_D)       -0.002     4.977    first_reg
+  -------------------------------------------------------------------
+                         required time                          4.977    
+                         arrival time                          -4.454    
+  -------------------------------------------------------------------
+                         slack                                  0.523    
+
+
+
+

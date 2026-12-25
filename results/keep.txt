@@ -1,0 +1,3 @@
+none synth 1 net  opt 1 remap 1
+keep synth 2 net both opt 2 remap 1
+dont synth 2 net both opt 2 remap 2

@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : states
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.311ns  (required time - arrival time)
+  Source:                 FSM_onehot_state_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@0.950ns period=1.900ns})
+  Destination:            FSM_onehot_state_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@0.950ns period=1.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            1.900ns  (clk rise@1.900ns - clk rise@0.000ns)
+  Data Path Delay:        1.536ns  (logic 0.937ns (60.992%)  route 0.599ns (39.008%))
+  Logic Levels:           2  (LUT3=1 LUT5=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 2.824 - 1.900 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=11, unset)           0.973     0.973    clk
+    SLICE_X4Y18          FDRE                                         r  FSM_onehot_state_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X4Y18          FDRE (Prop_fdre_C_Q)         0.456     1.429 r  FSM_onehot_state_reg[5]/Q
+                         net (fo=3, routed)           0.447     1.876    FSM_onehot_state_reg_n_0_[5]
+    SLICE_X5Y18          LUT5 (Prop_lut5_I1_O)        0.149     2.025 r  FSM_onehot_state[0]_i_2/O
+                         net (fo=1, routed)           0.152     2.177    FSM_onehot_state[0]_i_2_n_0
+    SLICE_X5Y18          LUT3 (Prop_lut3_I2_O)        0.332     2.509 r  FSM_onehot_state[0]_i_1/O
+                         net (fo=1, routed)           0.000     2.509    FSM_onehot_state[0]_i_1_n_0
+    SLICE_X5Y18          FDRE                                         r  FSM_onehot_state_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        1.900     1.900 r  
+                                                      0.000     1.900 r  clk (IN)
+                         net (fo=11, unset)           0.924     2.824    clk
+    SLICE_X5Y18          FDRE                                         r  FSM_onehot_state_reg[0]/C
+                         clock pessimism              0.000     2.824    
+                         clock uncertainty           -0.035     2.789    
+    SLICE_X5Y18          FDRE (Setup_fdre_C_D)        0.031     2.820    FSM_onehot_state_reg[0]
+  -------------------------------------------------------------------
+                         required time                          2.820    
+                         arrival time                          -2.509    
+  -------------------------------------------------------------------
+                         slack                                  0.311    
+
+
+
+

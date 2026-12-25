@@ -1,0 +1,4 @@
+GND GND
+VCC VCC
+FDRE a_reg
+FDRE q_reg

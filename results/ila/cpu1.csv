@@ -1,0 +1,4 @@
+kind,period,wns,fmax,from,to,levels,wire,lut,ff,bram
+none,6.0,-1.540,132.6,u_core/f1_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[52]/CE,10,5.125,1905,1097,4
+none,5.7,-1.885,131.8,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D,12,2.891,1906,1094,4
+none,6.3,-1.052,136.0,u_core/res_m_reg[2]/C,u_core/g_csr.u_csr/instret_reg[60]/CE,10,4.845,1905,1094,4

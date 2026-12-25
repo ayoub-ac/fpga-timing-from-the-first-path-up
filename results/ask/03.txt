@@ -1,0 +1,34 @@
+% set box [get_tiles INT_L_X4Y85]
+INT_L_X4Y85
+% llength [get_pips -of $box]
+3737
+% llength [get_pips -uphill -of [get_nodes $box/IMUX_L8]]
+25
+% get_wires -of [get_nodes $box/NN6BEG0]
+INT_L_X4Y85/NN6BEG0 INT_L_X4Y91/NN6END0 INT_L_X4Y90/NN6END_S1_0 INT_L_X4Y86/NN6A0 INT_L_X4Y87/NN6B0 INT_L_X4Y88/NN6C0 INT_L_X4Y89/NN6D0 INT_L_X4Y90/NN6E0
+% lsort -unique [get_property TILE [get_pips -downhill -of [get_nodes $box/NN6BEG0]]]
+INT_L_X4Y90 INT_L_X4Y91
+% llength [get_pips -downhill -of [get_nodes $box/NN6BEG0]]
+18
+% get_property ROUTE [get_nets {u_core/old[6]}]
+ { CLBLM_M_DQ CLBLM_LOGIC_OUTS7 IMUX46 CLBLM_L_D5 }  
+% get_property ROUTE [get_nets {rxd_IBUF}]
+ { IOB_IBUF1 LIOI_I1 LIOI_ILOGIC1_D IOI_ILOGIC1_O IOI_LOGIC_OUTS18_0 INT_INTERFACE_LOGIC_OUTS_L18 SS6BEG0 EE2BEG0 SS6BEG0 SS6BEG0 SS6BEG0 SS6BEG0 SS6BEG0 SL1BEG0 ER1BEG1 IMUX4 CLBLM_M_A6 }  
+% get_property SLOW_MAX [get_net_delays -of [get_nets {rxd_IBUF}]]
+2468
+% get_property SLOW_MAX [get_net_delays -of [get_nets {u_core/old[6]}]]
+262
+% get_property IS_BUFFERED_2_1 [lindex [get_pips -uphill -of [get_nodes $box/NN6BEG0]] 0]
+1
+% get_site_pins -of [get_pins -leaf -of [get_nets {u_core/left[2]_i_2_n_0}] -filter {DIRECTION == IN}]
+SLICE_X9Y78/A1
+% lsort -unique [get_property NAME [get_pips -uphill -of [get_nodes $box/LV_L18]]]
+INT_L_X4Y67/INT_L.ER1END0->>LV_L0 INT_L_X4Y67/INT_L.LH6->>LV_L0 INT_L_X4Y67/INT_L.LV_L0<<->>LH0 INT_L_X4Y67/INT_L.LV_L0<<->>LH12 INT_L_X4Y67/INT_L.LV_L0<<->>LV_L18 INT_L_X4Y67/INT_L.NN6END0->>LV_L0 INT_L_X4Y67/INT_L.NR1END0->>LV_L0 INT_L_X4Y67/INT_L.NW6END0->>LV_L0 INT_L_X4Y67/INT_L.SR1BEG_S0->>LV_L0 INT_L_X4Y67/INT_L.SW6END0->>LV_L0 INT_L_X4Y67/INT_L.WR1END0->>LV_L0 INT_L_X4Y67/INT_L.WW4END0->>LV_L0 INT_L_X4Y85/INT_L.ER1END0->>LV_L18 INT_L_X4Y85/INT_L.LH6->>LV_L18 INT_L_X4Y85/INT_L.LV_L0<<->>LV_L18 INT_L_X4Y85/INT_L.LV_L18<<->>LH0 INT_L_X4Y85/INT_L.LV_L18<<->>LH12 INT_L_X4Y85/INT_L.NN6END0->>LV_L18 INT_L_X4Y85/INT_L.NR1END0->>LV_L18 INT_L_X4Y85/INT_L.NW6END0->>LV_L18 INT_L_X4Y85/INT_L.SR1BEG_S0->>LV_L18 INT_L_X4Y85/INT_L.SW6END0->>LV_L18 INT_L_X4Y85/INT_L.WR1END0->>LV_L18 INT_L_X4Y85/INT_L.WW4END0->>LV_L18
+% lsort -unique [get_property NAME [get_pips -uphill -of [get_nodes $box/LV_L0]]]
+ERROR: ERROR: [Common 17-55] 'get_property' expects at least one object.
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+
+% lsort -unique [get_property TILE [get_pips -downhill -of [get_nodes INT_L_X4Y0/SS6BEG0]]]
+INT_L_X4Y5
+% llength [get_pips -of $box -filter {IS_BUFFERED_2_1}]
+3737

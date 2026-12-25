@@ -1,0 +1,4 @@
+way,lut,ff,bram,wns_wr,wns_rd,crossing,exceptions
+ip,82,202,0.5,2.959,2.152,8.000 6.769,MaxDelay Path 8.000ns -datapath_only
+xpm,95,155,0.5,4.386,2.521,8.000 6.680,MaxDelay Path 8.000ns -datapath_only
+own,29,89,0.5,3.264,1.553,6.000 4.676,MaxDelay Path 6.000ns -datapath_only

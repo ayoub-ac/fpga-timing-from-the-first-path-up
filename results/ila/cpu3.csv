@@ -1,0 +1,4 @@
+kind,period,wns,fmax,from,to,levels,wire,lut,ff,bram
+pipe2,6.0,-1.268,137.6,u_core/f1_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[37]/CE,9,4.778,3122,3248,6
+pipe2,5.7,-1.663,135.8,u_core/res_m_reg[19]/C,u_core/g_csr.u_csr/instret_reg[33]/CE,7,5.359,3139,3257,6
+pipe2,6.3,-1.230,132.8,u_core/data_w_reg[4]/C,u_core/res_m_reg[8]/D,7,5.908,3124,3248,6

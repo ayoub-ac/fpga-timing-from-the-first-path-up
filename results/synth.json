@@ -1,0 +1,9440 @@
+{
+"01-toobig-50": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.17,
+"dsp": 0,
+"ff": 21006,
+"fmax": 449.4,
+"from": "r_reg[16878]/C",
+"gen": {},
+"latch": 0,
+"levels": 1,
+"logic": 0.642,
+"lut": 21000,
+"lut_cells": 21000,
+"lut_logic": 21000,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r[10000]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+],
+"r[10001]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+],
+"r[10002]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+],
+"r[10003]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+],
+"r[10004]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+],
+"r[10005]_i_1": [
+"LUT6",
+"64'h8778787878787878"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.528,
+"part": "xc7a50tcsg324-1",
+"period": 10.0,
+"slices": 5547,
+"srl": 0,
+"to": "r_reg[16884]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.106,
+"wns": 7.775
+},
+"02-ctrl1": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 1
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 17,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl1-auto": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 1
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 17,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl16": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 16
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 51,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl16-auto": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 16
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 51,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl2": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 2
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 15,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl32": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 32
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 59,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl32-auto": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.675,
+"dsp": 0,
+"ff": 64,
+"fmax": 594.5,
+"from": "q_reg[20]/C",
+"gen": {
+"GROUPS": 32
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.642,
+"lut": 32,
+"lut_cells": 64,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[10]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[11]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[12]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[13]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[14]_i_1": [
+"LUT3",
+"8'hB8"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.033,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 12,
+"srl": 0,
+"to": "q_reg[20]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.247,
+"wns": 3.318
+},
+"02-ctrl4": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 4
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 24,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl64": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 64
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 64,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl64-auto": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.297,
+"dsp": 0,
+"ff": 64,
+"fmax": 768.0,
+"from": "q_reg[12]/C",
+"gen": {
+"GROUPS": 64
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.642,
+"lut": 64,
+"lut_cells": 64,
+"lut_logic": 64,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[10]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[11]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[12]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[13]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"q[14]_i_1": [
+"LUT3",
+"8'hB8"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.655,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[12]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.204,
+"wns": 3.698
+},
+"02-ctrl8": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 8
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 40,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-ctrl8-auto": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 64,
+"from": "en[0]",
+"gen": {
+"GROUPS": 8
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 40,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"02-pair": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.509,
+"dsp": 0,
+"ff": 7,
+"fmax": 639.4,
+"from": "r_reg[2]/C",
+"gen": {},
+"latch": 0,
+"levels": 1,
+"logic": 0.58,
+"lut": 1,
+"lut_cells": 2,
+"lut_logic": 1,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"all_on_i_1": [
+"LUT5",
+"32'h80000000"
+],
+"odd_i_1": [
+"LUT5",
+"32'h96696996"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.929,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 2,
+"srl": 0,
+"to": "all_on_reg/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.157,
+"wns": 3.436
+},
+"03-copies": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.512,
+"dsp": 0,
+"ff": 65,
+"fmax": 639.4,
+"from": "en_reg[3]/C",
+"gen": {},
+"latch": 0,
+"levels": 1,
+"logic": 0.58,
+"lut": 32,
+"lut_cells": 64,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.932,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 11,
+"srl": 0,
+"to": "q_reg[42]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.301,
+"wns": 0.436
+},
+"03-copies-keep": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.526,
+"dsp": 0,
+"ff": 68,
+"fmax": 632.5,
+"from": "en_reg[1]/C",
+"gen": {
+"KEEP_THEM": "true"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.773,
+"lut": 64,
+"lut_cells": 64,
+"lut_logic": 64,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.753,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[16]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.189,
+"wns": 0.419
+},
+"06-au-1": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.36,
+"dsp": 0,
+"ff": 191,
+"fmax": 591.4,
+"from": "wa1_reg[10]/C",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 1,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.099,
+"lut": 0,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.261,
+"part": "xcau10p-sbvb484-1-e",
+"period": 2.0,
+"slices": 0,
+"srl": 0,
+"to": "mem_reg_bram_16/ADDRARDADDR[10]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.062,
+"wns": 0.309
+},
+"06-au-2": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.517,
+"dsp": 0,
+"ff": 164,
+"fmax": 504.5,
+"from": "wa1_reg[14]_replica/C",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 2,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.134,
+"lut": 0,
+"lut_cells": 48,
+"lut_logic": 44,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"mem_reg_bram_0_i_2": [
+"LUT1",
+"2'h1"
+],
+"mem_reg_bram_0_i_3": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_bram_11_i_1": [
+"LUT2",
+"4'h8"
+],
+"mem_reg_bram_12_i_1": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_bram_15_i_1": [
+"LUT2",
+"4'h8"
+],
+"mem_reg_bram_16_i_1": [
+"LUT2",
+"4'h2"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.383,
+"part": "xcau10p-sbvb484-1-e",
+"period": 2.0,
+"slices": 0,
+"srl": 0,
+"to": "mem_reg_bram_22/WEA[0]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.061,
+"wns": 0.018
+},
+"06-au-4": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.796,
+"dsp": 0,
+"ff": 153,
+"fmax": 513.3,
+"from": "mem_reg_bram_8/CLKBWRCLK",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 4,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 2,
+"logic": 1.703,
+"lut": 0,
+"lut_cells": 47,
+"lut_logic": 44,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"mem_reg_bram_0_i_1": [
+"LUT2",
+"4'h1"
+],
+"mem_reg_bram_0_i_2": [
+"LUT2",
+"4'h1"
+],
+"mem_reg_bram_0_i_3": [
+"LUT3",
+"8'h02"
+],
+"mem_reg_bram_1_i_1": [
+"LUT2",
+"4'hB"
+],
+"mem_reg_bram_1_i_2": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_bram_1_i_3": [
+"LUT2",
+"4'h2"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.093,
+"part": "xcau10p-sbvb484-1-e",
+"period": 2.0,
+"slices": 0,
+"srl": 0,
+"to": "mem_reg_bram_11/CASDINB[0]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.049,
+"wns": 0.052
+},
+"06-au-8": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.783,
+"dsp": 0,
+"ff": 151,
+"fmax": 340.7,
+"from": "mem_reg_bram_8/CLKBWRCLK",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 8,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 6,
+"logic": 2.566,
+"lut": 0,
+"lut_cells": 63,
+"lut_logic": 48,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"mem_reg_bram_0_i_1": [
+"LUT3",
+"8'h01"
+],
+"mem_reg_bram_0_i_2": [
+"LUT3",
+"8'h01"
+],
+"mem_reg_bram_0_i_3": [
+"LUT4",
+"16'h0002"
+],
+"mem_reg_bram_1_i_1": [
+"LUT3",
+"8'hEF"
+],
+"mem_reg_bram_1_i_2": [
+"LUT3",
+"8'h02"
+],
+"mem_reg_bram_1_i_3": [
+"LUT3",
+"8'h02"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.217,
+"part": "xcau10p-sbvb484-1-e",
+"period": 2.0,
+"slices": 0,
+"srl": 0,
+"to": "mem_reg_bram_15/CASDINB[0]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.061,
+"wns": -0.935
+},
+"06-au-free": {
+"bram": 29.0,
+"bram18": 0,
+"bram36": 29,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.857,
+"dsp": 0,
+"ff": 155,
+"fmax": 255.1,
+"from": "mem_reg_bram_0/CLKBWRCLK",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": -1,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 8,
+"logic": 2.702,
+"lut": 0,
+"lut_cells": 151,
+"lut_logic": 126,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"mem_reg_bram_0_i_1": [
+"LUT4",
+"16'h0001"
+],
+"mem_reg_bram_0_i_2": [
+"LUT4",
+"16'h0001"
+],
+"mem_reg_bram_0_i_3": [
+"LUT5",
+"32'h00000002"
+],
+"mem_reg_bram_10_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_bram_10_i_2": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_bram_10_i_3": [
+"LUT5",
+"32'h00000080"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.155,
+"part": "xcau10p-sbvb484-1-e",
+"period": 2.0,
+"slices": 0,
+"srl": 0,
+"to": "word2_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.058,
+"wns": -1.92
+},
+"06-big-flat": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.141,
+"dsp": 0,
+"ff": 220,
+"fmax": 358.3,
+"from": "ra1_reg[5]_rep/C",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 1,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.685,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 118,
+"srl": 0,
+"to": "mem_reg_0_7/ADDRBWRADDR[5]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.093,
+"wns": 0.209
+},
+"06-big-power": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 5.902,
+"dsp": 0,
+"ff": 419,
+"fmax": 167.9,
+"from": "mem_reg_bram_6/CLKBWRCLK",
+"gen": {
+"AW": 15,
+"DECOMP": "power",
+"DW": 32,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 3,
+"logic": 3.089,
+"lut": 384,
+"lut_cells": 384,
+"lut_logic": 384,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"mem_reg_bram_0_i_2": [
+"LUT5",
+"32'h00000001"
+],
+"mem_reg_bram_0_i_3": [
+"LUT6",
+"64'h0000000000000002"
+],
+"mem_reg_bram_10_i_2": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_bram_10_i_3": [
+"LUT6",
+"64'h0000000800000000"
+],
+"mem_reg_bram_11_i_2": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_bram_11_i_3": [
+"LUT6",
+"64'h0000000008000000"
+]
+},
+"mmcm": 0,
+"muxf7": 128,
+"muxf8": 0,
+"net": 2.813,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 276,
+"srl": 0,
+"to": "word2_reg[12]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.082,
+"wns": -2.955
+},
+"06-big-speed": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.141,
+"dsp": 0,
+"ff": 220,
+"fmax": 358.3,
+"from": "ra1_reg[5]_rep/C",
+"gen": {
+"AW": 15,
+"DW": 32,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.685,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 118,
+"srl": 0,
+"to": "mem_reg_0_7/ADDRBWRADDR[5]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.093,
+"wns": 0.209
+},
+"06-big-tall": {
+"bram": 32.0,
+"bram18": 0,
+"bram36": 32,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.141,
+"dsp": 0,
+"ff": 220,
+"fmax": 358.3,
+"from": "ra1_reg[5]_rep/C",
+"gen": {
+"AW": 15,
+"DW": 32,
+"HEIGHT": 2,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.685,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 118,
+"srl": 0,
+"to": "mem_reg_0_7/ADDRBWRADDR[5]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.093,
+"wns": 0.209
+},
+"06-block1024@2.4": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.36,
+"dsp": 0,
+"ff": 117,
+"fmax": 293.0,
+"from": "mem_reg/CLKBWRCLK",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.782,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 24,
+"srl": 0,
+"to": "q_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.07,
+"wns": -1.013
+},
+"06-block1024@2.5": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.36,
+"dsp": 0,
+"ff": 117,
+"fmax": 293.0,
+"from": "mem_reg/CLKBWRCLK",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.782,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 24,
+"srl": 0,
+"to": "q_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.07,
+"wns": -0.913
+},
+"06-block1024@2.6": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.36,
+"dsp": 0,
+"ff": 117,
+"fmax": 293.0,
+"from": "mem_reg/CLKBWRCLK",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.782,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 24,
+"srl": 0,
+"to": "q_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.07,
+"wns": -0.813
+},
+"06-block128@2.4": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 111,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[20]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -1.024
+},
+"06-block128@2.5": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.393,
+"dsp": 0,
+"ff": 111,
+"fmax": 290.2,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.815,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[3]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.946
+},
+"06-block128@2.6": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.393,
+"dsp": 0,
+"ff": 111,
+"fmax": 290.2,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.815,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[3]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.846
+},
+"06-block2048@2.4": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.077,
+"dsp": 0,
+"ff": 119,
+"fmax": 319.3,
+"from": "mem_reg_0/CLKBWRCLK",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.499,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 29,
+"srl": 0,
+"to": "q_reg[12]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.071,
+"wns": -0.732
+},
+"06-block2048@2.5": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.077,
+"dsp": 0,
+"ff": 119,
+"fmax": 319.3,
+"from": "mem_reg_0/CLKBWRCLK",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.499,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 29,
+"srl": 0,
+"to": "q_reg[12]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.071,
+"wns": -0.632
+},
+"06-block2048@2.6": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.077,
+"dsp": 0,
+"ff": 119,
+"fmax": 319.3,
+"from": "mem_reg_0/CLKBWRCLK",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.499,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 29,
+"srl": 0,
+"to": "q_reg[12]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.071,
+"wns": -0.532
+},
+"06-block256@2.4": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.387,
+"dsp": 0,
+"ff": 113,
+"fmax": 290.8,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.809,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 22,
+"srl": 0,
+"to": "q_reg[4]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -1.039
+},
+"06-block256@2.5": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 113,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.924
+},
+"06-block256@2.6": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 113,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.824
+},
+"06-block32@2.4": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 107,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 18,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -1.024
+},
+"06-block32@2.5": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 107,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 17,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.924
+},
+"06-block32@2.6": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 107,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 17,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.072,
+"wns": -0.824
+},
+"06-block512@2.4": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.372,
+"dsp": 0,
+"ff": 115,
+"fmax": 292.0,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.794,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[26]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.114,
+"wns": -1.025
+},
+"06-block512@2.5": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.393,
+"dsp": 0,
+"ff": 115,
+"fmax": 290.2,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.815,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[3]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.114,
+"wns": -0.946
+},
+"06-block512@2.6": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.393,
+"dsp": 0,
+"ff": 115,
+"fmax": 290.2,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.815,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[3]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.114,
+"wns": -0.846
+},
+"06-block64@2.4": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 109,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 19,
+"srl": 0,
+"to": "q_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.074,
+"wns": -1.024
+},
+"06-block64@2.5": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 109,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 18,
+"srl": 0,
+"to": "q_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.074,
+"wns": -0.924
+},
+"06-block64@2.6": {
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.371,
+"dsp": 0,
+"ff": 109,
+"fmax": 292.1,
+"from": "mem_reg/CLKARDCLK",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "block"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.793,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 18,
+"srl": 0,
+"to": "q_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.074,
+"wns": -0.824
+},
+"06-chain32-all": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.288,
+"dsp": 32,
+"ff": 18,
+"fmax": 354.4,
+"from": "x0_reg[14]/C",
+"gen": {
+"N": 32,
+"NEIGHBORS": "false"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.832,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 11,
+"srl": 0,
+"to": "p_reg[32]/B[14]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.322,
+"wns": -0.622
+},
+"06-chain32-near": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 0.534,
+"dsp": 32,
+"ff": 18,
+"fmax": 495.5,
+"from": "p_reg[28]/CLK",
+"gen": {
+"N": 32,
+"NEIGHBORS": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.478,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.056,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 5,
+"srl": 0,
+"to": "p_reg[29]/PCIN[0]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element x1_reg[32] was removed.  [rtl/chain.vhd:35]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.247,
+"wns": 0.182
+},
+"06-chain64-all": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.388,
+"dsp": 64,
+"ff": 0,
+"fmax": 239.6,
+"from": "p_reg[60]/CLK",
+"gen": {
+"N": 64,
+"NEIGHBORS": "false"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.434,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.954,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 0,
+"srl": 0,
+"to": "p_reg[61]/C[5]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.472,
+"wns": -1.973
+},
+"06-chain64-near": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.476,
+"dsp": 64,
+"ff": 84,
+"fmax": 276.4,
+"from": "p_reg[60]/CLK",
+"gen": {
+"N": 64,
+"NEIGHBORS": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 2.191,
+"lut": 72,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 72,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.285,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 76,
+"srl": 72,
+"to": "p_reg[60]_psdsp_34/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element x1_reg[64] was removed.  [rtl/chain.vhd:35]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.193,
+"wns": -1.418
+},
+"06-distributed1024@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.303,
+"dsp": 0,
+"ff": 246,
+"fmax": 300.9,
+"from": "ra1_reg[1]_rep__0_replica_4/C",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.053,
+"lut": 880,
+"lut_cells": 176,
+"lut_logic": 176,
+"lut_mem": 704,
+"lutram": 176,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT5",
+"32'h00000002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_320_383_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_384_447_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+]
+},
+"mmcm": 0,
+"muxf7": 64,
+"muxf8": 32,
+"net": 2.25,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 313,
+"srl": 0,
+"to": "word1_reg[22]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.053,
+"wns": -0.923
+},
+"06-distributed1024@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.362,
+"dsp": 0,
+"ff": 261,
+"fmax": 295.7,
+"from": "ra1_reg[3]/C",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.01,
+"lut": 880,
+"lut_cells": 176,
+"lut_logic": 176,
+"lut_mem": 704,
+"lutram": 176,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT5",
+"32'h00000002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_320_383_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_384_447_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+]
+},
+"mmcm": 0,
+"muxf7": 64,
+"muxf8": 32,
+"net": 2.352,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 318,
+"srl": 0,
+"to": "word1_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.065,
+"wns": -0.882
+},
+"06-distributed1024@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.399,
+"dsp": 0,
+"ff": 251,
+"fmax": 292.5,
+"from": "ra1_reg[4]/C",
+"gen": {
+"AW": 10,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.015,
+"lut": 884,
+"lut_cells": 180,
+"lut_logic": 180,
+"lut_mem": 704,
+"lutram": 176,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT5",
+"32'h00000002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_192_255_0_2_i_1_replica": [
+"LUT5",
+"32'h00400000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT5",
+"32'h00020000"
+],
+"mem_reg_256_319_0_2_i_1_replica": [
+"LUT5",
+"32'h00020000"
+]
+},
+"mmcm": 0,
+"muxf7": 64,
+"muxf8": 32,
+"net": 2.384,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 321,
+"srl": 0,
+"to": "word1_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.04,
+"wns": -0.819
+},
+"06-distributed128@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.86,
+"dsp": 0,
+"ff": 145,
+"fmax": 343.4,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 138,
+"lut_cells": 66,
+"lut_logic": 50,
+"lut_mem": 88,
+"lutram": 22,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT2",
+"4'h8"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.156,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 54,
+"srl": 0,
+"to": "word1_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.052,
+"wns": -0.512
+},
+"06-distributed128@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.705,
+"dsp": 0,
+"ff": 152,
+"fmax": 368.5,
+"from": "ra1_reg[0]_replica/C",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.73,
+"lut": 138,
+"lut_cells": 66,
+"lut_logic": 50,
+"lut_mem": 88,
+"lutram": 22,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT2",
+"4'h8"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.975,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 52,
+"srl": 0,
+"to": "word1_reg[17]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.04,
+"wns": -0.214
+},
+"06-distributed128@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.911,
+"dsp": 0,
+"ff": 150,
+"fmax": 342.5,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 7,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.734,
+"lut": 137,
+"lut_cells": 66,
+"lut_logic": 49,
+"lut_mem": 88,
+"lutram": 22,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT2",
+"4'h2"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT2",
+"4'h8"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.177,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 61,
+"srl": 0,
+"to": "word1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.041,
+"wns": -0.32
+},
+"06-distributed2048@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 4.286,
+"dsp": 0,
+"ff": 348,
+"fmax": 230.5,
+"from": "ra1_reg[1]_rep__3_replica_1/C",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.215,
+"lut": 1760,
+"lut_cells": 352,
+"lut_logic": 352,
+"lut_mem": 1408,
+"lutram": 352,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT6",
+"64'h0000000000000002"
+],
+"mem_reg_1024_1087_0_2_i_1": [
+"LUT6",
+"64'h0000000000000008"
+],
+"mem_reg_1088_1151_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1152_1215_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1216_1279_0_2_i_1": [
+"LUT6",
+"64'h1000000000000000"
+],
+"mem_reg_1280_1343_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+]
+},
+"mmcm": 0,
+"muxf7": 128,
+"muxf8": 0,
+"net": 3.071,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 636,
+"srl": 0,
+"to": "word1_reg[17]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.055,
+"wns": -1.938
+},
+"06-distributed2048@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 4.367,
+"dsp": 0,
+"ff": 351,
+"fmax": 226.3,
+"from": "ra1_reg[1]_rep__1_replica_1/C",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.24,
+"lut": 1760,
+"lut_cells": 352,
+"lut_logic": 352,
+"lut_mem": 1408,
+"lutram": 352,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT6",
+"64'h0000000000000002"
+],
+"mem_reg_1024_1087_0_2_i_1": [
+"LUT6",
+"64'h0000000000000008"
+],
+"mem_reg_1088_1151_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1152_1215_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1216_1279_0_2_i_1": [
+"LUT6",
+"64'h1000000000000000"
+],
+"mem_reg_1280_1343_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+]
+},
+"mmcm": 0,
+"muxf7": 128,
+"muxf8": 0,
+"net": 3.127,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 635,
+"srl": 0,
+"to": "word1_reg[9]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.063,
+"wns": -1.919
+},
+"06-distributed2048@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 4.425,
+"dsp": 0,
+"ff": 299,
+"fmax": 223.3,
+"from": "ra1_reg[3]/C",
+"gen": {
+"AW": 11,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.385,
+"lut": 1760,
+"lut_cells": 352,
+"lut_logic": 352,
+"lut_mem": 1408,
+"lutram": 352,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT6",
+"64'h0000000000000002"
+],
+"mem_reg_1024_1087_0_2_i_1": [
+"LUT6",
+"64'h0000000000000008"
+],
+"mem_reg_1088_1151_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1152_1215_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+],
+"mem_reg_1216_1279_0_2_i_1": [
+"LUT6",
+"64'h1000000000000000"
+],
+"mem_reg_1280_1343_0_2_i_1": [
+"LUT6",
+"64'h0000100000000000"
+]
+},
+"mmcm": 0,
+"muxf7": 128,
+"muxf8": 0,
+"net": 3.04,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 590,
+"srl": 0,
+"to": "word1_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.065,
+"wns": -1.878
+},
+"06-distributed256@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.856,
+"dsp": 0,
+"ff": 153,
+"fmax": 343.8,
+"from": "ra1_reg[3]/C",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 244,
+"lut_cells": 68,
+"lut_logic": 68,
+"lut_mem": 176,
+"lutram": 44,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT3",
+"8'h02"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT3",
+"8'h80"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.152,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 91,
+"srl": 0,
+"to": "word1_reg[23]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.04,
+"wns": -0.509
+},
+"06-distributed256@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.77,
+"dsp": 0,
+"ff": 165,
+"fmax": 354.2,
+"from": "ra1_reg[0]_replica_1/C",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 244,
+"lut_cells": 68,
+"lut_logic": 68,
+"lut_mem": 176,
+"lutram": 44,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT3",
+"8'h02"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT3",
+"8'h80"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.066,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 99,
+"srl": 0,
+"to": "word1_reg[14]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.062,
+"wns": -0.323
+},
+"06-distributed256@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.948,
+"dsp": 0,
+"ff": 153,
+"fmax": 333.3,
+"from": "ra1_reg[2]/C",
+"gen": {
+"AW": 8,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 244,
+"lut_cells": 68,
+"lut_logic": 68,
+"lut_mem": 176,
+"lutram": 44,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT3",
+"8'h02"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT3",
+"8'h80"
+],
+"mem_reg_64_127_0_2_i_1": [
+"LUT3",
+"8'h40"
+],
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.244,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 96,
+"srl": 0,
+"to": "word1_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.043,
+"wns": -0.4
+},
+"06-distributed32@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.874,
+"dsp": 0,
+"ff": 139,
+"fmax": 531.6,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.642,
+"lut": 54,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 22,
+"lutram": 5,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.232,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 27,
+"srl": 0,
+"to": "word1_reg[7]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.028,
+"wns": 0.519
+},
+"06-distributed32@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.058,
+"dsp": 0,
+"ff": 139,
+"fmax": 484.7,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.718,
+"lut": 54,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 22,
+"lutram": 5,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.34,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 27,
+"srl": 0,
+"to": "word1_reg[30]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.08,
+"wns": 0.437
+},
+"06-distributed32@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.946,
+"dsp": 0,
+"ff": 139,
+"fmax": 512.6,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 5,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.718,
+"lut": 54,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 22,
+"lutram": 5,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.228,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 27,
+"srl": 0,
+"to": "word1_reg[11]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.083,
+"wns": 0.649
+},
+"06-distributed512@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.457,
+"dsp": 0,
+"ff": 185,
+"fmax": 325.2,
+"from": "wa1_reg[8]/C",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.58,
+"lut": 456,
+"lut_cells": 104,
+"lut_logic": 104,
+"lut_mem": 352,
+"lutram": 88,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT4",
+"16'h0002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_320_383_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_384_447_0_2_i_1": [
+"LUT4",
+"16'h2000"
+]
+},
+"mmcm": 0,
+"muxf7": 32,
+"muxf8": 0,
+"net": 1.877,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 158,
+"srl": 0,
+"to": "mem_reg_320_383_0_2/RAMA/WE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.041,
+"wns": -0.675
+},
+"06-distributed512@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.069,
+"dsp": 0,
+"ff": 209,
+"fmax": 323.7,
+"from": "ra1_reg[1]_rep_replica_2/C",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 3,
+"logic": 0.949,
+"lut": 456,
+"lut_cells": 104,
+"lut_logic": 104,
+"lut_mem": 352,
+"lutram": 88,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT4",
+"16'h0002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_320_383_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_384_447_0_2_i_1": [
+"LUT4",
+"16'h2000"
+]
+},
+"mmcm": 0,
+"muxf7": 32,
+"muxf8": 0,
+"net": 2.12,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 178,
+"srl": 0,
+"to": "word1_reg[20]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.053,
+"wns": -0.589
+},
+"06-distributed512@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.134,
+"dsp": 0,
+"ff": 198,
+"fmax": 317.1,
+"from": "ra1_reg[0]_replica_2/C",
+"gen": {
+"AW": 9,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 3,
+"logic": 0.949,
+"lut": 456,
+"lut_cells": 104,
+"lut_logic": 104,
+"lut_mem": 352,
+"lutram": 88,
+"luts": {
+"mem_reg_0_63_0_2_i_1": [
+"LUT4",
+"16'h0002"
+],
+"mem_reg_128_191_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_192_255_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_256_319_0_2_i_1": [
+"LUT4",
+"16'h1000"
+],
+"mem_reg_320_383_0_2_i_1": [
+"LUT4",
+"16'h2000"
+],
+"mem_reg_384_447_0_2_i_1": [
+"LUT4",
+"16'h2000"
+]
+},
+"mmcm": 0,
+"muxf7": 32,
+"muxf8": 0,
+"net": 2.185,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 177,
+"srl": 0,
+"to": "word1_reg[15]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.04,
+"wns": -0.554
+},
+"06-distributed64@2.4": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.958,
+"dsp": 0,
+"ff": 141,
+"fmax": 508.9,
+"from": "ra1_reg[0]/C",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.58,
+"lut": 76,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 44,
+"lutram": 11,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.378,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 36,
+"srl": 0,
+"to": "word1_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.028,
+"wns": 0.435
+},
+"06-distributed64@2.5": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.903,
+"dsp": 0,
+"ff": 141,
+"fmax": 476.0,
+"from": "wa1_reg[1]/C",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.419,
+"lut": 76,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 44,
+"lutram": 11,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.484,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 35,
+"srl": 0,
+"to": "mem_reg_0_63_18_20/RAMA/WADR1",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.028,
+"wns": 0.399
+},
+"06-distributed64@2.6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.481,
+"dsp": 0,
+"ff": 141,
+"fmax": 476.6,
+"from": "we1_reg/C",
+"gen": {
+"AW": 6,
+"DW": 32,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 76,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 44,
+"lutram": 11,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.963,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 37,
+"srl": 0,
+"to": "mem_reg_0_63_18_20/RAMA/WE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:47]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.028,
+"wns": 0.502
+},
+"06-mul0": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 4.877,
+"dsp": 1,
+"ff": 86,
+"fmax": 204.8,
+"from": "early/CLK",
+"gen": {
+"STAGES": 0
+},
+"latch": 0,
+"levels": 1,
+"logic": 4.133,
+"lut": 43,
+"lut_cells": 43,
+"lut_logic": 43,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.744,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 18,
+"srl": 0,
+"to": "q_reg[20]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element a1_reg was removed.  [rtl/mul.vhd:23]",
+"[Synth 8-6014] Unused sequential element b1_reg was removed.  [rtl/mul.vhd:23]",
+"[Synth 8-6014] Unused sequential element m_reg was removed.  [rtl/mul.vhd:33]",
+"[Synth 8-6014] Unused sequential element p_reg was removed.  [rtl/mul.vhd:34]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.198,
+"wns": -2.684
+},
+"06-mul1": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.453,
+"dsp": 1,
+"ff": 86,
+"fmax": 686.8,
+"from": "k1_reg[27]/C",
+"gen": {
+"STAGES": 1
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.779,
+"lut": 43,
+"lut_cells": 43,
+"lut_logic": 43,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.674,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[27]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element a1_reg was removed.  [rtl/mul.vhd:23]",
+"[Synth 8-6014] Unused sequential element b1_reg was removed.  [rtl/mul.vhd:23]",
+"[Synth 8-6014] Unused sequential element p_reg was removed.  [rtl/mul.vhd:34]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.124,
+"wns": 0.744
+},
+"06-mul2": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.453,
+"dsp": 1,
+"ff": 86,
+"fmax": 686.8,
+"from": "k1_reg[27]/C",
+"gen": {
+"STAGES": 2
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.779,
+"lut": 43,
+"lut_cells": 43,
+"lut_logic": 43,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.674,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[27]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element p_reg was removed.  [rtl/mul.vhd:34]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.124,
+"wns": 0.744
+},
+"06-mul3": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.453,
+"dsp": 1,
+"ff": 86,
+"fmax": 686.8,
+"from": "k1_reg[27]/C",
+"gen": {
+"STAGES": 3
+},
+"latch": 0,
+"levels": 1,
+"logic": 0.779,
+"lut": 43,
+"lut_cells": 43,
+"lut_logic": 43,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.674,
+"part": "xc7a35tcsg324-1",
+"period": 2.2,
+"slices": 20,
+"srl": 0,
+"to": "q_reg[27]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.124,
+"wns": 0.744
+},
+"06-ram-no": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.549,
+"dsp": 0,
+"ff": 129,
+"fmax": 393.2,
+"from": "d1_reg[31]/C",
+"gen": {
+"AW": 10,
+"COLLISION": "no",
+"DW": 36,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.419,
+"lut": 36,
+"lut_cells": 36,
+"lut_logic": 36,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.13,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 24,
+"srl": 0,
+"to": "mem_reg/DIADI[31]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.033,
+"wns": 0.057
+},
+"06-ram-raw": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.355,
+"dsp": 0,
+"ff": 129,
+"fmax": 293.5,
+"from": "mem_reg/CLKBWRCLK",
+"gen": {
+"AW": 10,
+"DW": 36,
+"OUTREG": "false"
+},
+"latch": 0,
+"levels": 1,
+"logic": 2.578,
+"lut": 36,
+"lut_cells": 36,
+"lut_logic": 36,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.777,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 21,
+"srl": 0,
+"to": "q_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-6014] Unused sequential element word2_reg was removed.  [rtl/ram.vhd:44]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.071,
+"wns": -0.807
+},
+"06-ram-reg": {
+"bram": 1.0,
+"bram18": 0,
+"bram36": 1,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.462,
+"dsp": 0,
+"ff": 129,
+"fmax": 473.5,
+"from": "ra1_reg[8]/C",
+"gen": {
+"AW": 10,
+"DW": 36,
+"OUTREG": "true"
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 36,
+"lut_cells": 36,
+"lut_logic": 36,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[10]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[11]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[12]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[13]_i_1": [
+"LUT2",
+"4'h6"
+],
+"q[14]_i_1": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.006,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 24,
+"srl": 0,
+"to": "mem_reg/ADDRBWRADDR[13]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.094,
+"wns": 0.488
+},
+"07-cpu-1": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 6.84,
+"dsp": 4,
+"ff": 1099,
+"fmax": 145.1,
+"from": "u_mem/ram_reg_0/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 10,
+"logic": 4.32,
+"lut": 1738,
+"lut_cells": 1906,
+"lut_logic": 1694,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 2.52,
+"part": "xc7a35tcsg324-1",
+"period": 6.0,
+"slices": 563,
+"srl": 0,
+"to": "u_core/pc_f_reg[29]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.116,
+"wns": -0.892
+},
+"07-cpu-1@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 6.737,
+"dsp": 4,
+"ff": 1094,
+"fmax": 142.3,
+"from": "u_core/data_w_reg[2]/C",
+"gen": {},
+"latch": 0,
+"levels": 10,
+"logic": 2.092,
+"lut": 1743,
+"lut_cells": 1908,
+"lut_logic": 1699,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.645,
+"part": "xc7a35tcsg324-1",
+"period": 5.7,
+"slices": 555,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[10]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.105,
+"wns": -1.326
+},
+"07-cpu-1@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 6.903,
+"dsp": 4,
+"ff": 1113,
+"fmax": 139.0,
+"from": "u_core/f2_e_reg[1]_replica/C",
+"gen": {},
+"latch": 0,
+"levels": 10,
+"logic": 2.154,
+"lut": 1743,
+"lut_cells": 1909,
+"lut_logic": 1699,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.749,
+"part": "xc7a35tcsg324-1",
+"period": 6.3,
+"slices": 573,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[20]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.11,
+"wns": -0.892
+},
+"07-cpu-2": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.995,
+"dsp": 4,
+"ff": 1094,
+"fmax": 165.6,
+"from": "u_mem/ram_reg_0/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 12,
+"logic": 3.975,
+"lut": 1730,
+"lut_cells": 1905,
+"lut_logic": 1686,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 2.02,
+"part": "xc7a35tcsg324-2",
+"period": 5.1,
+"slices": 577,
+"srl": 0,
+"to": "u_core/pc_f_reg[31]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.106,
+"wns": -0.937
+},
+"07-cpu-2@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.546,
+"dsp": 4,
+"ff": 1107,
+"fmax": 172.7,
+"from": "u_core/f1_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 9,
+"logic": 1.53,
+"lut": 1745,
+"lut_cells": 1911,
+"lut_logic": 1701,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.016,
+"part": "xc7a35tcsg324-2",
+"period": 4.84,
+"slices": 560,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[1]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.117,
+"wns": -0.949
+},
+"07-cpu-2@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.999,
+"dsp": 4,
+"ff": 1094,
+"fmax": 160.2,
+"from": "u_core/f1_e_reg[0]/C",
+"gen": {},
+"latch": 0,
+"levels": 8,
+"logic": 1.809,
+"lut": 1735,
+"lut_cells": 1905,
+"lut_logic": 1691,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.19,
+"part": "xc7a35tcsg324-2",
+"period": 5.35,
+"slices": 565,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[17]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.1,
+"wns": -0.892
+},
+"07-cpu-2l": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 7.231,
+"dsp": 4,
+"ff": 1094,
+"fmax": 130.5,
+"from": "u_core/f1_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 9,
+"logic": 2.693,
+"lut": 1716,
+"lut_cells": 1907,
+"lut_logic": 1672,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.538,
+"part": "xc7a35tlcsg324-2L",
+"period": 7.2,
+"slices": 565,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[53]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.08,
+"wns": -0.463
+},
+"07-cpu-2l@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 7.372,
+"dsp": 4,
+"ff": 1094,
+"fmax": 128.1,
+"from": "u_core/data_w_reg[15]/C",
+"gen": {},
+"latch": 0,
+"levels": 8,
+"logic": 2.57,
+"lut": 1733,
+"lut_cells": 1906,
+"lut_logic": 1689,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 4.802,
+"part": "xc7a35tlcsg324-2L",
+"period": 6.84,
+"slices": 587,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.112,
+"wns": -0.964
+},
+"07-cpu-2l@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 7.512,
+"dsp": 4,
+"ff": 1094,
+"fmax": 132.5,
+"from": "u_core/fb_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 1.964,
+"lut": 1700,
+"lut_cells": 1906,
+"lut_logic": 1656,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 5.548,
+"part": "xc7a35tlcsg324-2L",
+"period": 7.56,
+"slices": 558,
+"srl": 0,
+"to": "u_core/res_m_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.044,
+"wns": 0.013
+},
+"07-cpu-3": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.384,
+"dsp": 4,
+"ff": 1094,
+"fmax": 184.4,
+"from": "u_mem/ram_reg_0/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 12,
+"logic": 3.534,
+"lut": 1741,
+"lut_cells": 1906,
+"lut_logic": 1697,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.85,
+"part": "xc7a35tcsg324-3",
+"period": 4.6,
+"slices": 540,
+"srl": 0,
+"to": "u_core/pc_f_reg[31]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.151,
+"wns": -0.822
+},
+"07-cpu-3@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.184,
+"dsp": 4,
+"ff": 1094,
+"fmax": 186.1,
+"from": "u_core/f2_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 10,
+"logic": 1.63,
+"lut": 1740,
+"lut_cells": 1905,
+"lut_logic": 1696,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 3.554,
+"part": "xc7a35tcsg324-3",
+"period": 4.37,
+"slices": 572,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[11]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.148,
+"wns": -1.003
+},
+"07-cpu-3@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 121,
+"delay": 5.0,
+"dsp": 4,
+"ff": 1096,
+"fmax": 191.5,
+"from": "u_core/f1_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 10,
+"logic": 1.483,
+"lut": 1727,
+"lut_cells": 1908,
+"lut_logic": 1683,
+"lut_mem": 44,
+"lutram": 10,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 3.517,
+"part": "xc7a35tcsg324-3",
+"period": 4.83,
+"slices": 555,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[39]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.111,
+"wns": -0.391
+},
+"07-cpu-au1": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.057,
+"dsp": 4,
+"ff": 1094,
+"fmax": 313.4,
+"from": "u_mem/ram_reg_1/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 1.413,
+"lut": 1671,
+"lut_cells": 1900,
+"lut_logic": 1631,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.644,
+"part": "xcau10p-ffvb676-1-e",
+"period": 3.6,
+"slices": 319,
+"srl": 0,
+"to": "u_core/pc_f_reg[30]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.044,
+"wns": 0.409
+},
+"07-cpu-au1@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.963,
+"dsp": 4,
+"ff": 1094,
+"fmax": 327.7,
+"from": "u_core/f1_e_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 8,
+"logic": 0.942,
+"lut": 1672,
+"lut_cells": 1900,
+"lut_logic": 1632,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 2.021,
+"part": "xcau10p-ffvb676-1-e",
+"period": 3.42,
+"slices": 295,
+"srl": 0,
+"to": "u_core/g_csr.u_csr/instret_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.024,
+"wns": 0.368
+},
+"07-cpu-au1@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.327,
+"dsp": 4,
+"ff": 1094,
+"fmax": 295.0,
+"from": "u_mem/ram_reg_0/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 8,
+"logic": 1.8,
+"lut": 1670,
+"lut_cells": 1900,
+"lut_logic": 1630,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.527,
+"part": "xcau10p-ffvb676-1-e",
+"period": 3.78,
+"slices": 310,
+"srl": 0,
+"to": "u_core/pc_f_reg[25]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.044,
+"wns": 0.39
+},
+"07-cpu-au2": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.635,
+"dsp": 4,
+"ff": 1094,
+"fmax": 370.1,
+"from": "u_mem/ram_reg_2/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 1.393,
+"lut": 1673,
+"lut_cells": 1900,
+"lut_logic": 1633,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.242,
+"part": "xcau10p-ffvb676-2-e",
+"period": 3.0,
+"slices": 308,
+"srl": 0,
+"to": "u_core/pc_f_reg[30]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.043,
+"wns": 0.298
+},
+"07-cpu-au2@a": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.235,
+"dsp": 4,
+"ff": 1094,
+"fmax": 377.5,
+"from": "u_mem/ram_reg_3/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 2,
+"logic": 1.217,
+"lut": 1679,
+"lut_cells": 1900,
+"lut_logic": 1639,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.018,
+"part": "xcau10p-ffvb676-2-e",
+"period": 2.85,
+"slices": 301,
+"srl": 0,
+"to": "u_mem/ram_reg_0/ENBWREN",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.044,
+"wns": 0.201
+},
+"07-cpu-au2@b": {
+"bram": 4.0,
+"bram18": 0,
+"bram36": 4,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.782,
+"dsp": 4,
+"ff": 1094,
+"fmax": 351.1,
+"from": "u_mem/ram_reg_0/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 1.545,
+"lut": 1669,
+"lut_cells": 1900,
+"lut_logic": 1629,
+"lut_mem": 40,
+"lutram": 6,
+"luts": {
+"u_core/cause_m[0]_i_2": [
+"LUT6",
+"64'hFFFFFFFFFFFFFEFF"
+],
+"u_core/cause_m[0]_i_3": [
+"LUT6",
+"64'h0000000001000000"
+],
+"u_core/cause_m[0]_i_6": [
+"LUT6",
+"64'h0000000000000001"
+],
+"u_core/cause_m[1]_i_3": [
+"LUT5",
+"32'h10111010"
+],
+"u_core/cause_m[2]_i_2": [
+"LUT3",
+"8'h02"
+],
+"u_core/cause_m[3]_i_3": [
+"LUT6",
+"64'hFFFFFFFFDFFFFFFF"
+]
+},
+"mmcm": 0,
+"muxf7": 61,
+"muxf8": 0,
+"net": 1.237,
+"part": "xcau10p-ffvb676-2-e",
+"period": 3.15,
+"slices": 302,
+"srl": 0,
+"to": "u_core/pc_f_reg[30]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-3332] Sequential element (m1_reg[17]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[17]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[18]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[19]__0) is unused and will be removed from module rv_muldiv.",
+"[Synth 8-3332] Sequential element (m1_reg[20]) is unused and will be removed from module rv_muldiv."
+],
+"whs": 0.044,
+"wns": 0.302
+},
+"10-cset-0": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 4.179,
+"dsp": 0,
+"ff": 237,
+"fmax": 223.8,
+"from": "u_core/old_reg[4]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 0.952,
+"lut": 156,
+"lut_cells": 182,
+"lut_logic": 156,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1__0": [
+"LUT6",
+"64'h5555555515555555"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT5",
+"32'h00000010"
+],
+"FSM_sequential_state[1]_i_1__0": [
+"LUT4",
+"16'h0530"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT4",
+"16'h0080"
+],
+"FSM_sequential_state[2]_i_2__0": [
+"LUT5",
+"32'h000EEEEE"
+],
+"FSM_sequential_state[2]_i_6__0": [
+"LUT5",
+"32'h40000000"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 3.227,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 84,
+"srl": 0,
+"to": "u_core/left_reg[5]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.1,
+"wns": 0.532
+},
+"10-cset-16": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 4.348,
+"dsp": 0,
+"ff": 237,
+"fmax": 227.3,
+"from": "value_reg[1]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 1.151,
+"lut": 201,
+"lut_cells": 231,
+"lut_logic": 201,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"after_t[0]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[10]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[11]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[12]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[12]_i_2": [
+"LUT6",
+"64'h0000002000000000"
+],
+"after_t[1]_i_1": [
+"LUT3",
+"8'hB8"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 3.197,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 84,
+"srl": 0,
+"to": "u_core/left_reg[8]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.1,
+"wns": 0.6
+},
+"10-cset-64": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 3.8,
+"dsp": 0,
+"ff": 237,
+"fmax": 242.0,
+"from": "u_core/ram_reg_1/CLKBWRCLK",
+"gen": {},
+"latch": 0,
+"levels": 1,
+"logic": 2.604,
+"lut": 261,
+"lut_cells": 309,
+"lut_logic": 261,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"after_t[0]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[10]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[11]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[12]_i_1": [
+"LUT3",
+"8'hB8"
+],
+"after_t[12]_i_2": [
+"LUT6",
+"64'h0000002000000000"
+],
+"after_t[1]_i_1": [
+"LUT3",
+"8'hB8"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.196,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 94,
+"srl": 0,
+"to": "tx_data_reg[6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.1,
+"wns": 0.867
+},
+"10-cset-8": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 4.052,
+"dsp": 0,
+"ff": 237,
+"fmax": 230.4,
+"from": "u_core/cur_reg[4]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 0.952,
+"lut": 160,
+"lut_cells": 183,
+"lut_logic": 160,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"after_t[12]_i_1": [
+"LUT6",
+"64'h0000002000000000"
+],
+"arm_i_1": [
+"LUT6",
+"64'h0000000000020000"
+],
+"arm_i_2": [
+"LUT3",
+"8'h04"
+],
+"arm_i_3": [
+"LUT3",
+"8'hEF"
+],
+"count[0]_i_1": [
+"LUT1",
+"2'h1"
+],
+"count[13]_i_1": [
+"LUT3",
+"8'h04"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 3.1,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 75,
+"srl": 0,
+"to": "u_core/left_reg[7]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.096,
+"wns": 0.659
+},
+"10-cset-auto": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 3.944,
+"dsp": 0,
+"ff": 237,
+"fmax": 236.2,
+"from": "mask_reg[4]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 0.952,
+"lut": 159,
+"lut_cells": 181,
+"lut_logic": 159,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"after_t[12]_i_1": [
+"LUT6",
+"64'h0000002000000000"
+],
+"arm_i_1": [
+"LUT6",
+"64'h0000000000020000"
+],
+"arm_i_2": [
+"LUT3",
+"8'h04"
+],
+"arm_i_3": [
+"LUT3",
+"8'hEF"
+],
+"count[0]_i_1": [
+"LUT1",
+"2'h1"
+],
+"count[13]_i_1": [
+"LUT3",
+"8'h04"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.992,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 87,
+"srl": 0,
+"to": "u_core/left_reg[10]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.097,
+"wns": 0.767
+},
+"10-delay-no-20": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.091,
+"dsp": 0,
+"ff": 160,
+"fmax": 692.0,
+"from": "pipe_reg[9][6]/C",
+"gen": {
+"EXTRACT": "no",
+"N": 20
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.419,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.672,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 24,
+"srl": 0,
+"to": "pipe_reg[10][6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.101,
+"wns": 3.555
+},
+"10-delay-no-40": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.282,
+"dsp": 0,
+"ff": 320,
+"fmax": 642.7,
+"from": "pipe_reg[33][6]/C",
+"gen": {
+"EXTRACT": "no",
+"N": 40
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.478,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.804,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 57,
+"srl": 0,
+"to": "pipe_reg[34][6]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.101,
+"wns": 3.444
+},
+"10-delay-yes-20": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.628,
+"dsp": 0,
+"ff": 16,
+"fmax": 611.6,
+"from": "pipe_reg[19][0]_srl18/CLK",
+"gen": {
+"EXTRACT": "yes",
+"N": 20
+},
+"latch": 0,
+"levels": 0,
+"logic": 1.628,
+"lut": 8,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 8,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 6,
+"srl": 8,
+"to": "pipe_reg[20][0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.058,
+"wns": 3.365
+},
+"10-delay-yes-40": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.618,
+"dsp": 0,
+"ff": 16,
+"fmax": 631.3,
+"from": "pipe_reg[39][0]_srl6/CLK",
+"gen": {
+"EXTRACT": "yes",
+"N": 40
+},
+"latch": 0,
+"levels": 0,
+"logic": 1.618,
+"lut": 16,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 16,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 8,
+"srl": 16,
+"to": "pipe_reg[40][0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.081,
+"wns": 3.416
+},
+"10-dsp-auto-auto": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 8,
+"delay": 2.818,
+"dsp": 1,
+"ff": 32,
+"fmax": 352.1,
+"from": "acc_reg[1]/C",
+"gen": {
+"ADD": "auto",
+"MULT": "auto"
+},
+"latch": 0,
+"levels": 9,
+"logic": 2.148,
+"lut": 32,
+"lut_cells": 32,
+"lut_logic": 32,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"acc[11]_i_2": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_3": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_4": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_5": [
+"LUT2",
+"4'h6"
+],
+"acc[15]_i_2": [
+"LUT2",
+"4'h6"
+],
+"acc[15]_i_3": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.67,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 8,
+"srl": 0,
+"to": "acc_reg[29]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.283,
+"wns": 2.16
+},
+"10-dsp-no-no": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 33,
+"delay": 7.488,
+"dsp": 0,
+"ff": 112,
+"fmax": 134.0,
+"from": "br_reg[5]/C",
+"gen": {
+"ADD": "no",
+"MULT": "no"
+},
+"latch": 0,
+"levels": 12,
+"logic": 3.709,
+"lut": 200,
+"lut_cells": 220,
+"lut_logic": 200,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"acc[11]_i_2": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_3": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_4": [
+"LUT2",
+"4'h6"
+],
+"acc[11]_i_5": [
+"LUT2",
+"4'h6"
+],
+"acc[15]_i_2": [
+"LUT2",
+"4'h6"
+],
+"acc[15]_i_3": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 3.779,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 71,
+"srl": 0,
+"to": "p1_reg[23]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.185,
+"wns": -2.463
+},
+"10-dsp-yes-yes": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 2,
+"ff": 0,
+"from": "x[18]",
+"gen": {
+"ADD": "yes",
+"MULT": "yes"
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 0,
+"srl": 0,
+"to": "acc_reg/A[0]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-fan-10000": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.509,
+"dsp": 0,
+"ff": 513,
+"fmax": 556.2,
+"from": "en_reg/C",
+"gen": {
+"LIMIT": 10000
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.053,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 89,
+"srl": 0,
+"to": "q_reg[358]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.375,
+"wns": 0.702
+},
+"10-fan-10000@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.495,
+"dsp": 0,
+"ff": 513,
+"fmax": 560.5,
+"from": "en_reg/C",
+"gen": {
+"LIMIT": 10000
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.039,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 79,
+"srl": 0,
+"to": "q_reg[0]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.365,
+"wns": 0.616
+},
+"10-fan-10000@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.639,
+"dsp": 0,
+"ff": 513,
+"fmax": 518.7,
+"from": "en_reg/C",
+"gen": {
+"LIMIT": 10000
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.121,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 113,
+"srl": 0,
+"to": "q_reg[125]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.428,
+"wns": 0.672
+},
+"10-fan-128": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.404,
+"dsp": 0,
+"ff": 516,
+"fmax": 603.5,
+"from": "en_reg/C",
+"gen": {
+"LIMIT": 128
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.886,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 106,
+"srl": 0,
+"to": "q_reg[123]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.307,
+"wns": 0.843
+},
+"10-fan-128@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.336,
+"dsp": 0,
+"ff": 516,
+"fmax": 615.4,
+"from": "en_reg_rep__0/C",
+"gen": {
+"LIMIT": 128
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.456,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.88,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 104,
+"srl": 0,
+"to": "q_reg[328]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.307,
+"wns": 0.775
+},
+"10-fan-128@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.404,
+"dsp": 0,
+"ff": 516,
+"fmax": 603.5,
+"from": "en_reg/C",
+"gen": {
+"LIMIT": 128
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.886,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 106,
+"srl": 0,
+"to": "q_reg[123]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.307,
+"wns": 0.943
+},
+"10-fan-32": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.217,
+"dsp": 0,
+"ff": 528,
+"fmax": 664.0,
+"from": "en_reg_rep__7/C",
+"gen": {
+"LIMIT": 32
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.699,
+"part": "xc7a35tcsg324-1",
+"period": 2.5,
+"slices": 120,
+"srl": 0,
+"to": "q_reg[305]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.282,
+"wns": 0.994
+},
+"10-fan-32@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.217,
+"dsp": 0,
+"ff": 528,
+"fmax": 664.0,
+"from": "en_reg_rep__7/C",
+"gen": {
+"LIMIT": 32
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.699,
+"part": "xc7a35tcsg324-1",
+"period": 2.4,
+"slices": 120,
+"srl": 0,
+"to": "q_reg[305]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.282,
+"wns": 0.894
+},
+"10-fan-32@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.217,
+"dsp": 0,
+"ff": 528,
+"fmax": 664.0,
+"from": "en_reg_rep__7/C",
+"gen": {
+"LIMIT": 32
+},
+"latch": 0,
+"levels": 0,
+"logic": 0.518,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.699,
+"part": "xc7a35tcsg324-1",
+"period": 2.6,
+"slices": 120,
+"srl": 0,
+"to": "q_reg[305]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.282,
+"wns": 1.094
+},
+"10-flat-full": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 4.296,
+"dsp": 0,
+"ff": 237,
+"fmax": 218.1,
+"from": "u_core/old_reg[5]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 1.09,
+"lut": 161,
+"lut_cells": 182,
+"lut_logic": 161,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1": [
+"LUT5",
+"32'h5555AFEE"
+],
+"FSM_sequential_state[0]_i_1__0": [
+"LUT5",
+"32'h00FC5501"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT5",
+"32'h40000000"
+],
+"FSM_sequential_state[1]_i_1": [
+"LUT3",
+"8'h6C"
+],
+"FSM_sequential_state[1]_i_1__0": [
+"LUT6",
+"64'h1111FFF100CC000C"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT4",
+"16'h0080"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 3.206,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 79,
+"srl": 0,
+"to": "u_core/left_reg[2]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.099,
+"wns": 0.415
+},
+"10-flat-none": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 4.326,
+"dsp": 0,
+"ff": 237,
+"fmax": 232.5,
+"from": "u_core/div_reg[8]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 1.98,
+"lut": 160,
+"lut_cells": 190,
+"lut_logic": 160,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1": [
+"LUT6",
+"64'hABAABBBB88888888"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT5",
+"32'h33313333"
+],
+"FSM_sequential_state[0]_i_3": [
+"LUT2",
+"4'h2"
+],
+"FSM_sequential_state[0]_i_4": [
+"LUT6",
+"64'hFFFFFFFFFFFFFFFE"
+],
+"FSM_sequential_state[1]_i_1": [
+"LUT6",
+"64'h0333BBBB00CC0000"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT3",
+"8'hEF"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.346,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 82,
+"srl": 0,
+"to": "u_core/div_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.099,
+"wns": 0.699
+},
+"10-flat-rebuilt": {
+"bram": 2.0,
+"bram18": 0,
+"bram36": 2,
+"bufg": 0,
+"carry4": 18,
+"delay": 3.944,
+"dsp": 0,
+"ff": 237,
+"fmax": 236.2,
+"from": "mask_reg[4]/C",
+"gen": {},
+"latch": 0,
+"levels": 4,
+"logic": 0.952,
+"lut": 159,
+"lut_cells": 181,
+"lut_logic": 159,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"after_t[12]_i_1": [
+"LUT6",
+"64'h0000002000000000"
+],
+"arm_i_1": [
+"LUT6",
+"64'h0000000000020000"
+],
+"arm_i_2": [
+"LUT3",
+"8'h04"
+],
+"arm_i_3": [
+"LUT3",
+"8'hEF"
+],
+"count[0]_i_1": [
+"LUT1",
+"2'h1"
+],
+"count[13]_i_1": [
+"LUT3",
+"8'h04"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 2.992,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 87,
+"srl": 0,
+"to": "u_core/left_reg[10]/CE",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-13157] FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register",
+"[Synth 8-3917] design la_top has port led[0] driven by constant 1",
+"[Synth 8-3917] design la_top has port led[1] driven by constant 0",
+"[Synth 8-3917] design la_top has port led[2] driven by constant 0",
+"[Synth 8-3936] Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [fpga/rtl/la_top.vhd:59]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.097,
+"wns": 0.767
+},
+"10-fsm-auto": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.641,
+"dsp": 0,
+"ff": 12,
+"fmax": 590.7,
+"from": "FSM_onehot_state_reg[2]/C",
+"gen": {
+"ENCODING": "auto"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.937,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 6,
+"srl": 0,
+"to": "FSM_onehot_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.145,
+"wns": 0.307
+},
+"10-fsm-auto@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.536,
+"dsp": 0,
+"ff": 12,
+"fmax": 629.3,
+"from": "FSM_onehot_state_reg[5]/C",
+"gen": {
+"ENCODING": "auto"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.937,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.599,
+"part": "xc7a35tcsg324-1",
+"period": 1.9,
+"slices": 8,
+"srl": 0,
+"to": "FSM_onehot_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.19,
+"wns": 0.311
+},
+"10-fsm-auto@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.658,
+"dsp": 0,
+"ff": 12,
+"fmax": 584.8,
+"from": "FSM_onehot_state_reg[0]/C",
+"gen": {
+"ENCODING": "auto"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.954,
+"part": "xc7a35tcsg324-1",
+"period": 2.1,
+"slices": 6,
+"srl": 0,
+"to": "FSM_onehot_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.145,
+"wns": 0.39
+},
+"10-fsm-gray": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.467,
+"dsp": 0,
+"ff": 4,
+"fmax": 396.5,
+"from": "FSM_gray_state_reg[0]/C",
+"gen": {
+"ENCODING": "gray"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 28,
+"lut_cells": 31,
+"lut_logic": 28,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_gray_state[0]_i_1": [
+"LUT6",
+"64'hFFFFFFFFFFFFFFFE"
+],
+"FSM_gray_state[0]_i_2": [
+"LUT5",
+"32'h000000F2"
+],
+"FSM_gray_state[0]_i_3": [
+"LUT6",
+"64'h0310003003103030"
+],
+"FSM_gray_state[0]_i_4": [
+"LUT6",
+"64'h0C8800CC0C880000"
+],
+"FSM_gray_state[0]_i_5": [
+"LUT4",
+"16'h1000"
+],
+"FSM_gray_state[0]_i_6": [
+"LUT5",
+"32'h00000010"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.763,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 13,
+"srl": 0,
+"to": "FSM_gray_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.454,
+"wns": -0.522
+},
+"10-fsm-gray@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.346,
+"dsp": 0,
+"ff": 4,
+"fmax": 416.8,
+"from": "FSM_gray_state_reg[3]/C",
+"gen": {
+"ENCODING": "gray"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.766,
+"lut": 28,
+"lut_cells": 31,
+"lut_logic": 28,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_gray_state[0]_i_1": [
+"LUT6",
+"64'hFFFFFFFFFFFFFFFE"
+],
+"FSM_gray_state[0]_i_2": [
+"LUT5",
+"32'h000000F2"
+],
+"FSM_gray_state[0]_i_3": [
+"LUT6",
+"64'h0310003003103030"
+],
+"FSM_gray_state[0]_i_4": [
+"LUT6",
+"64'h0C8800CC0C880000"
+],
+"FSM_gray_state[0]_i_5": [
+"LUT4",
+"16'h1000"
+],
+"FSM_gray_state[0]_i_6": [
+"LUT5",
+"32'h00000010"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.58,
+"part": "xc7a35tcsg324-1",
+"period": 1.9,
+"slices": 14,
+"srl": 0,
+"to": "FSM_gray_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.421,
+"wns": -0.499
+},
+"10-fsm-gray@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.432,
+"dsp": 0,
+"ff": 4,
+"fmax": 402.4,
+"from": "FSM_gray_state_reg[1]/C",
+"gen": {
+"ENCODING": "gray"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 29,
+"lut_cells": 32,
+"lut_logic": 29,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_gray_state[0]_i_1": [
+"LUT6",
+"64'hFFFFFFFFFFFFFFFE"
+],
+"FSM_gray_state[0]_i_2": [
+"LUT5",
+"32'h000000F2"
+],
+"FSM_gray_state[0]_i_3": [
+"LUT6",
+"64'h0310003003103030"
+],
+"FSM_gray_state[0]_i_4": [
+"LUT6",
+"64'h0C8800CC0C880000"
+],
+"FSM_gray_state[0]_i_5": [
+"LUT4",
+"16'h1000"
+],
+"FSM_gray_state[0]_i_6": [
+"LUT5",
+"32'h00000010"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.728,
+"part": "xc7a35tcsg324-1",
+"period": 2.1,
+"slices": 11,
+"srl": 0,
+"to": "FSM_gray_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.361,
+"wns": -0.385
+},
+"10-fsm-johnson": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.517,
+"dsp": 0,
+"ff": 6,
+"fmax": 388.8,
+"from": "FSM_johnson_state_reg[0]/C",
+"gen": {
+"ENCODING": "johnson"
+},
+"latch": 0,
+"levels": 3,
+"logic": 0.828,
+"lut": 37,
+"lut_cells": 37,
+"lut_logic": 37,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_johnson_state[0]_i_2": [
+"LUT6",
+"64'h0101010000000100"
+],
+"FSM_johnson_state[0]_i_3": [
+"LUT6",
+"64'hCCCC000400004444"
+],
+"FSM_johnson_state[0]_i_4": [
+"LUT2",
+"4'h7"
+],
+"FSM_johnson_state[0]_i_5": [
+"LUT5",
+"32'hF000B0FF"
+],
+"FSM_johnson_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_johnson_state[1]_i_2": [
+"LUT6",
+"64'h1011001110100010"
+]
+},
+"mmcm": 0,
+"muxf7": 2,
+"muxf8": 0,
+"net": 1.689,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 11,
+"srl": 0,
+"to": "FSM_johnson_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.395,
+"wns": -0.572
+},
+"10-fsm-johnson@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.677,
+"dsp": 0,
+"ff": 6,
+"fmax": 373.1,
+"from": "FSM_johnson_state_reg[4]/C",
+"gen": {
+"ENCODING": "johnson"
+},
+"latch": 0,
+"levels": 3,
+"logic": 0.828,
+"lut": 37,
+"lut_cells": 37,
+"lut_logic": 37,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_johnson_state[0]_i_2": [
+"LUT6",
+"64'h0101010000000100"
+],
+"FSM_johnson_state[0]_i_3": [
+"LUT6",
+"64'hCCCC000400004444"
+],
+"FSM_johnson_state[0]_i_4": [
+"LUT2",
+"4'h7"
+],
+"FSM_johnson_state[0]_i_5": [
+"LUT5",
+"32'hF000B0FF"
+],
+"FSM_johnson_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_johnson_state[1]_i_2": [
+"LUT6",
+"64'h1011001110100010"
+]
+},
+"mmcm": 0,
+"muxf7": 2,
+"muxf8": 0,
+"net": 1.849,
+"part": "xc7a35tcsg324-1",
+"period": 1.9,
+"slices": 12,
+"srl": 0,
+"to": "FSM_johnson_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.192,
+"wns": -0.78
+},
+"10-fsm-johnson@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.258,
+"dsp": 0,
+"ff": 6,
+"fmax": 432.7,
+"from": "FSM_johnson_state_reg[4]/C",
+"gen": {
+"ENCODING": "johnson"
+},
+"latch": 0,
+"levels": 3,
+"logic": 0.89,
+"lut": 38,
+"lut_cells": 39,
+"lut_logic": 38,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_johnson_state[0]_i_2": [
+"LUT6",
+"64'h0101010000000100"
+],
+"FSM_johnson_state[0]_i_3": [
+"LUT6",
+"64'hCCCC000400004444"
+],
+"FSM_johnson_state[0]_i_4": [
+"LUT2",
+"4'h7"
+],
+"FSM_johnson_state[0]_i_5": [
+"LUT5",
+"32'hF000B0FF"
+],
+"FSM_johnson_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_johnson_state[1]_i_2": [
+"LUT6",
+"64'h1011001110100010"
+]
+},
+"mmcm": 0,
+"muxf7": 2,
+"muxf8": 0,
+"net": 1.368,
+"part": "xc7a35tcsg324-1",
+"period": 2.1,
+"slices": 12,
+"srl": 0,
+"to": "FSM_johnson_state_reg[3]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.214,
+"wns": -0.211
+},
+"10-fsm-one_hot": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.641,
+"dsp": 0,
+"ff": 12,
+"fmax": 590.7,
+"from": "FSM_onehot_state_reg[2]/C",
+"gen": {
+"ENCODING": "one_hot"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.937,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 6,
+"srl": 0,
+"to": "FSM_onehot_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.145,
+"wns": 0.307
+},
+"10-fsm-one_hot@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.536,
+"dsp": 0,
+"ff": 12,
+"fmax": 629.3,
+"from": "FSM_onehot_state_reg[5]/C",
+"gen": {
+"ENCODING": "one_hot"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.937,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.599,
+"part": "xc7a35tcsg324-1",
+"period": 1.9,
+"slices": 8,
+"srl": 0,
+"to": "FSM_onehot_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.19,
+"wns": 0.311
+},
+"10-fsm-one_hot@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.658,
+"dsp": 0,
+"ff": 12,
+"fmax": 584.8,
+"from": "FSM_onehot_state_reg[0]/C",
+"gen": {
+"ENCODING": "one_hot"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 16,
+"lut_cells": 18,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_onehot_state[0]_i_1": [
+"LUT3",
+"8'hF8"
+],
+"FSM_onehot_state[0]_i_2": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[10]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[11]_i_1": [
+"LUT4",
+"16'h8F88"
+],
+"FSM_onehot_state[1]_i_1": [
+"LUT5",
+"32'h888F8888"
+],
+"FSM_onehot_state[2]_i_1": [
+"LUT6",
+"64'hFFFFFFFF2020FF20"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.954,
+"part": "xc7a35tcsg324-1",
+"period": 2.1,
+"slices": 6,
+"srl": 0,
+"to": "FSM_onehot_state_reg[2]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.145,
+"wns": 0.39
+},
+"10-fsm-sequential": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.954,
+"dsp": 0,
+"ff": 4,
+"fmax": 498.3,
+"from": "FSM_sequential_state_reg[1]/C",
+"gen": {
+"ENCODING": "sequential"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.704,
+"lut": 18,
+"lut_cells": 22,
+"lut_logic": 18,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1": [
+"LUT6",
+"64'h88B8BBBB88B88888"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT6",
+"64'hCCCFBBBBCCCF8888"
+],
+"FSM_sequential_state[0]_i_3": [
+"LUT2",
+"4'h2"
+],
+"FSM_sequential_state[0]_i_4": [
+"LUT5",
+"32'hEF55EF00"
+],
+"FSM_sequential_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT6",
+"64'h74CC74CC74FF74CC"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.25,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 10,
+"srl": 0,
+"to": "FSM_sequential_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.255,
+"wns": -0.007
+},
+"10-fsm-sequential@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.923,
+"dsp": 0,
+"ff": 4,
+"fmax": 518.7,
+"from": "FSM_sequential_state_reg[0]/C",
+"gen": {
+"ENCODING": "sequential"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.766,
+"lut": 19,
+"lut_cells": 22,
+"lut_logic": 19,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1": [
+"LUT6",
+"64'h88B8BBBB88B88888"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT6",
+"64'hCCCFBBBBCCCF8888"
+],
+"FSM_sequential_state[0]_i_3": [
+"LUT2",
+"4'h2"
+],
+"FSM_sequential_state[0]_i_4": [
+"LUT5",
+"32'hEF55EF00"
+],
+"FSM_sequential_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT6",
+"64'h74CC74CC74FF74CC"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.157,
+"part": "xc7a35tcsg324-1",
+"period": 1.9,
+"slices": 10,
+"srl": 0,
+"to": "FSM_sequential_state_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.278,
+"wns": -0.028
+},
+"10-fsm-sequential@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.034,
+"dsp": 0,
+"ff": 4,
+"fmax": 478.7,
+"from": "FSM_sequential_state_reg[0]/C",
+"gen": {
+"ENCODING": "sequential"
+},
+"latch": 0,
+"levels": 2,
+"logic": 0.766,
+"lut": 19,
+"lut_cells": 22,
+"lut_logic": 19,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"FSM_sequential_state[0]_i_1": [
+"LUT6",
+"64'h88B8BBBB88B88888"
+],
+"FSM_sequential_state[0]_i_2": [
+"LUT6",
+"64'hCCCFBBBBCCCF8888"
+],
+"FSM_sequential_state[0]_i_3": [
+"LUT2",
+"4'h2"
+],
+"FSM_sequential_state[0]_i_4": [
+"LUT5",
+"32'hEF55EF00"
+],
+"FSM_sequential_state[1]_i_1": [
+"LUT5",
+"32'hB8BBB888"
+],
+"FSM_sequential_state[1]_i_2": [
+"LUT6",
+"64'h74CC74CC74FF74CC"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.268,
+"part": "xc7a35tcsg324-1",
+"period": 2.1,
+"slices": 11,
+"srl": 0,
+"to": "FSM_sequential_state_reg[1]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.302,
+"wns": 0.011
+},
+"10-ram-auto-6": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 0,
+"from": "waddr[0]",
+"gen": {
+"AW": 6,
+"STYLE": "auto"
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 0,
+"srl": 0,
+"to": "ram_reg/ADDRARDADDR[4]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-ram-auto-9": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 0,
+"from": "waddr[6]",
+"gen": {
+"AW": 9,
+"STYLE": "auto"
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 0,
+"srl": 0,
+"to": "ram_reg/ADDRARDADDR[10]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-ram-block-6": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 0,
+"from": "waddr[0]",
+"gen": {
+"AW": 6,
+"STYLE": "block"
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 0,
+"srl": 0,
+"to": "ram_reg/ADDRARDADDR[4]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-ram-block-9": {
+"0": "DELAY",
+"0.000": "NET",
+"0.973": "LOGIC",
+"bram": 0.5,
+"bram18": 1,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"dsp": 0,
+"ff": 0,
+"from": "waddr[6]",
+"gen": {
+"AW": 9,
+"STYLE": "block"
+},
+"latch": 0,
+"lut": 0,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 0,
+"srl": 0,
+"to": "ram_reg/ADDRARDADDR[10]",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-ram-distributed-6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 1.317,
+"dsp": 0,
+"ff": 16,
+"fmax": 757.6,
+"from": "ram_reg_0_63_9_11/RAMB/CLK",
+"gen": {
+"AW": 6,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 0,
+"logic": 1.317,
+"lut": 22,
+"lut_cells": 0,
+"lut_logic": 0,
+"lut_mem": 22,
+"lutram": 5,
+"luts": {},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 0.0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 6,
+"srl": 0,
+"to": "q_reg[10]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.243,
+"wns": 3.68
+},
+"10-ram-distributed-9": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 2.745,
+"dsp": 0,
+"ff": 16,
+"fmax": 361.7,
+"from": "ram_reg_64_127_0_2/RAMA/CLK",
+"gen": {
+"AW": 9,
+"STYLE": "distributed"
+},
+"latch": 0,
+"levels": 2,
+"logic": 1.645,
+"lut": 212,
+"lut_cells": 40,
+"lut_logic": 36,
+"lut_mem": 176,
+"lutram": 40,
+"luts": {
+"q[0]_i_2": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_3": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[10]_i_2": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[10]_i_3": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[11]_i_2": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[11]_i_3": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+]
+},
+"mmcm": 0,
+"muxf7": 16,
+"muxf8": 0,
+"net": 1.1,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 60,
+"srl": 0,
+"to": "q_reg[0]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.463,
+"wns": 2.235
+},
+"10-ram-registers-6": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 3.793,
+"dsp": 0,
+"ff": 1040,
+"fmax": 260.1,
+"from": "ram_reg[58][7]/C",
+"gen": {
+"AW": 6,
+"STYLE": "registers"
+},
+"latch": 0,
+"levels": 4,
+"logic": 1.258,
+"lut": 306,
+"lut_cells": 340,
+"lut_logic": 306,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_14": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_15": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_16": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_17": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_18": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+]
+},
+"mmcm": 0,
+"muxf7": 128,
+"muxf8": 64,
+"net": 2.535,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 494,
+"srl": 0,
+"to": "q_reg[7]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-4767] Trying to implement RAM 'ram_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [rtl/ramstyle.vhd:28]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.564,
+"wns": 1.155
+},
+"10-ram-registers-9": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 0,
+"delay": 5.881,
+"dsp": 0,
+"ff": 8208,
+"fmax": 168.5,
+"from": "ram_reg[437][11]/C",
+"gen": {
+"AW": 9,
+"STYLE": "registers"
+},
+"latch": 0,
+"levels": 6,
+"logic": 1.78,
+"lut": 2496,
+"lut_cells": 2736,
+"lut_logic": 2496,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[0]_i_1": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_10": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_11": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_110": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_111": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+],
+"q[0]_i_112": [
+"LUT6",
+"64'hAFA0CFCFAFA0C0C0"
+]
+},
+"mmcm": 0,
+"muxf7": 1088,
+"muxf8": 512,
+"net": 4.101,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 3345,
+"srl": 0,
+"to": "q_reg[11]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Synth 8-4767] Trying to implement RAM 'ram_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons. [rtl/ramstyle.vhd:28]",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 1.019,
+"wns": -0.933
+},
+"10-ret-auto": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.221,
+"dsp": 0,
+"ff": 177,
+"fmax": 238.3,
+"from": "x_reg[5][4]/C",
+"gen": {},
+"latch": 0,
+"levels": 6,
+"logic": 2.804,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.417,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 54,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.112,
+"wns": -1.196
+},
+"10-ret-auto@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.161,
+"dsp": 0,
+"ff": 176,
+"fmax": 239.1,
+"from": "x_reg[0][1]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.743,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 2.9,
+"slices": 43,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.102,
+"wns": -1.283
+},
+"10-ret-auto@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.165,
+"dsp": 0,
+"ff": 179,
+"fmax": 238.8,
+"from": "x_reg[4][0]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.747,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 3.1,
+"slices": 46,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.097,
+"wns": -1.087
+},
+"10-ret-off": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.221,
+"dsp": 0,
+"ff": 177,
+"fmax": 238.3,
+"from": "x_reg[5][4]/C",
+"gen": {},
+"latch": 0,
+"levels": 6,
+"logic": 2.804,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.417,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 54,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.112,
+"wns": -1.196
+},
+"10-ret-off@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.161,
+"dsp": 0,
+"ff": 176,
+"fmax": 239.1,
+"from": "x_reg[0][1]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.743,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 2.9,
+"slices": 43,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.102,
+"wns": -1.283
+},
+"10-ret-off@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.165,
+"dsp": 0,
+"ff": 179,
+"fmax": 238.8,
+"from": "x_reg[4][0]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.747,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 3.1,
+"slices": 46,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.097,
+"wns": -1.087
+},
+"10-ret-on": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.221,
+"dsp": 0,
+"ff": 177,
+"fmax": 238.3,
+"from": "x_reg[5][4]/C",
+"gen": {},
+"latch": 0,
+"levels": 6,
+"logic": 2.804,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.417,
+"part": "xc7a35tcsg324-1",
+"period": 3.0,
+"slices": 54,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.112,
+"wns": -1.196
+},
+"10-ret-on@a": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.161,
+"dsp": 0,
+"ff": 176,
+"fmax": 239.1,
+"from": "x_reg[0][1]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.743,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 2.9,
+"slices": 43,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.102,
+"wns": -1.283
+},
+"10-ret-on@b": {
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 20,
+"delay": 4.165,
+"dsp": 0,
+"ff": 179,
+"fmax": 238.8,
+"from": "x_reg[4][0]/C",
+"gen": {},
+"latch": 0,
+"levels": 7,
+"logic": 2.747,
+"lut": 96,
+"lut_cells": 111,
+"lut_logic": 96,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"r1[11]_i_14": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_15": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_16": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_17": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_18": [
+"LUT2",
+"4'h6"
+],
+"r1[11]_i_19": [
+"LUT2",
+"4'h6"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"net": 1.418,
+"part": "xc7a35tcsg324-1",
+"period": 3.1,
+"slices": 46,
+"srl": 0,
+"to": "r1_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+],
+"whs": 0.097,
+"wns": -1.087
+},
+"10-share-auto": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "a[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h1BE4"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-share-auto-fast": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "a[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h1BE4"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-share-off": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "b[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h569A"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h569A"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h569A"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-share-off-fast": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "b[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h569A"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h569A"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h569A"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h569A"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-share-on": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "a[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h1BE4"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 5.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+},
+"10-share-on-fast": {
+"1.236": "NET",
+"2.218": "LOGIC",
+"5": "DELAY",
+"bram": 0.0,
+"bram18": 0,
+"bram36": 0,
+"bufg": 0,
+"carry4": 4,
+"dsp": 0,
+"ff": 16,
+"from": "a[1]",
+"gen": {},
+"latch": 0,
+"lut": 16,
+"lut_cells": 16,
+"lut_logic": 16,
+"lut_mem": 0,
+"lutram": 0,
+"luts": {
+"q[11]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_3": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_4": [
+"LUT4",
+"16'h1BE4"
+],
+"q[11]_i_5": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_2": [
+"LUT4",
+"16'h1BE4"
+],
+"q[15]_i_3": [
+"LUT4",
+"16'h1BE4"
+]
+},
+"mmcm": 0,
+"muxf7": 0,
+"muxf8": 0,
+"part": "xc7a35tcsg324-1",
+"period": 2.0,
+"slices": 4,
+"srl": 0,
+"to": "q_reg[13]/D",
+"warnings": [
+"[DRC 23-814] Not all possible (connectivity based) DRCs may have been run because this design is seen as Out of Context.",
+"[Timing 38-242] The property HD.CLK_SRC of clock port \"clk\" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew"
+]
+}
+}

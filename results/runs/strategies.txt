@@ -1,0 +1,10 @@
+explore PERIOD 5.8 PLACED -1.407 WNS -1.359 FMAX 139.7 WHS 0.134 LUT 1914 FF 1119 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+explore PERIOD 5.9 PLACED -1.405 WNS -1.061 FMAX 143.7 WHS 0.137 LUT 1928 FF 1144 LEVELS 6 FROM u_core/f1_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[36]/CE
+explore PERIOD 6.0 PLACED -1.042 WNS -0.757 FMAX 148.0 WHS 0.068 LUT 1939 FF 1151 LEVELS 7 FROM u_core/fb_e_reg[1]/C TO u_core/res_m_reg[9]/D
+explore PERIOD 6.1 PLACED -1.027 WNS -0.746 FMAX 146.1 WHS 0.099 LUT 1935 FF 1113 LEVELS 8 FROM u_core/res_m_reg[15]/C TO u_core/g_csr.u_csr/instret_reg[17]/CE
+explore PERIOD 6.2 PLACED -0.795 WNS -0.838 FMAX 142.1 WHS 0.097 LUT 1926 FF 1114 LEVELS 10 FROM u_core/res_m_reg[3]/C TO u_core/g_csr.u_csr/mpie_reg/D
+extratiming PERIOD 5.8 PLACED -1.384 WNS -1.327 FMAX 140.3 WHS 0.147 LUT 1920 FF 1104 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+extratiming PERIOD 5.9 PLACED -1.351 WNS -1.340 FMAX 138.1 WHS 0.108 LUT 1920 FF 1098 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+extratiming PERIOD 6.0 PLACED -1.184 WNS -0.909 FMAX 144.7 WHS 0.077 LUT 1946 FF 1132 LEVELS 7 FROM u_core/res_m_reg[31]/C TO u_core/res_m_reg[2]/D
+extratiming PERIOD 6.1 PLACED -1.028 WNS -0.966 FMAX 141.5 WHS 0.130 LUT 1978 FF 1149 LEVELS 10 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+extratiming PERIOD 6.2 PLACED -0.832 WNS -0.582 FMAX 147.4 WHS 0.156 LUT 1920 FF 1100 LEVELS 10 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D

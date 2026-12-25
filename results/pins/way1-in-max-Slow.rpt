@@ -1,0 +1,54 @@
+Slack (MET) :             6.913ns  (required time - arrival time)
+  Source:                 d
+                            (input port clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            di_reg/D
+                            (rising edge-triggered cell FDRE clocked by u  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             u
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (u rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        1.473ns  (logic 1.473ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           1  (IBUF=1)
+  Input Delay:            0.000ns
+  Clock Path Skew:        -1.430ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.430ns = ( 8.570 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.172ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.129ns
+    Phase Error              (PE):    0.099ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         input delay                  0.000     0.000    
+    G13                                               0.000     0.000 r  d (IN)
+                         net (fo=0)                   0.000     0.000    d
+    G13                  IBUF (Prop_ibuf_I_O)         1.473     1.473 r  d_IBUF_inst/O
+                         net (fo=1, routed)           0.000     1.473    d_IBUF
+    ILOGIC_X0Y99         FDRE                                         r  di_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock u rise edge)         10.000    10.000 r  
+    E3                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         1.418    11.418 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.162    12.580    clk_IBUF
+    MMCME2_ADV_X1Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.204     5.376 r  deskewed.m/CLKOUT0
+                         net (fo=1, routed)           1.581     6.957    u
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091     7.048 r  deskewed.clock_buffer/O
+                         net (fo=4, routed)           1.521     8.570    c
+    ILOGIC_X0Y99         FDRE                                         r  di_reg/C
+                         clock pessimism              0.000     8.570    
+                         clock uncertainty           -0.172     8.397    
+    ILOGIC_X0Y99         FDRE (Setup_fdre_C_D)       -0.011     8.386    di_reg
+  -------------------------------------------------------------------
+                         required time                          8.386    
+                         arrival time                          -1.473    
+  -------------------------------------------------------------------
+                         slack                                  6.913    
+
+
+
+

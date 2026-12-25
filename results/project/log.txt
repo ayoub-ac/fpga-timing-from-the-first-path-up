@@ -1,0 +1,14 @@
+@@ filesets sources_1 constrs_1 sim_1 utils_1
+@@ runs synth_1 impl_1
+@@ 1-created FILES 3 BYTES 13018
+@@   synth_1: synth_design Complete!, NEEDS_REFRESH 0
+@@   impl_1: write_bitstream Complete!, NEEDS_REFRESH 0
+@@ 2-built FILES 94 BYTES 2429934
+@@ WNS 5.079044 LUT 
+@@ uart_tx.vhd changed
+@@   synth_1: synth_design Complete!, NEEDS_REFRESH 1
+@@   impl_1: Out-of-date, NEEDS_REFRESH 1
+@@ la.xpr 12875 la.tcl 27185 LINES 572
+@@ synth_1 STRATEGY Vivado Synthesis Defaults
+@@ impl_1 STRATEGY Vivado Implementation Defaults
+project ended with 0

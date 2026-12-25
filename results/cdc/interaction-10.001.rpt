@@ -1,0 +1,10 @@
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock     
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints     
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  --------------  
+clk_a         clk_b         rise - rise    -1.11    -1.11            1            1       Unexpanded  No Common Clock      Timed (unsafe)  
+clk_b         clk_a         rise - rise     7.89     0.00            0            1       Unexpanded  No Common Clock      Timed (unsafe)  
+
+

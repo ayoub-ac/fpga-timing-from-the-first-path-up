@@ -1,0 +1,51 @@
+% llength [get_cells]
+40
+% llength [get_cells -hierarchical]
+3313
+% llength [get_cells -hier -filter {REF_NAME =~ FD*}]
+1099
+% llength [get_cells -hier -filter {REF_NAME =~ FD* && NAME =~ u_core/*}]
+1063
+% get_cells -hier -filter {REF_NAME =~ RAMB36* && DOA_REG == 0 && DOB_REG == 0}
+u_mem/ram_reg_0 u_mem/ram_reg_1 u_mem/ram_reg_2 u_mem/ram_reg_3
+% get_cells -hier -filter {REF_NAME =~ DSP48* && MREG == 0}
+u_core/g_md.u_md/m10 u_core/g_md.u_md/m10__0 u_core/g_md.u_md/m1_reg u_core/g_md.u_md/m1_reg__0
+% get_cells -hier -filter {REF_NAME =~ DSP48* && MREG == 1}
+% lindex [lsort -decreasing -integer [get_property FLAT_PIN_COUNT [get_nets -hier -filter {TYPE == SIGNAL}]]] 0
+280
+% get_property REF_NAME [get_cells {u_core/pc_f_reg[3]}]
+FDRE
+% get_property DIRECTION [get_pins -of_objects [get_cells {u_core/pc_f_reg[3]}]]
+OUT IN IN IN IN
+% get_pins -of_objects [get_cells {u_core/pc_f_reg[3]}]
+u_core/pc_f_reg[3]/Q u_core/pc_f_reg[3]/C u_core/pc_f_reg[3]/CE u_core/pc_f_reg[3]/D u_core/pc_f_reg[3]/R
+% get_pins -leaf -of_objects [get_nets -of_objects [get_pins {u_core/pc_f_reg[3]/D}]] -filter {DIRECTION == OUT}
+u_core/g_csr.u_csr/pc_f[3]_i_1/O
+% llength [all_fanin -flat -startpoints_only [get_pins {u_core/pc_f_reg[3]/D}]]
+26
+% llength [all_fanout -flat -endpoints_only [get_pins {u_core/pc_f_reg[3]/Q}]]
+63
+% get_sites -of_objects [get_cells {u_core/pc_f_reg[3]}]
+SLICE_X50Y7
+% get_clock_regions -of_objects [get_cells {u_core/pc_f_reg[3]}]
+X1Y0
+% llength [get_cells -of_objects [get_sites -of_objects [get_cells {u_core/pc_f_reg[3]}]]]
+4
+% lsort -unique [get_property REF_NAME [get_cells -hier -filter {IS_SEQUENTIAL}]]
+DSP48E1 FDRE RAMB36E1 RAMD32 RAMS32
+% llength [get_timing_paths -from [get_cells {u_core/pc_f_reg[*]}] -max_paths 1000 -slack_lesser_than 1]
+0
+% get_cells u_core/pc_f_reg[3]
+u_core/pc_f_reg[3]
+% get_cells -quiet u_core/pcf_reg[3]
+% get_cells u_core/pcf_reg*
+% llength [get_property SLACK [get_timing_paths -max_paths 2000]]
+2000
+% llength [split [get_timing_paths -max_paths 2000] " "]
+1501
+% llength [list_property [get_cells {u_core/pc_f_reg[3]}]]
+229
+% llength [info commands get_*]
+118
+% llength [info commands report_*]
+69

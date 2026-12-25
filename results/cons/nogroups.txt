@@ -1,0 +1,8 @@
+CHECK no_output_delay 2
+METHOD TIMING-6 1 Critical Warning: No common primary clock between related clocks
+METHOD TIMING-7 1 Critical Warning: No common node between related clocks
+WNS 0.394 r_reg[30]/C y[30] 
+WHS -0.264 flag_reg/C sync_reg[0]/D 
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 164
+SUMMARY 164

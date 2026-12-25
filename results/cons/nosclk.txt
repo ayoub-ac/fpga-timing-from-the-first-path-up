@@ -1,0 +1,9 @@
+CHECK no_clock 2
+CHECK unconstrained_internal_endpoints 2
+CHECK no_output_delay 2
+METHOD TIMING-17 2 Critical Warning: Non-clocked sequential cell
+WNS 0.394 r_reg[30]/C y[30] 
+WHS 0.068 a[8] a_in_reg[8]/D 
+CLOCKS clk=12.500 half=25.000
+TIMED 162
+SUMMARY 162

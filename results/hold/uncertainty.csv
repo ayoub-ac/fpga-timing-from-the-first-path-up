@@ -1,0 +1,7 @@
+case,setup,hold,wns,whs
+nothing,0.035,,5.079,0.088
+input jitter 0.05,0.043,,5.071,0.088
+input jitter 0.1,0.061,,5.053,0.088
+input jitter 0.2,0.106,,5.008,0.088
+uncertainty 0.2,0.235,0.200,4.879,-0.112
+uncertainty -setup 0.2,0.235,,4.879,0.088

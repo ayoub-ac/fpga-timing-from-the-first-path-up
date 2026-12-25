@@ -1,0 +1,46 @@
+% report_utilization -hierarchical -hierarchical_min_primitive_count 0 -return_string
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : la_top
+| Device       : xc7a35ticsg324-1L
+| Speed File   : -1L
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+------------+------------+------------+---------+------+-----+--------+--------+------------+
+|    Instance   |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+------------+------------+------------+---------+------+-----+--------+--------+------------+
+| la_top        |      (top) |        157 |        157 |       0 |    0 | 237 |      2 |      0 |          0 |
+|   (la_top)    |      (top) |          9 |          9 |       0 |    0 | 115 |      0 |      0 |          0 |
+|   inputs[0].u |   sync_bit |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[1].u | sync_bit_0 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[2].u | sync_bit_1 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[3].u | sync_bit_2 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[4].u | sync_bit_3 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[5].u | sync_bit_4 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[6].u | sync_bit_5 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   inputs[7].u | sync_bit_6 |          0 |          0 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   u_core      |    la_core |         94 |         94 |       0 |    0 |  62 |      2 |      0 |          0 |
+|   u_rx        |    uart_rx |         24 |         24 |       0 |    0 |  23 |      0 |      0 |          0 |
+|     (u_rx)    |    uart_rx |         21 |         21 |       0 |    0 |  21 |      0 |      0 |          0 |
+|     u_sync    | sync_bit_7 |          3 |          3 |       0 |    0 |   2 |      0 |      0 |          0 |
+|   u_tx        |    uart_tx |         33 |         33 |       0 |    0 |  21 |      0 |      0 |          0 |
++---------------+------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
+
+% get_property ORIG_REF_NAME [get_cells u_rx]
+uart_rx
+% get_cells -hier -filter {REF_NAME == FDSE}
+u_tx/txd_reg

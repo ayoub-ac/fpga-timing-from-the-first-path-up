@@ -1,0 +1,7 @@
+version,period,mode,grade,wns,fmax,tns,fail,lut,ff,levels,logic,wire,from,to
+1,6.0,retiming,1,-4.729,93.2,-3795.9,1259,2064,885,18,3.509,7.245,u_core/f1_e_reg[1]_replica_3/C,u_core/pc_f_reg[29]/D
+1,5.5,retiming,1,-5.459,91.2,-4491.3,1424,2057,877,20,4.108,6.876,u_core/f2_e_reg[0]_replica/C,u_core/pc_f_reg[29]/D
+1,6.5,retiming,1,-4.012,95.1,-2928.4,1215,2094,872,15,2.883,7.654,u_core/f2_e_reg[1]_replica_2/C,u_core/pc_f_reg[29]/D
+1,6.0,advice,1,-4.729,93.2,-3795.9,1259,2064,885,18,3.509,7.245,u_core/f1_e_reg[1]_replica_3/C,u_core/pc_f_reg[29]/D
+1,5.5,advice,1,-5.459,91.2,-4491.3,1424,2057,877,20,4.108,6.876,u_core/f2_e_reg[0]_replica/C,u_core/pc_f_reg[29]/D
+1,6.5,advice,1,-4.012,95.1,-2928.4,1215,2094,872,15,2.883,7.654,u_core/f2_e_reg[1]_replica_2/C,u_core/pc_f_reg[29]/D

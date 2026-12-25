@@ -1,0 +1,94 @@
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   4         [get_cells ptr_reg*]            [get_cells {s_reg[0]*}]         Slow              8.000       1.333      6.667
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells ptr_reg*] -to [get_cells {s_reg[0]*}] 8.000
+Requirement: 8.000ns
+Endpoints: 8
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_a                 clk_b                 s_reg[0][7]/D                   s_reg[0][3]/D                   Slow         1.333      6.667
+
+
+Slack (MET) :             6.667ns  (requirement - actual skew)
+  Endpoint Source:        ptr_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clk_a)
+  Endpoint Destination:   s_reg[0][7]/D
+                            (rising edge-triggered cell FDRE clocked by clk_b)
+  Reference Source:       ptr_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_a)
+  Reference Destination:  s_reg[0][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk_b)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            8.000ns
+  Endpoint Relative Delay:    2.989ns
+  Reference Relative Delay:   1.656ns
+  Relative CRPR:              0.000ns
+  Actual Bus Skew:            1.333ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_a rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  clk_a (IN)
+                         net (fo=15, unset)           0.973     0.973    clk_a
+    SLICE_X35Y49         FDRE                                         r  ptr_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y49         FDRE (Prop_fdre_C_Q)         0.419     1.392 r  ptr_reg[7]/Q
+                         net (fo=1, routed)           2.253     3.645    ptr[7]
+    SLICE_X36Y101        FDRE                                         r  s_reg[0][7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_b rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  clk_b (IN)
+                         net (fo=23, unset)           0.924     0.924    clk_b
+    SLICE_X36Y101        FDRE                                         r  s_reg[0][7]/C
+                         clock pessimism              0.000     0.924    
+    SLICE_X36Y101        FDRE (Setup_fdre_C_D)       -0.268     0.656    s_reg[0][7]
+  -------------------------------------------------------------------
+                         data arrival                           3.645    
+                         clock arrival                          0.656    
+  -------------------------------------------------------------------
+                         relative delay                         2.989    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_a rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  clk_a (IN)
+                         net (fo=15, unset)           0.924     0.924    clk_a
+    SLICE_X35Y49         FDRE                                         r  ptr_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y49         FDRE (Prop_fdre_C_Q)         0.337     1.261 r  ptr_reg[3]/Q
+                         net (fo=1, routed)           1.400     2.661    ptr[3]
+    SLICE_X37Y100        FDRE                                         r  s_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_b rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  clk_b (IN)
+                         net (fo=23, unset)           0.973     0.973    clk_b
+    SLICE_X37Y100        FDRE                                         r  s_reg[0][3]/C
+                         clock pessimism              0.000     0.973    
+    SLICE_X37Y100        FDRE (Hold_fdre_C_D)         0.032     1.005    s_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           2.661    
+                         clock arrival                          1.005    
+  -------------------------------------------------------------------
+                         relative delay                         1.656    
+
+
+

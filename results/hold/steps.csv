@@ -1,0 +1,13 @@
+step,corner,check,skew,logic,wire,slack
+placed,Slow,max,2.482,0.456,0.335,11.589
+placed,Slow,min,2.972,0.367,0.318,-2.479
+placed,Fast,max,0.771,0.175,0.149,10.398
+placed,Fast,min,1.632,0.141,0.141,-1.419
+routed,Slow,max,2.441,0.456,4.762,7.121
+routed,Slow,min,2.974,0.367,4.029,1.230
+routed,Fast,max,0.745,0.175,2.213,8.308
+routed,Fast,min,1.622,0.141,1.909,0.358
+blind,Slow,max,2.443,0.456,0.335,11.550
+blind,Slow,min,2.975,0.367,0.281,-2.520
+blind,Fast,max,0.746,0.175,0.134,10.388
+blind,Fast,min,1.623,0.141,0.114,-1.438

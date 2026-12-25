@@ -1,0 +1,48 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : monitor
+| Device       : 7a35tcsg324-1
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Waiver Report
+
+
+-----------------
+Table Of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS (DRC: no waivers)
+3. REPORT DETAILS (METHODOLOGY)
+4. REPORT DETAILS (CDC: no waivers)
+
+
+-----------------
+1. REPORT SUMMARY
+-----------------
+Waiver Type  Total Vios  Remaining Vios  Waived Vios  Used Waivers  Set Waivers
+-----------  ----------  --------------  -----------  ------------  -----------
+DRC          191         191             0            0             0
+METHODOLOGY  94          70              24           1             1
+CDC          0           0               0            0             0
+Note: This report is based on the most recent report_drc/report_methodology/report_cdc/linter runs.
+
+
+--------------------------------
+2. REPORT DETAILS (DRC)
+--------------------------------
+Rule  Severity  Description  Total Vios  Remaining Vios  Waived Vios  Used Waivers  Set Waivers
+----  --------  -----------  ----------  --------------  -----------  ------------  -----------
+
+
+--------------------------------
+3. REPORT DETAILS (METHODOLOGY)
+--------------------------------
+Rule        Severity  Description                    Total Vios  Remaining Vios  Waived Vios  Used Waivers  Set Waivers
+----------  --------  -----------------------------  ----------  --------------  -----------  ------------  -----------
+TIMING-18*  Warning   Missing input or output delay  93          69              24           1             1
+
+Note: Any 'Rule' which is flagged by '*' is an aggregating message and its counts are based on the number of objects represented,
+      rather than the number of messages.
+

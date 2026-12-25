@@ -1,0 +1,11 @@
+CHECK no_clock 83
+CHECK unconstrained_internal_endpoints 131
+CHECK no_input_delay 16
+CHECK no_output_delay 33
+CHECK generated_clocks 1
+METHOD TIMING-17 83 Critical Warning: Non-clocked sequential cell
+WNS 24.262 sync_reg[0]/C sync_reg[1]/D 
+WHS 0.131 sync_reg[0]/C sync_reg[1]/D 
+CLOCKS sclk=25.000 half=0.000
+TIMED 1
+SUMMARY 1

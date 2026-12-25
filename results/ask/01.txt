@@ -1,0 +1,46 @@
+% get_property PART [current_design]
+xc7a35ticsg324-1L
+% llength [get_tiles]
+18055
+% llength [get_sites]
+15509
+% llength [get_sites -filter {SITE_TYPE == SLICEL}]
+5750
+% llength [get_sites -filter {SITE_TYPE == SLICEM}]
+2400
+% llength [get_sites RAMB36_*]
+75
+% llength [get_sites DSP48_*]
+120
+% get_property LUT_ELEMENTS [get_parts xc7a35ticsg324-1L]
+20800
+% get_property LOC [get_cells u_core/div_reg[12]]
+SLICE_X5Y85
+% get_property BEL [get_cells u_core/div_reg[12]]
+SLICEL.AFF
+% get_tiles -of [get_sites SLICE_X5Y85]
+CLBLL_L_X4Y85
+% get_clock_regions -of [get_sites SLICE_X5Y85]
+X0Y1
+% get_property SITE_TYPE [get_sites SLICE_X5Y85]
+SLICEL
+% llength [get_bels -of [get_sites SLICE_X5Y85]]
+32
+% get_bels -of [get_sites SLICE_X5Y85] -filter {TYPE == LUT6}
+SLICE_X5Y85/D6LUT SLICE_X5Y85/C6LUT SLICE_X5Y85/B6LUT SLICE_X5Y85/A6LUT
+% get_sites -of [get_ports clk]
+IOB_X1Y76
+% get_package_pins -of [get_ports clk]
+E3
+% get_property PIN_FUNC [get_package_pins E3]
+IO_L12P_T1_MRCC_35
+% get_property BANK [get_package_pins E3]
+35
+% get_sites -of [get_cells -hier -filter {REF_NAME == RAMB36E1}]
+RAMB36_X0Y15 RAMB36_X0Y14
+% get_sites -of [get_cells -hier -filter {REF_NAME == BUFG}]
+BUFGCTRL_X0Y16
+% get_clock_regions
+X0Y0 X1Y0 X0Y1 X1Y1 X0Y2 X1Y2
+% get_property CLOCK_REGION [get_sites IOB_X1Y76]
+X1Y1

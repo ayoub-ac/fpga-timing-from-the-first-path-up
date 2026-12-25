@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : monitor
+| Device       : xc7a35tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report QoR Assessment
+
+Table of Contents
+-----------------
+1. Overall Assessment Summary
+2. QoR Assessment Details
+3. Methodology Check Details
+4. ML Strategy Availability
+
+1. Overall Assessment Summary
+-----------------------------
+
++----------------------+-----------------------------------------------------------+
+| QoR Assessment Score | 2 - Implementation may complete. Timing will not meet     |
++----------------------+-----------------------------------------------------------+
+| Flow Guidance        | Run report_methodology and fix or waive critical warnings |
++----------------------+-----------------------------------------------------------+
+
+
+2. QoR Assessment Details
+-------------------------
+
++------------------------------------------------+-----------+-----------+------+-----------+-------+--------+
+| Name                                           | Threshold | Actual    | Used | Available | Score | Status |
++------------------------------------------------+-----------+-----------+------+-----------+-------+--------+
+| Utilization                                    |           |           |      |           |   5.0 |     OK |
+| Netlist                                        |           |           |      |           |       |     OK |
+| Clocking                                       |           |           |      |           |   5.0 |     OK |
+| Congestion                                     |           |           |      |           |   5.0 |     OK |
+| Timing                                         |           |           |      |           |   2.0 |        |
+|    WNS                                         |    -0.001 |    -3.960 |   -  |        -  |       | REVIEW |
+|    TNS                                         |    -0.001 | -4153.511 |   -  |        -  |       | REVIEW |
+| *  Number of paths above Max Net/LUT Budgeting |         0 |       100 |   -  |        -  |       | REVIEW |
+| Constraints                                    |           |           |      |           |   5.0 |     OK |
++------------------------------------------------+-----------+-----------+------+-----------+-------+--------+
+* Sub-categories with prefix * do not impact score
+
+
+3. Methodology Check Details
+----------------------------
+
++----------+------------------------------------------------+------------------+----------------------+
+| ID       | Description                                    | Criticality      | Number of Violations |
++----------+------------------------------------------------+------------------+----------------------+
+| TIMING-6 | No common primary clock between related clocks | Critical Warning | 1                    |
+| TIMING-7 | No common node between related clocks          | Critical Warning | 1                    |
++----------+------------------------------------------------+------------------+----------------------+
+
+
+4. ML Strategy Availability
+---------------------------
+
+ML Strategy is not supported for 7-series architectures.
+

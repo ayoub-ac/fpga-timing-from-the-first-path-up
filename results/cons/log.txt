@@ -1,0 +1,28 @@
+BEGIN good
+BEGIN zero
+BEGIN port
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clock]'. [port.xdc:2]
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-clock clk'. [port.xdc:10]
+CRITICAL WARNING: [Vivado 12-4739] set_input_delay:No valid object(s) found for '-clock clk'. [port.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-clock clk'. [port.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] set_output_delay:No valid object(s) found for '-clock clk'. [port.xdc:13]
+CRITICAL WARNING: [Timing 38-285] Generated clock half with source pin half_reg/C does not have a valid master clock or valid waveform.
+CRITICAL WARNING: [Timing 38-285] Generated clock half with source pin half_reg/C does not have a valid master clock or valid waveform.
+CRITICAL WARNING: [Timing 38-285] Generated clock half with source pin half_reg/C does not have a valid master clock or valid waveform.
+CRITICAL WARNING: [Timing 38-285] Generated clock half with source pin half_reg/C does not have a valid master clock or valid waveform.
+BEGIN nosclk
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group sclk'. [nosclk.xdc:6]
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '. [nosclk.xdc:6]
+CRITICAL WARNING: [Vivado 12-5201] set_clock_groups: cannot set the clock group when only one non-empty group remains. [nosclk.xdc:6]
+BEGIN nohalf
+BEGIN four
+BEGIN nogroups
+BEGIN wide
+BEGIN nohold
+BEGIN nomulti
+BEGIN noio
+BEGIN bufg
+BEGIN order
+CRITICAL WARNING: [Vivado 12-4739] set_false_path:No valid object(s) found for '-from [get_clocks sclk]'. [order.xdc:1]
+BEGIN both
+BEGIN falseall

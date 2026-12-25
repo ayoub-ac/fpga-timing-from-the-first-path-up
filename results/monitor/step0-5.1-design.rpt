@@ -1,0 +1,35 @@
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-5
+2. Logic Level Distribution
+
+1. Setup Path Characteristics 1-5
+---------------------------------
+
++---------+-------------+------------+-------------+------------+------------+--------+-------------------+---------------------------+-------------------+--------------+--------+-------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+-----------+------------+------------+---------------------------+-------------------------+---------------------+------------------------------+
+|  Paths  | Requirement | Path Delay | Logic Delay |  Net Delay | Clock Skew |  Slack | Clock Uncertainty | Clock Pair Classification | Clock Delay Group | Logic Levels | Routes |                               Logical Path                              | Start Point Clock | End Point Clock | DSP Block | RAM Registers | IO Crossings | Config Crossings | SLR Crossings | PBlocks | High Fanout | ASYNC REG | Dont Touch | Mark Debug | Start Point Pin Primitive | End Point Pin Primitive |   Start Point Pin   |         End Point Pin        |
++---------+-------------+------------+-------------+------------+------------+--------+-------------------+---------------------------+-------------------+--------------+--------+-------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+-----------+------------+------------+---------------------------+-------------------------+---------------------+------------------------------+
+| Path #1 | 0.100       | 4.700      | 1.943(42%)  | 2.757(58%) | -0.049     | -4.889 | 0.035             | Timed (unsafe)            | Different Group   | 6            | 6      | FDRE/C-(2)-LUT4-(1)-CARRY4-(1)-CARRY4-CARRY4-CARRY4-LUT2-(1152)-FDRE/CE | clk_cfg           | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 1152        | 0         | 0          | 0          | FDRE/C                    | FDRE/CE                 | limit_cfg_reg[13]/C | store_old.kept_reg[0][12]/CE |
+| Path #2 | 0.100       | 4.700      | 1.943(42%)  | 2.757(58%) | -0.049     | -4.889 | 0.035             | Timed (unsafe)            | Different Group   | 6            | 6      | FDRE/C-(2)-LUT4-(1)-CARRY4-(1)-CARRY4-CARRY4-CARRY4-LUT2-(1152)-FDRE/CE | clk_cfg           | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 1152        | 0         | 0          | 0          | FDRE/C                    | FDRE/CE                 | limit_cfg_reg[13]/C | store_old.kept_reg[30][4]/CE |
+| Path #3 | 0.100       | 4.700      | 1.943(42%)  | 2.757(58%) | -0.049     | -4.889 | 0.035             | Timed (unsafe)            | Different Group   | 6            | 6      | FDRE/C-(2)-LUT4-(1)-CARRY4-(1)-CARRY4-CARRY4-CARRY4-LUT2-(1152)-FDRE/CE | clk_cfg           | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 1152        | 0         | 0          | 0          | FDRE/C                    | FDRE/CE                 | limit_cfg_reg[13]/C | store_old.kept_reg[33][5]/CE |
+| Path #4 | 0.100       | 4.700      | 1.943(42%)  | 2.757(58%) | -0.049     | -4.889 | 0.035             | Timed (unsafe)            | Different Group   | 6            | 6      | FDRE/C-(2)-LUT4-(1)-CARRY4-(1)-CARRY4-CARRY4-CARRY4-LUT2-(1152)-FDRE/CE | clk_cfg           | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 1152        | 0         | 0          | 0          | FDRE/C                    | FDRE/CE                 | limit_cfg_reg[13]/C | store_old.kept_reg[35][7]/CE |
+| Path #5 | 0.100       | 4.700      | 1.943(42%)  | 2.757(58%) | -0.049     | -4.889 | 0.035             | Timed (unsafe)            | Different Group   | 6            | 6      | FDRE/C-(2)-LUT4-(1)-CARRY4-(1)-CARRY4-CARRY4-CARRY4-LUT2-(1152)-FDRE/CE | clk_cfg           | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 1152        | 0         | 0          | 0          | FDRE/C                    | FDRE/CE                 | limit_cfg_reg[13]/C | store_old.kept_reg[3][6]/CE  |
++---------+-------------+------------+-------------+------------+------------+--------+-------------------+---------------------------+-------------------+--------------+--------+-------------------------------------------------------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+-----------+------------+------------+---------------------------+-------------------------+---------------------+------------------------------+
+* Bounding box calculated as % of dimensions for the target device (188, 300)
+
+
+2. Logic Level Distribution
+---------------------------
+
++-----------------+-------------+------+
+| End Point Clock | Requirement |   6  |
++-----------------+-------------+------+
+| clk             | 0.100ns     | 1000 |
++-----------------+-------------+------+
+* Columns represent the logic levels per end point clock
+** Distribution is for top worst 1000 paths
+
+

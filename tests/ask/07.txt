@@ -1,0 +1,2 @@
+get_parts -filter {LUT_ELEMENTS > 25000 && LUT_ELEMENTS < 50000 && BLOCK_RAMS >= 100 && AVAILABLE_IOBS >= 200 && SPEED == -1}
+get_property BANK_TYPE [get_iobanks 14]

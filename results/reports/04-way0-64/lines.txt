@@ -1,0 +1,9 @@
+0-64: @@ SYNTH BUFG
+0-64: @@ OPT BUFG
+0-64: @@ ROUTE BUFG
+0-64: @@ max SLACK 8.790 SKEW -0.022 DATA 1.085
+0-64: @@ worst max SLACK 8.460 SKEW -0.038 half_reg/C r_reg[10]/CE
+0-64: @@ min SLACK 0.285 SKEW 0.013 DATA 0.368
+0-64: @@ worst min SLACK 0.140 SKEW 0.013 r_reg[42]/C r_reg[43]/D
+0-64: @@ LOC BUFGCTRL_X0Y16
+0-64: @@ DONE

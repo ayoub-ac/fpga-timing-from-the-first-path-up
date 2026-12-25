@@ -1,0 +1,5 @@
+WARNING                   1        0        -1
+flipflops              1094     1099        +5
+hold_slack            0.123    0.116    -0.007
+luts                   1962     1906       -56
+setup_slack          -1.414   -0.892    +0.522

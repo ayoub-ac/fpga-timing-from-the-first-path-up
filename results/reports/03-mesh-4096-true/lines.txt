@@ -1,0 +1,22 @@
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.057 | TNS=-0.057 |
+INFO: [Place 30-746] Post Placement Timing Summary WNS=0.489. For the most accurate timing information please run report_timing.
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 0.489 | TNS= 0.000 | 
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.521  | TNS=0.000  | WHS=0.103  | THS=0.000  |
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+ Number of Nodes with overlaps = 16485
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.169  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+WARNING: [Route 35-447] Congestion is preventing the router from routing all nets. The router will prioritize the successful completion of routing all nets over timing optimizations.
+ Number of Nodes with overlaps = 12632
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.387 | TNS=-10.185| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 11808
+ Number of Nodes with overlaps = 6315
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-0.968 | TNS=-609.575| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 12205
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-1.554 | TNS=-1632.556| WHS=N/A    | THS=N/A    |
+ Number of Nodes with overlaps = 11951
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=-2.430 | TNS=-2136.065| WHS=N/A    | THS=N/A    |
+  Global Vertical Routing Utilization    = 13.0368 %
+  Global Horizontal Routing Utilization  = 13.5599 %
+CRITICAL WARNING: [Route 35-162] 3719 signals failed to route due to routing congestion. Please run report_route_status to get a full summary of the design's routing.
+ERROR: [Route 35-2] Design is not legally routed. There are 5814 node overlaps.

@@ -1,0 +1,179 @@
+good: exit 0, BUILD COMPLETE: aff6f056, checkpoints: 5
+again: exit 0, BUILD COMPLETE: aff6f056, checkpoints: 5
+la_top aff6f056, xc7a35ticsg324-1L, Vivado 2025.2
+bitstreams: 326549 326549 header 181 data equal: True different bytes: 4
+resume: exit 0, BUILD COMPLETE: aff6f056, checkpoints: 5
+drc.rpt la_top.bit methodology.rpt opt.dcp phys.dcp place.dcp route.dcp synth.dcp timing_summary.rpt utilization.rpt version.txt 
+typo: exit 1, ERROR: [Synth 8-36] 'rx_valid' is not declared [repo/rtl/la_top.vhd:51], checkpoints: 0
+port: exit 1, BUILD STOPPED: 2 critical warnings in or before synth, checkpoints: 1
+noclock: exit 1, BUILD STOPPED: registers without a clock, checkpoints: 5
+period: exit 1, BUILD STOPPED: timing, worst slack -0.302 ns, checkpoints: 5
+nopin: exit 1, ERROR: [DRC UCIO-1] Unconstrained Logical Port: 1 out of 15 logical ports have no user assigned specific location constraint (LOC). This may cause I/O contention or incompatibility with the board power or connectivity affecting performance, signal integrity or in extreme cases cause damage to the device or the components to which it is connected. To correct this violation, specify all pin locations. This design will fail to generate a bitstream unless all logical ports have a user specified site LOC constraint defined.  To allow bitstream creation with unspecified pin locations (not recommended), use this command: set_property SEVERITY {Warning} [get_drc_checks UCIO-1].  NOTE: When using the Vivado Runs infrastructure (e.g. launch_runs Tcl command), add this command to a .tcl file and add that file as a pre-hook for write_bitstream step for the implementation run.  Problem ports: led[2]., checkpoints: 5
+comment: exit 0, BUILD COMPLETE: 00000000, checkpoints: 5
+      2 CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [repo/rtl/la_top.xdc:21]
+      1 ERROR: [Common 17-39] 'write_bitstream' failed due to earlier errors.
+      1 ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+      1 ERROR: [DRC UCIO-1] Unconstrained Logical Port: 1 out of 15 logical ports have no user assigned specific location constraint (LOC). This may cause I/O contention or incompatibility with the board power or connectivity affecting performance, signal integrity or in extreme cases cause damage to the device or the components to which it is connected. To correct this violation, specify all pin locations. This design will fail to generate a bitstream unless all logical ports have a user specified site LOC constraint defined.  To allow bitstream creation with unspecified pin locations (not recommended), use this command: set_property SEVERITY {Warning} [get_drc_checks UCIO-1].  NOTE: When using the Vivado Runs infrastructure (e.g. launch_runs Tcl command), add this command to a .tcl file and add that file as a pre-hook for write_bitstream step for the implementation run.  Problem ports: led[2].
+      1 ERROR: [Synth 8-12189] Failed to read vhdl 'repo/rtl/la_top.vhd'
+      1 ERROR: [Synth 8-36] 'rx_valid' is not declared [repo/rtl/la_top.vhd:51]
+      1 ERROR: [Synth 8-36] 'rx_valid' is not declared [repo/rtl/la_top.vhd:71]
+      1 ERROR: [Synth 8-36] 'rx_valid' is not declared [repo/rtl/la_top.vhd:83]
+      1 ERROR: [Synth 8-9114] actual of formal out port 'valid' cannot be an expression [repo/rtl/la_top.vhd:51]
+      1 ERROR: [Vivado 12-1345] Error(s) found during DRC. Bitgen not run.
+la_top 00000000, xc7a35ticsg324-1L, Vivado 2025.2
+== synth.dcp 214266
+       1937 dcp.xml
+        182 la_top.synth
+      11366 la_top.wdf
+       1348 la_top_rda.json
+       1810 la_top.rda
+        142 la_top.incr
+       1568 la_top.xbdc
+     421898 la_top.devns
+        719 la_top.nnlns
+       5406 la_top.plstore
+      51981 la_top.rdb
+         15 la_top.clkdb
+       3217 la_top.sta
+         57 la_top.dfxdb
+      31616 la_top.xn
+         96 la_top.pdb
+      22350 la_top.shape
+      24452 la_top.edf
+       6412 la_top.xdc
+        232 la_top_param.xml
+        788 la_top_stub.vhdl
+        527 la_top_stub.v
+== opt.dcp 216765
+       2011 dcp.xml
+        182 la_top.synth
+      13380 la_top.wdf
+       1921 la_top_rda.json
+       2008 la_top.rda
+        142 la_top.incr
+       3067 la_top.xbdc
+     421898 la_top.devns
+        719 la_top.nnlns
+       5406 la_top.plstore
+       3299 la_top.sta
+      51981 la_top.rdb
+         15 la_top.clkdb
+         57 la_top.dfxdb
+         96 la_top.pdb
+      31744 la_top.xn
+      24351 la_top.edf
+      22350 la_top.shape
+       6412 la_top.xdc
+         88 la_top_iPhysOpt.replay
+        232 la_top_param.xml
+       1216 la_top_stub.vhdl
+        673 la_top_stub.v
+== place.dcp 298819
+       2011 dcp.xml
+        182 la_top.synth
+      13380 la_top.wdf
+       2511 la_top_rda.json
+       3954 la_top.rda
+        316 la_top.incr
+       3067 la_top.xbdc
+     435527 la_top.devns
+      14011 la_top.nnlns
+     235263 la_top.plstore
+      26543 la_top.sta
+      51981 la_top.rdb
+      32640 la_top.xn
+         15 la_top.clkdb
+         57 la_top.dfxdb
+         96 la_top.pdb
+      24207 la_top.edf
+      28740 la_top.shape
+       6412 la_top.xdc
+        352 la_top_iPhysOpt.replay
+        232 la_top_param.xml
+       1208 la_top_stub.vhdl
+        669 la_top_stub.v
+== phys.dcp 299131
+       2011 dcp.xml
+        182 la_top.synth
+      18250 la_top.wdf
+       3106 la_top_rda.json
+       3999 la_top.rda
+        316 la_top.incr
+       3067 la_top.xbdc
+     435527 la_top.devns
+      14011 la_top.nnlns
+     235263 la_top.plstore
+      24207 la_top.edf
+      51981 la_top.rdb
+         15 la_top.clkdb
+      26543 la_top.sta
+         57 la_top.dfxdb
+         96 la_top.pdb
+      32640 la_top.xn
+      28740 la_top.shape
+       6412 la_top.xdc
+        352 la_top_iPhysOpt.replay
+        232 la_top_param.xml
+       1208 la_top_stub.vhdl
+        669 la_top_stub.v
+== route.dcp 322568
+       1948 dcp.xml
+      22120 la_top.wdf
+       3687 la_top_rda.json
+       4642 la_top.rda
+        422 la_top.incr
+     435527 la_top.devns
+      14115 la_top.nnlns
+     238010 la_top.plstore
+      73510 la_top.rdb
+         15 la_top.clkdb
+         57 la_top.dfxdb
+         96 la_top.pdb
+       3067 la_top.xbdc
+      28740 la_top.shape
+      32720 la_top.xn
+      26542 la_top.sta
+      24366 la_top.edf
+       6412 la_top.xdc
+        352 la_top_iPhysOpt.replay
+        184 la_top_param.xml
+       1208 la_top_stub.vhdl
+        669 la_top_stub.v
+<?xml version="1.0"?>
+<Checkpoint Version="25" Minor="0">
+	<BUILD_NUMBER Name="6299465"/>
+	<FULL_BUILD Name="SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025"/>
+	<PRODUCT Name="Vivado v2025.2 (64-bit)"/>
+	<Part Name="xc7a35ticsg324-1L"/>
+	<FeatureSet Name="FeatureSet_Classic"/>
+	<NEXTGEN_VERSAL Name="0"/>
+	<Top Name="la_top"/>
+	<DisableAutoIOBuffers Name="0"/>
+	<OutOfContext Name="0"/>
+	<MacroLevel Name="1"/>
+	<HDPlatform Name="0"/>
+	<File Type="VERILOG_STUB" Name="la_top_stub.v" ModTime="1798149117"/>
+	<File Type="VHDL_STUB" Name="la_top_stub.vhdl" ModTime="1798149117"/>
+	<File Type="PARAMXML" Name="la_top_param.xml" ModTime="1798149117"/>
+	<File Type="PARAMXML" Name="la_top_param.xml" ModTime="1798149117"/>
+	<File Type="REPLAY" Name="la_top_iPhysOpt.replay" ModTime="1798149117"/>
+	<File Type="XDC" Name="la_top.xdc" ModTime="1798149117"/>
+	<File Type="XN" Name="la_top.xn" ModTime="1798149117"/>
+	<File Type="SHAPE" Name="la_top.shape" ModTime="1798149117"/>
+	<File Type="EDIF" Name="la_top.edf" ModTime="1798149117"/>
+	<File Type="PHYSDB_DEVICE_NAME_STORE" Name="la_top.devns" ModTime="1798149117"/>
+	<File Type="PHYSDB_PLACE" Name="la_top.pdb" ModTime="1798149117"/>
+	<File Type="PHYSDB_ROUTE" Name="la_top.rdb" ModTime="1798149117"/>
+	<File Type="PHYSDB_DFX_DATA" Name="la_top.dfxdb" ModTime="1798149117"/>
+	<File Type="PHYSDB_CLOCK_DATA" Name="la_top.clkdb" ModTime="1798149117"/>
+	<File Type="PHYSDB_PLACE_STORAGE" Name="la_top.plstore" ModTime="1798149117"/>
+	<File Type="PHYSDB_NEW_NETLIST_NAME_STORE" Name="la_top.nnlns" ModTime="1798149117"/>
+	<File Type="XBDC" Name="la_top.xbdc" ModTime="1798149117"/>
+	<File Type="STA" Name="la_top.sta" ModTime="1798149117"/>
+	<File Type="INCR" Name="la_top.incr" ModTime="1798149117"/>
+	<File Type="RDA" Name="la_top.rda" ModTime="1798149117"/>
+	<File Type="JSON_RDA" Name="la_top_rda.json" ModTime="1798149117"/>
+	<File Type="WDF" Name="la_top.wdf" ModTime="1798149117"/>
+</Checkpoint>
+
+

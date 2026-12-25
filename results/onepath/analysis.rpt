@@ -1,0 +1,52 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : la_top
+| Device       : xc7a35ti
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-1
+
+1. Setup Path Characteristics 1-1
+---------------------------------
+
++---------------------------+----------------------------------------+
+|      Characteristics      |                 Path #1                |
++---------------------------+----------------------------------------+
+| Requirement               | 10.000                                 |
+| Path Delay                | 4.551                                  |
+| Logic Delay               | 2.608(58%)                             |
+| Net Delay                 | 1.943(42%)                             |
+| Clock Skew                | -0.084                                 |
+| Slack                     | 5.079                                  |
+| Clock Uncertainty         | 0.035                                  |
+| Clock Pair Classification | Timed                                  |
+| Clock Delay Group         | Same Clock                             |
+| Logic Levels              | 1                                      |
+| Routes                    | 2                                      |
+| Logical Path              | RAMB36E1/CLKBWRCLK-(1)-LUT5-(1)-FDRE/D |
+| Start Point Clock         | clk                                    |
+| End Point Clock           | clk                                    |
+| DSP Block                 | None                                   |
+| RAM Registers             | DO_REG(0)-None                         |
+| IO Crossings              | 0                                      |
+| Config Crossings          | 0                                      |
+| SLR Crossings             | 0                                      |
+| PBlocks                   | 0                                      |
+| High Fanout               | 1                                      |
+| ASYNC REG                 | 0                                      |
+| Dont Touch                | 0                                      |
+| Mark Debug                | 0                                      |
+| Start Point Pin Primitive | RAMB36E1/CLKBWRCLK                     |
+| End Point Pin Primitive   | FDRE/D                                 |
+| Start Point Pin           | ram_reg_1/CLKBWRCLK                    |
+| End Point Pin             | tx_data_reg[6]/D                       |
++---------------------------+----------------------------------------+
+* Bounding box calculated as % of dimensions for the target device (188, 300)
+
+

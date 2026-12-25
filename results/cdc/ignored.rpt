@@ -1,0 +1,4 @@
+Position  From                Through         To                  Setup           Hold            Status                         
+--------  ------------------  --------------  ------------------  --------------  --------------  -------------------------------
+3         [get_clocks clk_a]  *               [get_clocks clk_b]  max_dpo=8       -               Totally overridden path by CG 4
+

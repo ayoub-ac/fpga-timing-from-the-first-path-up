@@ -1,0 +1,64 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : ram
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.323ns  (required time - arrival time)
+  Source:                 ra1_reg[0]_replica_1/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            word1_reg[14]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (clk rise@2.500ns - clk rise@0.000ns)
+  Data Path Delay:        2.770ns  (logic 0.704ns (25.412%)  route 2.066ns (74.588%))
+  Logic Levels:           2  (LUT6=1 RAMD64E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 3.424 - 2.500 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=340, unset)          0.973     0.973    clk
+    SLICE_X53Y28         FDRE                                         r  ra1_reg[0]_replica_1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y28         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  ra1_reg[0]_replica_1/Q
+                         net (fo=30, routed)          1.118     2.547    mem_reg_128_191_12_14/ADDRC0
+    SLICE_X52Y28         RAMD64E (Prop_ramd64e_RADR0_O)
+                                                      0.124     2.671 r  mem_reg_128_191_12_14/RAMC/O
+                         net (fo=1, routed)           0.948     3.619    mem_reg_128_191_12_14_n_2
+    SLICE_X55Y29         LUT6 (Prop_lut6_I1_O)        0.124     3.743 r  word1[14]_i_1/O
+                         net (fo=1, routed)           0.000     3.743    p_0_out[14]
+    SLICE_X55Y29         FDRE                                         r  word1_reg[14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        2.500     2.500 r  
+                                                      0.000     2.500 r  clk (IN)
+                         net (fo=340, unset)          0.924     3.424    clk
+    SLICE_X55Y29         FDRE                                         r  word1_reg[14]/C
+                         clock pessimism              0.000     3.424    
+                         clock uncertainty           -0.035     3.389    
+    SLICE_X55Y29         FDRE (Setup_fdre_C_D)        0.031     3.420    word1_reg[14]
+  -------------------------------------------------------------------
+                         required time                          3.420    
+                         arrival time                          -3.743    
+  -------------------------------------------------------------------
+                         slack                                 -0.323    
+
+
+
+

@@ -1,0 +1,7 @@
+CHECK no_output_delay 2
+METHOD TIMING-2 1 Critical Warning: Invalid primary clock source pin
+WNS 3.454 r_reg[30]/C y[30] 
+WHS 0.131 sync_reg[0]/C sync_reg[1]/D 
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 163
+SUMMARY 163

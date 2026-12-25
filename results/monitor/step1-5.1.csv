@@ -1,0 +1,5 @@
+cause,from,to,paths,worst,sum
+depth,last,sum_old.energy,34,-2.158,-46.8
+fan-out,sum_old.energy,store_old.kept,861,-0.853,-263.2
+block,ram,last,48,-0.797,-23.3
+wire,sel_r,value,10,-0.383,-1.8

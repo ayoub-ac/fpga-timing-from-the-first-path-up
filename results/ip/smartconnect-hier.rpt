@@ -1,0 +1,38 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : system_wrapper
+| Device       : xc7a35tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+--------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|      Instance      |          Module          | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+--------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| system_wrapper     |                    (top) |       2437 |       2391 |      44 |    2 | 1980 |      4 |      0 |          4 |
+|   (system_wrapper) |                    (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   system_i         |                   system |       2437 |       2391 |      44 |    2 | 1980 |      4 |      0 |          4 |
+|     timer          |           system_timer_0 |        197 |        197 |       0 |    0 |  173 |      0 |      0 |          0 |
+|       U0           | system_timer_0_axi_timer |        197 |        197 |       0 |    0 |  173 |      0 |      0 |          0 |
+|     axi            |             system_axi_0 |        393 |        392 |       0 |    1 |  413 |      0 |      0 |          0 |
+|       inst         |     system_axi_0_bd_ee5e |        393 |        392 |       0 |    1 |  413 |      0 |      0 |          0 |
+|     cpu            |             system_cpu_0 |       1712 |       1668 |      44 |    0 | 1158 |      4 |      0 |          4 |
+|       inst         |     system_cpu_0_cpu_axi |       1712 |       1668 |      44 |    0 | 1158 |      4 |      0 |          4 |
+|     gpio           |            system_gpio_0 |         47 |         47 |       0 |    0 |   72 |      0 |      0 |          0 |
+|       U0           |   system_gpio_0_axi_gpio |         47 |         47 |       0 |    0 |   72 |      0 |      0 |          0 |
+|     regs           |            system_regs_0 |         73 |         73 |       0 |    0 |  130 |      0 |      0 |          0 |
+|       inst         |   system_regs_0_regs_axi |         73 |         73 |       0 |    0 |  130 |      0 |      0 |          0 |
++--------------------+--------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

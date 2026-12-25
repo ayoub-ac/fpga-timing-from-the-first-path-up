@@ -1,0 +1,44 @@
+Source compile order for 'synthesis' with fileset 'sources_1' in source management mode 'All':
+Index  File Name     Used_In      File_Type  Library         Ngc Wrapper  Full Path Name
+-----  ------------  -----------  ---------  --------------  -----------  ------------------------------------
+1      la_core.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/la_core.vhd
+2      sync_bit.vhd  Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/sync_bit.vhd
+3      uart_rx.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/uart_rx.vhd
+4      uart_tx.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/uart_tx.vhd
+5      la_top.vhd    Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/la_top.vhd
+
+
+Source compile order for 'simulation' with fileset 'sim_1' in source management mode 'All' and simulation language 'Mixed':
+Index  File Name     Used_In      File_Type  Library         Ngc Wrapper  Full Path Name
+-----  ------------  -----------  ---------  --------------  -----------  ------------------------------------
+1      la_core.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/la_core.vhd
+2      sync_bit.vhd  Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/sync_bit.vhd
+3      uart_rx.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/uart_rx.vhd
+4      uart_tx.vhd   Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/uart_tx.vhd
+5      la_top.vhd    Synth & Sim  VHDL2008   xil_defaultlib  No           /work/src/la_top.vhd
+
+
+Constraint evaluation order for 'synthesis' with fileset 'sources_1' & with fileset 'constrs_1':
+Index  File Name   Used_In       Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ----------  ------------  -------------  ---------------  ----------------  --------------  ----------------------------------
+1      la_top.xdc  Synth & Impl                                  NORMAL                            /work/src/la_top.xdc
+
+
+Constraint evaluation order for 'implementation' with fileset 'sources_1' & with fileset 'constrs_1':
+Index  File Name   Used_In       Scoped_To_Ref  Scoped_To_Cells  Processing_Order  Out_Of_Context  Full Path Name
+-----  ----------  ------------  -------------  ---------------  ----------------  --------------  ----------------------------------
+1      la_top.xdc  Synth & Impl                                  NORMAL                            /work/src/la_top.xdc
+
+
+Missing instances for 'synthesis' with fileset 'sources_1':
+Index  Instance Path  File Path  Line
+-----  -------------  ---------  ----
+< empty >
+
+
+Missing instances for 'simulation' with fileset 'sim_1':
+Index  Instance Path  File Path  Line
+-----  -------------  ---------  ----
+< empty >
+
+

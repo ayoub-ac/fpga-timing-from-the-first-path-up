@@ -1,0 +1,24 @@
+# puts "[get_property SLACK $p] ns, from [get_property STARTPOINT_PIN $p]"
+5.079 ns, from u_core/ram_reg_1/CLKBWRCLK
+# foreach c [get_cells -of $p] {
+#   puts "$c [get_property REF_NAME $c] [get_property LOC $c]"
+# }
+u_core/ram_reg_1 RAMB36E1 RAMB36_X0Y14
+u_core/tx_data[6]_i_1 LUT5 SLICE_X9Y75
+tx_data_reg[6] FDRE SLICE_X9Y75
+# foreach n [get_nets -of $p] {
+#   puts "$n: [llength [get_pins -leaf -of $n -filter {DIRECTION == IN}]] loads"
+# }
+u_core/rd_data[6]: 1 loads
+u_core_n_0: 1 loads
+# set f [open $out/properties.txt w]
+# foreach k {SLACK REQUIREMENT DATAPATH_DELAY DATAPATH_LOGIC_DELAY DATAPATH_NET_DELAY LOGIC_LEVELS SKEW UNCERTAINTY STARTPOINT_CLOCK_DELAY ENDPOINT_CLOCK_DELAY CLOCK_PESSIMISM STARTPOINT_CLOCK ENDPOINT_CLOCK CORNER DELAY_TYPE EXCEPTION INPUT_DELAY OUTPUT_DELAY} { puts $f "$k [get_property $k $p]" }
+# close $f
+# foreach r {delay_type} { }
+# report_design_analysis -timing -file $out/analysis.rpt
+# report_design_analysis -logic_level_distribution -file $out/levels.rpt
+# report_timing -no_header -file $out/short.rpt
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+# report_timing -no_header -input_pins -file $out/pins.rpt
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+# puts "ONEPATH done"

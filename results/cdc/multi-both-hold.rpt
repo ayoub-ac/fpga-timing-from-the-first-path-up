@@ -1,0 +1,48 @@
+Slack (MET) :             0.395ns  (arrival time - required time)
+  Source:                 x_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            p_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@4.000ns - clk rise@4.000ns)
+  Data Path Delay:        0.551ns  (logic 0.256ns (46.482%)  route 0.295ns (53.518%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Timing Exception:       MultiCycle Path   Setup -end   2    Hold  -start 1
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=48, unset)           0.410     4.410    clk
+    SLICE_X11Y62         FDRE                                         r  x_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X11Y62         FDRE (Prop_fdre_C_Q)         0.141     4.551 r  x_reg[0]/Q
+                         net (fo=20, routed)          0.295     4.846    x[0]
+    SLICE_X14Y61         LUT2 (Prop_lut2_I0_O)        0.045     4.891 r  p[2]_i_8/O
+                         net (fo=1, routed)           0.000     4.891    p[2]_i_8_n_0
+    SLICE_X14Y61         CARRY4 (Prop_carry4_S[0]_O[0])
+                                                      0.070     4.961 r  p_reg[2]_i_1/O[0]
+                         net (fo=1, routed)           0.000     4.961    m[0]
+    SLICE_X14Y61         FDRE                                         r  p_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  
+                                                      0.000     4.000 r  clk (IN)
+                         net (fo=48, unset)           0.432     4.432    clk
+    SLICE_X14Y61         FDRE                                         r  p_reg[0]/C
+                         clock pessimism              0.000     4.432    
+    SLICE_X14Y61         FDRE (Hold_fdre_C_D)         0.134     4.566    p_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -4.566    
+                         arrival time                           4.961    
+  -------------------------------------------------------------------
+                         slack                                  0.395    
+
+
+
+

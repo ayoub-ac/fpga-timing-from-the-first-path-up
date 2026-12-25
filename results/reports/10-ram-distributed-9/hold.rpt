@@ -1,0 +1,58 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : ramstyle
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.463ns  (arrival time - required time)
+  Source:                 ram_reg_192_255_6_8/RAMB/CLK
+                            (rising edge-triggered cell RAMD64E clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            q_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.590ns  (logic 0.495ns (83.898%)  route 0.095ns (16.102%))
+  Logic Levels:           2  (LUT6=1 MUXF7=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.410     0.410    ram_reg_192_255_6_8/WCLK
+    SLICE_X14Y11         RAMD64E                                      r  ram_reg_192_255_6_8/RAMB/CLK
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y11         RAMD64E (Prop_ramd64e_CLK_O)
+                                                      0.388     0.798 r  ram_reg_192_255_6_8/RAMB/O
+                         net (fo=1, routed)           0.095     0.893    ram_reg_192_255_6_8_n_1
+    SLICE_X13Y11         LUT6 (Prop_lut6_I0_O)        0.045     0.938 r  q[7]_i_2/O
+                         net (fo=1, routed)           0.000     0.938    q[7]_i_2_n_0
+    SLICE_X13Y11         MUXF7 (Prop_muxf7_I0_O)      0.062     1.000 r  q_reg[7]_i_1/O
+                         net (fo=1, routed)           0.000     1.000    p_0_out[7]
+    SLICE_X13Y11         FDRE                                         r  q_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=191, unset)          0.432     0.432    clk
+    SLICE_X13Y11         FDRE                                         r  q_reg[7]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X13Y11         FDRE (Hold_fdre_C_D)         0.105     0.537    q_reg[7]
+  -------------------------------------------------------------------
+                         required time                         -0.537    
+                         arrival time                           1.000    
+  -------------------------------------------------------------------
+                         slack                                  0.463    
+
+
+
+

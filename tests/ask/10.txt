@@ -1,0 +1,3 @@
+report_utilization -hierarchical -hierarchical_min_primitive_count 0 -return_string
+get_property ORIG_REF_NAME [get_cells u_rx]
+get_cells -hier -filter {REF_NAME == FDSE}

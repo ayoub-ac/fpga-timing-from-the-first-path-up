@@ -1,0 +1,65 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : states
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.780ns  (required time - arrival time)
+  Source:                 FSM_johnson_state_reg[4]/C
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@0.950ns period=1.900ns})
+  Destination:            FSM_johnson_state_reg[2]/D
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@0.950ns period=1.900ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            1.900ns  (clk rise@1.900ns - clk rise@0.000ns)
+  Data Path Delay:        2.677ns  (logic 0.828ns (30.933%)  route 1.849ns (69.067%))
+  Logic Levels:           3  (LUT2=1 LUT5=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 2.824 - 1.900 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5, unset)            0.973     0.973    clk
+    SLICE_X11Y34         FDSE                                         r  FSM_johnson_state_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X11Y34         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  FSM_johnson_state_reg[4]/Q
+                         net (fo=23, routed)          0.673     2.102    FSM_johnson_state_reg_n_0_[4]
+    SLICE_X9Y33          LUT2 (Prop_lut2_I1_O)        0.124     2.226 r  FSM_johnson_state[5]_i_5/O
+                         net (fo=2, routed)           0.585     2.811    FSM_johnson_state[5]_i_5_n_0
+    SLICE_X9Y33          LUT6 (Prop_lut6_I0_O)        0.124     2.935 r  FSM_johnson_state[2]_i_3/O
+                         net (fo=1, routed)           0.591     3.526    FSM_johnson_state[2]_i_3_n_0
+    SLICE_X8Y34          LUT5 (Prop_lut5_I2_O)        0.124     3.650 r  FSM_johnson_state[2]_i_1/O
+                         net (fo=1, routed)           0.000     3.650    FSM_johnson_state[2]_i_1_n_0
+    SLICE_X8Y34          FDSE                                         r  FSM_johnson_state_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        1.900     1.900 r  
+                                                      0.000     1.900 r  clk (IN)
+                         net (fo=5, unset)            0.924     2.824    clk
+    SLICE_X8Y34          FDSE                                         r  FSM_johnson_state_reg[2]/C
+                         clock pessimism              0.000     2.824    
+                         clock uncertainty           -0.035     2.789    
+    SLICE_X8Y34          FDSE (Setup_fdse_C_D)        0.081     2.870    FSM_johnson_state_reg[2]
+  -------------------------------------------------------------------
+                         required time                          2.870    
+                         arrival time                          -3.650    
+  -------------------------------------------------------------------
+                         slack                                 -0.780    
+
+
+
+

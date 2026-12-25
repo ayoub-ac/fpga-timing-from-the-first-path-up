@@ -1,0 +1,21 @@
+== la
+register bits    250  after_t_reg[0] after_t_reg[10]
+memories           1  u_core/ram_reg
+latches            0  
+async resets       0  
+multipliers        0  
+dividers           0  
+== shapes
+register bits     32  q_async_reg[0] q_async_reg[1]
+memories           1  ram_reg
+latches            1  q_latch_reg
+async resets       8  q_async_reg[0] q_async_reg[1]
+multipliers        1  q_mult_i
+dividers           1  q_third_i
+== onebuf
+register bits   1040  form.ram_reg[0][0] form.ram_reg[0][10]
+memories           0  
+latches            0  
+async resets       0  
+multipliers        0  
+dividers           0  

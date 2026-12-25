@@ -1,0 +1,10 @@
+version,period,mode,grade,wns,fmax,tns,fail,lut,ff,levels,logic,wire,from,to
+7,6.0,explore,1,-0.757,148.0,-151.6,587,1939,1151,7,1.592,5.158,u_core/fb_e_reg[1]/C,u_core/res_m_reg[9]/D
+7,5.5,explore,1,-1.524,142.4,-699.9,1196,1930,1119,10,4.299,2.672,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D
+7,6.5,explore,1,-0.511,142.6,-38.5,185,1918,1122,4,2.950,3.910,u_mem/ram_reg_2/CLKBWRCLK,u_core/f2_e_reg[1]_replica_6/D
+7,6.0,default,2,-0.021,166.1,-0.0,2,1905,1094,12,3.985,2.035,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[31]/D
+7,5.5,default,2,-0.429,168.7,-32.8,157,1906,1095,10,1.689,3.997,u_core/f2_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[55]/CE
+7,6.5,default,2,0.408,164.1,0.0,0,1905,1094,8,1.849,4.200,u_core/f1_e_reg[1]/C,u_core/tval_m_reg[4]/D
+7,6.0,default,3,0.327,176.3,0.0,0,1905,1094,10,1.602,3.850,u_core/data_w_reg[3]/C,u_core/g_csr.u_csr/instret_reg[16]/CE
+7,5.5,default,3,0.114,185.7,0.0,0,1905,1094,7,1.452,3.713,u_core/f2_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[57]/CE
+7,6.5,default,3,0.464,165.7,0.0,0,1905,1094,9,1.626,4.190,u_core/res_m_reg[7]/C,u_core/g_csr.u_csr/instret_reg[61]/CE

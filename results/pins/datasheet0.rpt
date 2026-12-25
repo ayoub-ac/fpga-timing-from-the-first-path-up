@@ -1,0 +1,43 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : pins
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Data Sheet Report
+
+Input Ports Setup/Hold
+
+----------+-------+-----------+-------+---------------+---------+---------------+---------+----------+
+Reference | Input | IO Reg    | Delay |     Setup(ns) | Process |      Hold(ns) | Process | Internal |
+Clock     | Port  | Type      | Type  | to Clk (Edge) | Corner  | to Clk (Edge) | Corner  | Clock    |
+----------+-------+-----------+-------+---------------+---------+---------------+---------+----------+
+clk       | d     | FDRE (IO) | ZHOLD |     3.116 (r) | SLOW    |    -0.210 (r) | FAST    |          |
+----------+-------+-----------+-------+---------------+---------+---------------+---------+----------+
+
+
+Output Ports Clock-to-out
+
+----------+---------+-----------+-------+----------------+---------+----------------+---------+----------+
+Reference | Output  | IO Reg    | Delay | Max Clk (Edge) | Process | Min Clk (Edge) | Process | Internal |
+Clock     | Port    | Type      | Type  |    to port(ns) | Corner  |    to port(ns) | Corner  | Clock    |
+----------+---------+-----------+-------+----------------+---------+----------------+---------+----------+
+clk       | clk_out | ODDR (IO) | -     |      8.745 (r) | SLOW    |      2.837 (r) | FAST    |          |
+clk       | clk_out | ODDR (IO) | -     |      8.745 (f) | SLOW    |      2.837 (f) | FAST    |          |
+clk       | q       | FDRE (IO) | -     |      8.760 (r) | SLOW    |      2.831 (r) | FAST    |          |
+----------+---------+-----------+-------+----------------+---------+----------------+---------+----------+
+
+
+Setup between Clocks
+
+-------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+Source | Destination |  Src:Rise     | Process |  Src:Rise     | Process |  Src:Fall     | Process |  Src:Fall     | Process |
+Clock  | Clock       | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  |
+-------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+clk    | clk         |         1.923 | SLOW    |               |         |               |         |               |         |
+-------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+
+

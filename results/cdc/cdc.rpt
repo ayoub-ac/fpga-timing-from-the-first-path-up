@@ -1,0 +1,4 @@
+Severity  Source Clock  Destination Clock  CDC Type                 Exceptions  Endpoints  Safe  Unsafe  Unknown  No ASYNC_REG  
+--------  ------------  -----------------  -----------------------  ----------  ---------  ----  ------  -------  ------------  
+Critical  clk_a         clk_b              No Common Primary Clock  None               32    20       3        9             1  
+

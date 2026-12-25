@@ -1,0 +1,7 @@
+CHECK no_output_delay 2
+METHOD XDCH-1 1 Warning: Hold option missing in multicycle path constraint
+WNS 0.394 r_reg[30]/C y[30] 
+WHS -37.120 x_reg[0]/C r_reg[0]/D MultiCycle Path   Setup -end   4
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 163
+SUMMARY 163

@@ -1,0 +1,61 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : toobig
+| Device       : 7a50t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             7.775ns  (required time - arrival time)
+  Source:                 r_reg[16878]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            r_reg[16884]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        2.170ns  (logic 0.642ns (29.586%)  route 1.528ns (70.414%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=21005, unset)        0.973     0.973    clk
+    SLICE_X6Y31          FDRE                                         r  r_reg[16878]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X6Y31          FDRE (Prop_fdre_C_Q)         0.518     1.491 r  r_reg[16878]/Q
+                         net (fo=6, routed)           1.528     3.019    p_1_in67497_in
+    SLICE_X4Y35          LUT6 (Prop_lut6_I5_O)        0.124     3.143 r  r[16884]_i_1/O
+                         net (fo=1, routed)           0.000     3.143    r067511_out
+    SLICE_X4Y35          FDRE                                         r  r_reg[16884]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=21005, unset)        0.924    10.924    clk
+    SLICE_X4Y35          FDRE                                         r  r_reg[16884]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X4Y35          FDRE (Setup_fdre_C_D)        0.029    10.918    r_reg[16884]
+  -------------------------------------------------------------------
+                         required time                         10.918    
+                         arrival time                          -3.143    
+  -------------------------------------------------------------------
+                         slack                                  7.775    
+
+
+
+

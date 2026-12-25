@@ -1,0 +1,9 @@
+setup_slack -0.892
+hold_slack  0.116
+luts 1906
+flipflops 1099
+carry 121
+bram 4
+dsp 4
+CRITICAL_WARNING 0
+WARNING 0

@@ -1,0 +1,55 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : states
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.214ns  (arrival time - required time)
+  Source:                 FSM_johnson_state_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@1.050ns period=2.100ns})
+  Destination:            FSM_johnson_state_reg[0]/D
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@1.050ns period=2.100ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.370ns  (logic 0.254ns (68.722%)  route 0.116ns (31.278%))
+  Logic Levels:           1  (MUXF7=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5, unset)            0.410     0.410    clk
+    SLICE_X10Y28         FDSE                                         r  FSM_johnson_state_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X10Y28         FDSE (Prop_fdse_C_Q)         0.164     0.574 r  FSM_johnson_state_reg[0]/Q
+                         net (fo=17, routed)          0.116     0.690    FSM_johnson_state_reg_n_0_[0]
+    SLICE_X10Y28         MUXF7 (Prop_muxf7_S_O)       0.090     0.780 r  FSM_johnson_state_reg[0]_i_1/O
+                         net (fo=1, routed)           0.000     0.780    FSM_johnson_state_reg[0]_i_1_n_0
+    SLICE_X10Y28         FDSE                                         r  FSM_johnson_state_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=5, unset)            0.432     0.432    clk
+    SLICE_X10Y28         FDSE                                         r  FSM_johnson_state_reg[0]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X10Y28         FDSE (Hold_fdse_C_D)         0.134     0.566    FSM_johnson_state_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.566    
+                         arrival time                           0.780    
+  -------------------------------------------------------------------
+                         slack                                  0.214    
+
+
+
+

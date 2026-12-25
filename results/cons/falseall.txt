@@ -1,0 +1,7 @@
+CHECK no_output_delay 2
+METHOD TIMING-9 1 Warning: Unknown CDC Logic
+WNS 0.394 r_reg[30]/C y[30] 
+WHS 3.040 r_reg[6]/C y[6] 
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 31
+SUMMARY 31

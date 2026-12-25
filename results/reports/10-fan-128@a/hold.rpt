@@ -1,0 +1,53 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : fanout
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.307ns  (arrival time - required time)
+  Source:                 en_reg_rep/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.200ns period=2.400ns})
+  Destination:            q_reg[203]/CE
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@1.200ns period=2.400ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.313ns  (logic 0.141ns (45.101%)  route 0.172ns (54.899%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=515, unset)          0.410     0.410    clk
+    SLICE_X4Y36          FDRE                                         r  en_reg_rep/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X4Y36          FDRE (Prop_fdre_C_Q)         0.141     0.551 r  en_reg_rep/Q
+                         net (fo=128, routed)         0.172     0.723    en_reg_rep_n_0
+    SLICE_X6Y36          FDRE                                         r  q_reg[203]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=515, unset)          0.432     0.432    clk
+    SLICE_X6Y36          FDRE                                         r  q_reg[203]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X6Y36          FDRE (Hold_fdre_C_CE)       -0.016     0.416    q_reg[203]
+  -------------------------------------------------------------------
+                         required time                         -0.416    
+                         arrival time                           0.723    
+  -------------------------------------------------------------------
+                         slack                                  0.307    
+
+
+
+

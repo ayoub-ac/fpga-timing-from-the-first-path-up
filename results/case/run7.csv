@@ -1,0 +1,3 @@
+version,period,mode,grade,wns,fmax,tns,fail,lut,ff,levels,logic,wire,from,to
+7,5.0,default,3,-0.379,185.9,-24.2,135,1907,1101,7,1.387,3.953,u_core/f2_e_reg[1]/C,u_core/target_m_reg[9]/D
+7,5.25,default,3,0.016,191.1,0.0,0,1905,1094,12,3.507,1.689,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D

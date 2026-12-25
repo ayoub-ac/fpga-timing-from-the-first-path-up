@@ -1,0 +1,5 @@
+Position  From                    Through         To                      Setup           Hold            Status           
+--------  ----------------------  --------------  ----------------------  --------------  --------------  -----------------
+4         [get_clocks { clk_b }]                  [get_clocks { clk_a }]  clock_group     clock_group     Non-existent path
+4         [get_clocks { clk_a }]                  [get_clocks { clk_b }]  clock_group     clock_group     
+

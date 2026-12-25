@@ -1,0 +1,1 @@
+WNS 0.642 TNS 0.0 FAIL 0 OWN 0.642 FROM store_new.store_reg/C TO store_new.kept_reg[32][6]/CE WHS 0.106 LUT 443 FF 2544 SRL 53 DSP 1 WIDE store 1153

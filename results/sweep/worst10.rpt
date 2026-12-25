@@ -1,0 +1,26 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : la_top
+| Device       : 7a35ti-csg324
+| Speed File   : -1L  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+u_core/ram_reg_1/CLKBWRCLK     tx_data_reg[6]/D               5.079         
+cmd_reg[2]/C                   FSM_sequential_state_reg[2]/D  5.155         
+u_tx/t_reg[1]/C                u_tx/t_reg[0]/R                5.331         
+u_tx/t_reg[1]/C                u_tx/t_reg[1]/R                5.331         
+u_tx/t_reg[1]/C                u_tx/t_reg[3]/R                5.331         
+u_tx/t_reg[1]/C                u_tx/t_reg[4]/R                5.331         
+value_reg[2]/C                 u_core/left_reg[12]/CE         5.357         
+value_reg[2]/C                 u_core/left_reg[6]/CE          5.357         
+value_reg[2]/C                 u_core/left_reg[10]/CE         5.373         
+value_reg[2]/C                 u_core/left_reg[11]/CE         5.373         
+
+
+

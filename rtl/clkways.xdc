@@ -1,0 +1,5 @@
+set_property -dict {PACKAGE_PIN E3 IOSTANDARD LVCMOS33} [get_ports clk]
+set_property -dict {PACKAGE_PIN A8 IOSTANDARD LVCMOS33} [get_ports d]
+set_property -dict {PACKAGE_PIN H5 IOSTANDARD LVCMOS33} [get_ports q]
+set_false_path -from [get_ports d]
+set_false_path -to [get_ports q]

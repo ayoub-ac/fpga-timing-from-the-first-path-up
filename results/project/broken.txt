@@ -1,0 +1,5 @@
+@@ port synth: synth_design Complete!; impl: write_bitstream ERROR; WNS 4.814828; bitstream 0
+@@ period synth: synth_design Complete!; impl: write_bitstream Complete!; WNS -0.301838; bitstream 1
+@@ nopin synth: synth_design Complete!; impl: write_bitstream ERROR; WNS 5.079044; bitstream 0
+@@ typo synth: synth_design ERROR; impl: Scripts Generated; WNS ; bitstream 0
+@@ noclock synth: synth_design Complete!; impl: write_bitstream Complete!; WNS 0.000000; bitstream 1

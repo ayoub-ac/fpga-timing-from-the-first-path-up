@@ -1,0 +1,36 @@
+% get_property BEL [get_cells {u_core/tx_data[6]_i_1}]
+SLICEL.C5LUT
+% get_property BEL [get_cells {tx_data_reg[6]}]
+SLICEL.A5FF
+% get_nodes -of [get_nets u_core_n_0]
+INT_R_X7Y75/BYP_ALT0 INT_R_X7Y75/SS2BEG0 INT_R_X7Y75/BYP0 CLBLM_R_X7Y75/CLBLM_LOGIC_OUTS18 CLBLM_R_X7Y75/CLBLM_L_CMUX CLBLM_R_X7Y75/CLBLM_L_AX INT_R_X7Y74/NR1BEG0 INT_R_X7Y73/NR1BEG0
+% get_site_pips -of [get_sites SLICE_X9Y75] -filter IS_USED
+SLICE_X9Y75/DUSED:0 SLICE_X9Y75/CUSED:0 SLICE_X9Y75/SRUSEDMUX:0 SLICE_X9Y75/A5FFMUX:IN_B SLICE_X9Y75/CEUSEDMUX:1 SLICE_X9Y75/CLKINV:CLK SLICE_X9Y75/DOUTMUX:O6 SLICE_X9Y75/COUTMUX:O5 SLICE_X9Y75/BFFMUX:O6 SLICE_X9Y75/AOUTMUX:A5Q SLICE_X9Y75/AFFMUX:O6
+% get_cells -of [get_sites SLICE_X9Y75]
+tx_data_reg[6] tx_data[7]_i_1 u_core/tx_data[7]_i_2 u_core/tx_data[6]_i_1 u_core/tx_data[2]_i_1 u_core/tx_data[1]_i_1 tx_data_reg[2] tx_data_reg[1]
+% get_nodes -of [get_nets {u_core/rd_data[6]}]
+INT_R_X7Y75/IMUX33 CLBLM_R_X7Y75/CLBLM_L_C1 INT_L_X8Y74/NW2BEG1 BRAM_L_X6Y70/BRAM_LOGIC_OUTS_B1_0 BRAM_L_X6Y70/BRAM_FIFO36_DOBDOL1 BRAM_INT_INTERFACE_L_X6Y70/INT_INTERFACE_LOGIC_OUTS_L1 INT_L_X6Y70/NE6BEG1
+% get_property INIT [get_cells {u_core/tx_data[6]_i_1}]
+32'hFAFFCAC0
+% get_nets -of [get_pins {u_core/tx_data[6]_i_1/I0}]
+u_core/rd_data[6]
+% get_nets -of [get_pins {u_core/tx_data[6]_i_1/I1}]
+u_core/state[1]
+% get_nets -of [get_pins {u_core/tx_data[6]_i_1/I2}]
+u_core/state[0]
+% get_nets -of [get_pins {u_core/tx_data[6]_i_1/I3}]
+u_core/state[2]
+% get_nets -of [get_pins {u_core/tx_data[6]_i_1/I4}]
+u_core/tx_data[2]
+% llength [get_timing_paths -max_paths 1000 -nworst 1 -slack_lesser_than 6]
+69
+% llength [get_cells u_core/* -filter IS_SEQUENTIAL]
+64
+% get_property SLACK [get_timing_paths -hold -from [get_cells u_core/* -filter IS_SEQUENTIAL] -to [get_cells u_core/* -filter IS_SEQUENTIAL]]
+0.088
+% get_property STARTPOINT_PIN [get_timing_paths -hold -from [get_cells u_core/* -filter IS_SEQUENTIAL] -to [get_cells u_core/* -filter IS_SEQUENTIAL]]
+u_core/addr_reg[4]/C
+% get_property ENDPOINT_PIN [get_timing_paths -hold -from [get_cells u_core/* -filter IS_SEQUENTIAL] -to [get_cells u_core/* -filter IS_SEQUENTIAL]]
+u_core/ram_reg_1/ADDRBWRADDR[6]
+% get_property SLACK [get_timing_paths -hold]
+0.088

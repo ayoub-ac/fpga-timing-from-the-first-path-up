@@ -1,0 +1,13 @@
+case,period,wns,fmax,lut,slices,avail,box,wire,from,to
+full,6.0,,,,,,,,,
+torn,6.0,-4.084,99.2,1910,599,1500,p2,7.100,u_mem/ram_reg_2/CLKBWRCLK,u_core/pc_f_reg[10]/D
+close,6.0,-1.429,134.6,1910,501,600,p1,5.531,u_core/f2_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[50]/CE
+tight,6.0,-1.743,129.1,1907,488,500,p1,5.722,u_core/f2_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[11]/CE
+full,5.8,,,,,,,,,
+torn,5.8,-4.004,102.0,1908,608,1500,p2,5.070,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D
+close,5.8,-1.362,139.6,1907,505,600,p1,2.999,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[26]/D
+tight,5.8,-1.768,132.1,1905,490,500,p1,2.884,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[29]/D
+full,6.2,,,,,,,,,
+torn,6.2,-3.902,99.0,1910,605,1500,p2,5.486,u_mem/ram_reg_0/CLKBWRCLK,u_core/pc_f_reg[28]/D
+close,6.2,-1.141,136.2,1905,508,600,p1,5.012,u_core/f1_e_reg[1]/C,u_core/g_csr.u_csr/instret_reg[35]/CE
+tight,6.2,-1.253,134.2,1905,499,500,p1,5.780,u_core/data_w_reg[2]/C,u_core/res_m_reg[19]/D

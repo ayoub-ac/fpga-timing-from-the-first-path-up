@@ -1,0 +1,5 @@
+% llength [get_sites -of [get_clock_regions X0Y1] -filter {SITE_TYPE =~ SLICE* && IS_USED}]
+78
+% get_sites SLICE_X20Y85
+% get_sites SLICE_X20Y120
+SLICE_X20Y120

@@ -1,0 +1,524 @@
+{
+ "clause": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-27",
+    "else clause after check for clock not supported [sync_bit.vhd:15]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'sync_bit' [sync_bit.vhd:9]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-27",
+    "else clause after check for clock not supported [sync_bit.vhd:15]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'sync_bit' [sync_bit.vhd:9]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "dead": {
+  "cells": [
+   179,
+   236,
+   2
+  ],
+  "elaboration": [],
+  "synthesis": []
+ },
+ "generic": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-11323",
+    "assigned value '0' out of range [uart_rx.vhd:16]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'uart_rx' [uart_rx.vhd:14]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-11323",
+    "assigned value '0' out of range [uart_rx.vhd:16]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'uart_rx' [uart_rx.vhd:14]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "good": {
+  "cells": [
+   179,
+   237,
+   2
+  ],
+  "elaboration": [
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[2] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[1] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[0] driven by constant 1"
+   ]
+  ],
+  "synthesis": [
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[2] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[1] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[0] driven by constant 1"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3936",
+    "Found unconnected internal register 'after_t_reg' and it is trimmed from '16' to '13' bits. [la_top.vhd:59]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-13157",
+    "FSM with state register 'state_reg' is not having reset. This may cause incorrect behavior. User should consider using FSM_SAFE_STATE attribute on the register"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[2] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[1] driven by constant 0"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3917",
+    "design la_top has port led[0] driven by constant 1"
+   ]
+  ]
+ },
+ "index": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-11324",
+    "array index 8 out of range [uart_rx.vhd:45]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'uart_rx' [uart_rx.vhd:14]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-11324",
+    "array index 8 out of range [uart_rx.vhd:45]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'uart_rx' [uart_rx.vhd:14]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "input": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-9486",
+    "formal port 'arm' has no actual or default value [la_top.vhd:60]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-12189",
+    "Failed to read vhdl '/tmp/tmpybf7no8x/input/la_top.vhd'"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-9486",
+    "formal port 'arm' has no actual or default value [la_top.vhd:60]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-12189",
+    "Failed to read vhdl '/tmp/tmpybf7no8x/input/la_top.vhd'"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "latch": {
+  "cells": [
+   195,
+   237,
+   2
+  ],
+  "elaboration": [],
+  "synthesis": [
+   [
+    "WARNING",
+    "Synth 8-327",
+    "inferring latch for variable 'hit_reg' [la_core.vhd:41]"
+   ]
+  ]
+ },
+ "loop": {
+  "cells": [
+   200,
+   237,
+   2
+  ],
+  "elaboration": [],
+  "synthesis": []
+ },
+ "name": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-5826",
+    "no such design unit 'uart_tz' in library 'work' [la_top.vhd:53]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-5826",
+    "no such design unit 'uart_tz' in library 'work' [la_top.vhd:53]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "narrow": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-690",
+    "width mismatch in assignment; target has 11 bits, source has 13 bits [la_core.vhd:70]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_core' [la_core.vhd:22]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-690",
+    "width mismatch in assignment; target has 11 bits, source has 13 bits [la_core.vhd:70]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_core' [la_core.vhd:22]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "sensitivity": {
+  "cells": [
+   179,
+   237,
+   2
+  ],
+  "elaboration": [
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'value' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'edges' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'mask' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ]
+  ],
+  "synthesis": [
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'value' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'edges' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-614",
+    "signal 'mask' is read in the process but is not in the sensitivity list [la_core.vhd:38]"
+   ]
+  ]
+ },
+ "two": {
+  "cells": [
+   179,
+   237,
+   2
+  ],
+  "elaboration": [],
+  "synthesis": [
+   [
+    "CRITICAL WARNING",
+    "Synth 8-6859",
+    "multi-driven net on pin rxd_IBUF with 1st driver pin 'rxd_IBUF_inst/O' [la_top.vhd:6]"
+   ],
+   [
+    "CRITICAL WARNING",
+    "Synth 8-6859",
+    "multi-driven net on pin rxd_IBUF with 2nd driver pin 'u_rx/data_reg[0]/Q' [uart_rx.vhd:45]"
+   ]
+  ]
+ },
+ "undriven": {
+  "cells": [
+   81,
+   78,
+   0
+  ],
+  "elaboration": [
+   [
+    "WARNING",
+    "Synth 8-3848",
+    "Net rx_valid in module/entity la_top does not have driver. [la_top.vhd:20]"
+   ]
+  ],
+  "synthesis": [
+   [
+    "WARNING",
+    "Synth 8-3848",
+    "Net rx_valid in module/entity la_top does not have driver. [la_top.vhd:20]"
+   ],
+   [
+    "WARNING",
+    "Synth 8-3332",
+    "Sequential element (FSM_sequential_state_reg[2]) is unused and will be removed from module la_top."
+   ]
+  ]
+ },
+ "width": {
+  "cells": [
+   0,
+   0,
+   0
+  ],
+  "elaboration": [
+   [
+    "ERROR",
+    "Synth 8-690",
+    "width mismatch in assignment; target has 8 bits, source has 7 bits [la_top.vhd:108]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Vivado_Tcl 4-5",
+    "Elaboration failed - please see the console for details"
+   ]
+  ],
+  "synthesis": [
+   [
+    "ERROR",
+    "Synth 8-690",
+    "width mismatch in assignment; target has 8 bits, source has 7 bits [la_top.vhd:108]"
+   ],
+   [
+    "ERROR",
+    "Synth 8-285",
+    "failed synthesizing module 'la_top' [la_top.vhd:17]"
+   ],
+   [
+    "ERROR",
+    "Common 17-69",
+    "Command failed: Vivado Synthesis failed"
+   ]
+  ]
+ },
+ "wrong": {
+  "cells": [
+   180,
+   237,
+   2
+  ],
+  "elaboration": [],
+  "synthesis": []
+ }
+}

@@ -1,0 +1,55 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : chain
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.472ns  (arrival time - required time)
+  Source:                 p_reg[9]/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.100ns period=2.200ns})
+  Destination:            p_reg[10]/PCIN[0]
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@1.100ns period=2.200ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.402ns  (logic 0.400ns (99.502%)  route 0.002ns (0.498%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=63, unset)           0.410     0.410    clk
+    DSP48_X1Y8           DSP48E1                                      r  p_reg[9]/CLK
+  -------------------------------------------------------------------    -------------------
+    DSP48_X1Y8           DSP48E1 (Prop_dsp48e1_CLK_PCOUT[0])
+                                                      0.400     0.810 r  p_reg[9]/PCOUT[0]
+                         net (fo=1, routed)           0.002     0.812    p_reg_n_153_[9]
+    DSP48_X1Y9           DSP48E1                                      r  p_reg[10]/PCIN[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=63, unset)           0.432     0.432    clk
+    DSP48_X1Y9           DSP48E1                                      r  p_reg[10]/CLK
+                         clock pessimism              0.000     0.432    
+    DSP48_X1Y9           DSP48E1 (Hold_dsp48e1_CLK_PCIN[0])
+                                                     -0.092     0.340    p_reg[10]
+  -------------------------------------------------------------------
+                         required time                         -0.340    
+                         arrival time                           0.812    
+  -------------------------------------------------------------------
+                         slack                                  0.472    
+
+
+
+

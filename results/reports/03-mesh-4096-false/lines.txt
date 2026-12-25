@@ -1,0 +1,15 @@
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=1.009 | TNS=0.000 |
+INFO: [Place 30-746] Post Placement Timing Summary WNS=1.009. For the most accurate timing information please run report_timing.
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 1.009 | TNS= 0.000 | 
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=1.041  | TNS=0.000  | WHS=0.103  | THS=0.000  |
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+ Number of Nodes with overlaps = 1504
+ Number of Nodes with overlaps = 34
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.997  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=0.997  | TNS=0.000  | WHS=0.108  | THS=0.000  |
+  Global Vertical Routing Utilization    = 0.746951 %
+  Global Horizontal Routing Utilization  = 0.949505 %
+INFO: [Route 35-57] Estimated Timing Summary | WNS=0.997  | TNS=0.000  | WHS=0.108  | THS=0.000  |
+@@ N 4096 FAR false WNS 0.998 NET 1.370 MIDDLE 0.693 PATHS 24570

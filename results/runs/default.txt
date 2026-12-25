@@ -1,0 +1,13 @@
+default PERIOD 5.8 PLACED -1.410 WNS -1.455 FMAX 137.8 WHS 0.125 LUT 1905 FF 1094 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+default PERIOD 5.9 PLACED -1.479 WNS -1.514 FMAX 134.9 WHS 0.068 LUT 1905 FF 1094 LEVELS 9 FROM u_core/f2_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[50]/CE
+default PERIOD 6.0 PLACED -1.046 WNS -0.892 FMAX 145.1 WHS 0.116 LUT 1906 FF 1099 LEVELS 10 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+default PERIOD 6.1 PLACED -1.286 WNS -0.824 FMAX 144.4 WHS 0.099 LUT 1907 FF 1094 LEVELS 9 FROM u_core/f2_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[4]/CE
+default PERIOD 6.2 PLACED -0.883 WNS -0.968 FMAX 139.5 WHS 0.097 LUT 1907 FF 1097 LEVELS 9 FROM u_core/f2_e_reg[1]/C TO u_core/target_m_reg[4]/D
+default PERIOD 5.7 PLACED -1.495 WNS -1.326 FMAX 142.3 WHS 0.105 LUT 1908 FF 1094 LEVELS 10 FROM u_core/data_w_reg[2]/C TO u_core/g_csr.u_csr/instret_reg[10]/CE
+default PERIOD 6.3 PLACED -0.949 WNS -0.892 FMAX 139.0 WHS 0.110 LUT 1909 FF 1113 LEVELS 10 FROM u_core/f2_e_reg[1]_replica/C TO u_core/g_csr.u_csr/instret_reg[20]/CE
+default PERIOD 5.75 PLACED -1.396 WNS -1.365 FMAX 140.5 WHS 0.116 LUT 1906 FF 1094 LEVELS 9 FROM u_core/f1_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[16]/CE
+default PERIOD 5.85 PLACED -1.274 WNS -1.451 FMAX 137.0 WHS 0.107 LUT 1905 FF 1094 LEVELS 8 FROM u_core/f1_e_reg[1]/C TO u_core/g_csr.u_csr/instret_reg[12]/CE
+default PERIOD 5.95 PLACED -1.327 WNS -1.298 FMAX 138.0 WHS 0.120 LUT 1906 FF 1094 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+default PERIOD 6.05 PLACED -1.331 WNS -1.216 FMAX 137.6 WHS 0.109 LUT 1906 FF 1094 LEVELS 12 FROM u_mem/ram_reg_0/CLKBWRCLK TO u_core/pc_f_reg[29]/D
+default PERIOD 6.15 PLACED -1.262 WNS -1.142 FMAX 137.1 WHS 0.096 LUT 1912 FF 1110 LEVELS 7 FROM u_core/fa_e_reg[0]/C TO u_core/res_m_reg[25]/D
+default PERIOD 6.25 PLACED -1.185 WNS -1.359 FMAX 131.4 WHS 0.133 LUT 1905 FF 1094 LEVELS 7 FROM u_core/res_m_reg[8]/C TO u_core/res_m_reg[1]/D

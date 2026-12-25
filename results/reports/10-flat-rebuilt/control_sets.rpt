@@ -1,0 +1,90 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : la_top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    15 |
+|    Minimum number of control sets                        |    15 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    27 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    15 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     3 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     5 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              59 |           20 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              13 |            4 |
+| Yes          | No                    | No                     |             146 |           48 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              19 |            6 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+--------------------------------------+----------------------+------------------+----------------+--------------+
+| Clock Signal |             Enable Signal            |   Set/Reset Signal   | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+--------------------------------------+----------------------+------------------+----------------+--------------+
+|  clk         | u_core/FSM_sequential_state_reg[1]_0 | tx_data[7]_i_1_n_0   |                1 |              5 |         5.00 |
+|  clk         |                                      | u_rx/t[6]_i_1__0_n_0 |                2 |              6 |         3.00 |
+|  clk         |                                      | u_tx/t[6]_i_1_n_0    |                2 |              7 |         3.50 |
+|  clk         | u_rx/data[7]_i_1_n_0                 |                      |                2 |              8 |         4.00 |
+|  clk         | u_rx/E[0]                            |                      |                3 |              8 |         2.67 |
+|  clk         | u_tx/n[2]_i_1_n_0                    |                      |                3 |             11 |         3.67 |
+|  clk         | after_t[0]                           |                      |                5 |             13 |         2.60 |
+|  clk         | u_core/left_0[0]                     |                      |                8 |             13 |         1.62 |
+|  clk         | u_core/addr[0]                       |                      |                4 |             13 |         3.25 |
+|  clk         | u_tx/FSM_sequential_state_reg[1]     | count[13]_i_1_n_0    |                5 |             14 |         2.80 |
+|  clk         | divide[0]                            |                      |                4 |             16 |         4.00 |
+|  clk         | u_core/sample                        |                      |                6 |             16 |         2.67 |
+|  clk         | mask[0]                              |                      |                6 |             24 |         4.00 |
+|  clk         | u_rx/FSM_sequential_state_reg[2][0]  |                      |                7 |             24 |         3.43 |
+|  clk         |                                      |                      |               20 |             59 |         2.95 |
++--------------+--------------------------------------+----------------------+------------------+----------------+--------------+
+
+

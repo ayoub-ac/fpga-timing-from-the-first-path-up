@@ -1,0 +1,6 @@
+CHECK no_output_delay 2
+WNS 10.529 half_reg/Q half_reg/D 
+WHS 0.068 a[8] a_in_reg[8]/D MultiCycle Path   Setup -end   4    Hold  -start 3
+CLOCKS clk=12.500 sclk=25.000 half=25.000
+TIMED 163
+SUMMARY 163

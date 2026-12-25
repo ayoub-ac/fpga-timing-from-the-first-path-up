@@ -1,0 +1,1 @@
+WNS 0.055 TNS 0.0 FAIL 0 OWN 0.055 FROM limit_new.limit_reg[0]/C TO store_old.kept_reg[14][15]/CE WHS 0.113 LUT 443 FF 2543 SRL 53 DSP 1 WIDE toolarge 1153

@@ -1,0 +1,4 @@
+ -0.892  u_mem/ram_reg_0  ->  u_core/pc_f_reg[29]/D
+ -0.394  u_mem/ram_reg_1  ->  u_core/ra_e_reg[8]/D
+ -0.484  u_mem/ram_reg_2  ->  u_core/pc_f_reg[4]/CE
+ -0.335  u_mem/ram_reg_3  ->  u_core/pc_f_reg[29]/D

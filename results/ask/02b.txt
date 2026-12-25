@@ -1,0 +1,54 @@
+% get_property INIT [get_cells {u_core/div[12]_i_5}]
+8'h3A
+% get_property REF_NAME [get_cells {u_core/div[12]_i_5}]
+LUT3
+% get_pins -of [get_cells {u_core/div[12]_i_5}]
+u_core/div[12]_i_5/O u_core/div[12]_i_5/I0 u_core/div[12]_i_5/I1 u_core/div[12]_i_5/I2
+% get_nets -of [get_pins {u_core/div[12]_i_5/I0}]
+u_core/div_reg[15]_0[12]
+% get_nets -of [get_pins {u_core/div[12]_i_5/I1}]
+u_core/div_reg[12]
+% get_nets -of [get_pins {u_core/div[12]_i_5/I2}]
+u_core/div[0]_i_2_n_0
+% get_bel_pins -of [get_pins {u_core/div[12]_i_5/I0}]
+SLICE_X5Y85/A6LUT/A5
+% get_bel_pins -of [get_pins {u_core/div[12]_i_5/I1}]
+SLICE_X5Y85/A6LUT/A3
+% get_bel_pins -of [get_pins {u_core/div[12]_i_5/I2}]
+SLICE_X5Y85/A6LUT/A4
+% get_property CONFIG.EQN [get_bels SLICE_X5Y85/A6LUT]
+O6=(A5*A3*(~A4))+(A5*(~A3))+((~A5)*(~A3)*A4)
+% get_property CONFIG.EQN [get_bels SLICE_X5Y85/A5LUT]
+NOT CONFIGURED
+% get_cells -of [get_sites SLICE_X5Y85]
+u_core/div[12]_i_2 u_core/div[12]_i_3 u_core/div[12]_i_4 u_core/div[12]_i_5 u_core/div_reg[12]_i_1 u_core/div_reg[15] u_core/div_reg[14] u_core/div_reg[13] u_core/div_reg[12]
+% get_nets -of [get_pins {u_core/div_reg[12]/C}]
+u_core/clk_IBUF_BUFG
+% get_nets -of [get_pins {u_core/div_reg[12]/CE}]
+u_core/<const1>
+% get_nets -of [get_pins {u_core/div_reg[12]/R}]
+u_core/<const0>
+% get_site_pins -of [get_pins {u_core/div_reg[12]/CE}]
+% get_site_pins -of [get_pins {u_core/div_reg[12]/R}]
+% get_site_pips -of [get_sites SLICE_X5Y85] -filter IS_USED
+SLICE_X5Y85/SRUSEDMUX:0 SLICE_X5Y85/CEUSEDMUX:1 SLICE_X5Y85/CLKINV:CLK SLICE_X5Y85/DCY0:DX SLICE_X5Y85/CCY0:CX SLICE_X5Y85/BCY0:BX SLICE_X5Y85/ACY0:AX SLICE_X5Y85/DFFMUX:XOR SLICE_X5Y85/CFFMUX:XOR SLICE_X5Y85/BFFMUX:XOR SLICE_X5Y85/AFFMUX:XOR
+% list_property [get_bels SLICE_X5Y85/A6LUT]
+CLASS CONFIG.EQN CONFIG.EQN.DEFAULT CONFIG.EQN.VALUES IS_RESERVED IS_ROUTING IS_TEST IS_USED NAME NUM_BIDIR NUM_CONFIGS NUM_INPUTS NUM_OUTPUTS NUM_PINS PROHIBIT TYPE
+% report_property -return_string [get_bels SLICE_X5Y85/A6LUT]
+Property            Type    Read-only  Value
+CLASS               string  true       bel
+CONFIG.EQN          string  false      O6=(A5*A3*(~A4))+(A5*(~A3))+((~A5)*(~A3)*A4)
+CONFIG.EQN.DEFAULT  string  false      
+CONFIG.EQN.VALUES   string  false      
+IS_RESERVED         bool    true       0
+IS_ROUTING          bool    true       0
+IS_TEST             bool    true       0
+IS_USED             bool    true       1
+NAME                string  true       SLICE_X5Y85/A6LUT
+NUM_BIDIR           int     true       0
+NUM_CONFIGS         int     true       1
+NUM_INPUTS          int     true       6
+NUM_OUTPUTS         int     true       1
+NUM_PINS            int     true       7
+PROHIBIT            bool    false      0
+TYPE                string  true       LUT6

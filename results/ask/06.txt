@@ -1,0 +1,30 @@
+% get_sites -filter {NAME =~ RAMB36_X*Y15}
+RAMB36_X0Y15 RAMB36_X1Y15 RAMB36_X2Y15
+% get_sites -filter {NAME =~ DSP48_X*Y30}
+DSP48_X0Y30 DSP48_X1Y30
+% get_property COLUMN [get_tiles -of [get_sites {RAMB36_X0Y15 RAMB36_X1Y15 RAMB36_X2Y15}]]
+19 75 95
+% get_property COLUMN [get_tiles -of [get_sites {DSP48_X0Y30 DSP48_X1Y30}]]
+28 86
+% llength [get_sites RAMB36_X0Y*]
+30
+% llength [get_sites RAMB36_X1Y*]
+25
+% llength [get_sites RAMB36_X2Y*]
+20
+% llength [get_sites DSP48_X0Y*]
+60
+% llength [get_sites DSP48_X1Y*]
+60
+% get_property DOB_REG [get_cells u_core/ram_reg_1]
+0
+% get_property DOA_REG [get_cells u_core/ram_reg_1]
+0
+% get_property RAM_MODE [get_cells u_core/ram_reg_1]
+TDP
+% get_property DATAPATH_DELAY [get_timing_paths -from [get_cells u_core/ram_reg_1]]
+4.551
+% get_sites -of [get_tiles BRAM_L_X6Y75]
+RAMB36_X0Y15 RAMB18_X0Y30 RAMB18_X0Y31
+% get_sites -of [get_tiles DSP_R_X9Y75]
+DSP48_X0Y30 DSP48_X0Y31 TIEOFF_X10Y75

@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Design       : clkways
+| Device       : 7a35t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.157ns  (arrival time - required time)
+  Source:                 x_reg/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            r_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by half  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             half
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (half rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.921ns  (logic 0.164ns (17.808%)  route 0.757ns (82.192%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.705ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.417ns
+    Source Clock Delay      (SCD):    1.467ns
+    Clock Pessimism Removal (CPR):    0.245ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.257     0.257 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.888    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.914 r  clk_IBUF_BUFG_inst/O
+                         net (fo=2, routed)           0.554     1.467    clk_IBUF_BUFG
+    SLICE_X34Y86         FDRE                                         r  x_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y86         FDRE (Prop_fdre_C_Q)         0.164     1.631 r  x_reg/Q
+                         net (fo=1, routed)           0.757     2.388    x
+    SLICE_X34Y84         FDRE                                         r  r_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock half rise edge)       0.000     0.000 r  
+    E3                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    E3                   IBUF (Prop_ibuf_I_O)         0.445     0.445 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.129    clk_IBUF
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.158 r  clk_IBUF_BUFG_inst/O
+                         net (fo=2, routed)           0.820     1.978    clk_IBUF_BUFG
+    SLICE_X34Y83         FDRE (Prop_fdre_C_Q)         0.204     2.182 r  half_reg/Q
+                         net (fo=21, routed)          0.235     2.417    half
+    SLICE_X34Y84         FDRE                                         r  r_reg[0]/C
+                         clock pessimism             -0.245     2.172    
+    SLICE_X34Y84         FDRE (Hold_fdre_C_D)         0.059     2.231    r_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -2.231    
+                         arrival time                           2.388    
+  -------------------------------------------------------------------
+                         slack                                  0.157    
+
+
+
+

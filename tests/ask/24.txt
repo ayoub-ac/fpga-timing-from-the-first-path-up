@@ -1,0 +1,27 @@
+llength [get_cells]
+llength [get_cells -hierarchical]
+llength [get_cells -hier -filter {REF_NAME =~ FD*}]
+llength [get_cells -hier -filter {REF_NAME =~ FD* && NAME =~ u_core/*}]
+get_cells -hier -filter {REF_NAME =~ RAMB36* && DOA_REG == 0 && DOB_REG == 0}
+get_cells -hier -filter {REF_NAME =~ DSP48* && MREG == 0}
+get_cells -hier -filter {REF_NAME =~ DSP48* && MREG == 1}
+lindex [lsort -decreasing -integer [get_property FLAT_PIN_COUNT [get_nets -hier -filter {TYPE == SIGNAL}]]] 0
+get_property REF_NAME [get_cells {u_core/pc_f_reg[3]}]
+get_property DIRECTION [get_pins -of_objects [get_cells {u_core/pc_f_reg[3]}]]
+get_pins -of_objects [get_cells {u_core/pc_f_reg[3]}]
+get_pins -leaf -of_objects [get_nets -of_objects [get_pins {u_core/pc_f_reg[3]/D}]] -filter {DIRECTION == OUT}
+llength [all_fanin -flat -startpoints_only [get_pins {u_core/pc_f_reg[3]/D}]]
+llength [all_fanout -flat -endpoints_only [get_pins {u_core/pc_f_reg[3]/Q}]]
+get_sites -of_objects [get_cells {u_core/pc_f_reg[3]}]
+get_clock_regions -of_objects [get_cells {u_core/pc_f_reg[3]}]
+llength [get_cells -of_objects [get_sites -of_objects [get_cells {u_core/pc_f_reg[3]}]]]
+lsort -unique [get_property REF_NAME [get_cells -hier -filter {IS_SEQUENTIAL}]]
+llength [get_timing_paths -from [get_cells {u_core/pc_f_reg[*]}] -max_paths 1000 -slack_lesser_than 1]
+get_cells u_core/pc_f_reg[3]
+get_cells -quiet u_core/pcf_reg[3]
+get_cells u_core/pcf_reg*
+llength [get_property SLACK [get_timing_paths -max_paths 2000]]
+llength [split [get_timing_paths -max_paths 2000] " "]
+llength [list_property [get_cells {u_core/pc_f_reg[3]}]]
+llength [info commands get_*]
+llength [info commands report_*]

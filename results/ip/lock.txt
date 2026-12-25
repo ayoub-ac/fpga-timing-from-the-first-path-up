@@ -1,0 +1,34 @@
+locked 1
+reason * IP definition 'FIFO Generator (13.2)' for IP 'fifo_ip' (customized with software release 2022.1) has a different revision in the IP Catalog.
+
+set_property: ERROR: [Common 17-107] Cannot change read-only property 'CONFIG.Input_Data_Width'.
+Resolution: Please refer to Vivado Properties Reference Guide (UG912) for more information on setting properties.
+
+width 18
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 1 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++---------------+--------------------+----------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| Instance Name | Status             | Recommendation | Change    | IP Name            | IP      | New Version    | New        | Original Part        |
+|               |                    |                | Log       |                    | Version |                | License    |                      |
++---------------+--------------------+----------------+-----------+--------------------+---------+----------------+------------+----------------------+
+| fifo_ip       | IP revision change | Upgrade IP     |  *(1)     | FIFO Generator     | 13.2    | 13.2 (Rev. 14) | Included   | xc7a35tcsg324-1      |
+|               |                    |                |           |                    | (Rev.   |                |            |                      |
+|               |                    |                |           |                    | 5)      |                |            |                      |
++---------------+--------------------+----------------+-----------+--------------------+---------+----------------+------------+----------------------+
+*(1) ~/Xilinx/2025.2/data/ip/xilinx/fifo_generator_v13_2/doc/fifo_generator_v13_2_changelog.txt
+
+
+
+after upgrade_ip: locked 0 width 18
